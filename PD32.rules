@@ -1,0 +1,177 @@
+
+(rules PCB PD32
+  (snap_angle 
+    fortyfive_degree
+  )
+  (autoroute_settings
+    (fanout off)
+    (autoroute on)
+    (postroute on)
+    (vias on)
+    (via_costs 50)
+    (plane_via_costs 5)
+    (start_ripup_costs 100)
+    (start_pass_no 99)
+    (layer_rule Component
+      (active on)
+      (preferred_direction horizontal)
+      (preferred_direction_trace_costs 1.0)
+      (against_preferred_direction_trace_costs 3.8)
+    )
+    (layer_rule In1.Cu
+      (active off)
+      (preferred_direction horizontal)
+      (preferred_direction_trace_costs 1.0)
+      (against_preferred_direction_trace_costs 3.8)
+    )
+    (layer_rule In2.Cu
+      (active off)
+      (preferred_direction horizontal)
+      (preferred_direction_trace_costs 1.0)
+      (against_preferred_direction_trace_costs 3.8)
+    )
+    (layer_rule Copper
+      (active on)
+      (preferred_direction vertical)
+      (preferred_direction_trace_costs 1.0)
+      (against_preferred_direction_trace_costs 1.4)
+    )
+  )
+  (rule
+    (width 250.0)
+    (clear 200.2)
+    (clear 125.0 (type smd_to_turn_gap))
+    (clear 50.0 (type smd_smd))
+  )
+  (padstack "Via[0-3]_800:400_um"
+    (shape
+      (circle Component 800.0 0.0 0.0)
+    )
+    (shape
+      (circle In1.Cu 800.0 0.0 0.0)
+    )
+    (shape
+      (circle In2.Cu 800.0 0.0 0.0)
+    )
+    (shape
+      (circle Copper 800.0 0.0 0.0)
+    )
+    (attach off)
+  )
+  (via 
+    "Via[0-3]_800:400_um" "Via[0-3]_800:400_um" default
+  )
+  (via 
+    "Via[0-3]_800:400_um-kicad_default" "Via[0-3]_800:400_um" default
+  )
+  (via 
+    "Via[0-3]_800:400_um-Power" "Via[0-3]_800:400_um" default
+  )
+  (via_rule
+    default "Via[0-3]_800:400_um"
+  )
+  (via_rule
+    "kicad_default" "Via[0-3]_800:400_um-kicad_default"
+  )
+  (via_rule
+    Power "Via[0-3]_800:400_um-Power"
+  )
+  (class default
+    "Net-(C1-Pad2)" /CPU/BBG PHI1 PHI2 IRESET "Net-(CONN1-Pad4)" "Net-(CONN1-Pad21)" "Net-(CONN1-Pad22)"
+    "Net-(CONN1-Pad23)" "Net-(CONN1-Pad24)" "Net-(CONN1-Pad25)" ID7 ID6 ID5 ID4 ID3
+    ID2 ID1 ID0 IAEN IA9 IA8 IA7 IA6
+    IA5 IA4 IA3 IA2 IA1 "Net-(J1-Pad1)" "Net-(J3-Pad1)" "Net-(J3-Pad5)"
+    "Net-(J4-Pad2)" LA14 "Net-(J6-Pad1)" "Net-(J7-Pad1)" "Net-(LED1-Pad1)" "Net-(LED1-Pad2)" "Net-(R1-Pad2)" "Net-(R2-Pad2)"
+    "Net-(R4-Pad2)" "Net-(R5-Pad2)" "Net-(R7-Pad2)" Q0R Q1R Q2R Q3R Q4R
+    Q5R Q7R Q6R Q8R "Net-(U1-Pad15)" "Net-(U1-Pad4)" "Net-(U1-Pad16)" "Net-(U1-Pad17)"
+    "Net-(U1-Pad6)" "Net-(U1-Pad18)" "Net-(U2-Pad2)" "Net-(U2-Pad5)" "Net-(U2-Pad13)" LA23 LA22 LA21
+    LA08 LA09 "Net-(U3-Pad20)" "Net-(U3-Pad23)" "Net-(U4-Pad11)" AD07 AD06 AD05
+    AD04 AD03 AD02 AD01 AD00 "Net-(U6-Pad3)" "Net-(U6-Pad10)" ADS
+    CTTL "Net-(U7-Pad12)" "Net-(U7-Pad5)" "Net-(U7-Pad13)" RFCK LA02 ST1 LA03
+    LA04 LA05 LA06 "Net-(U10-Pad6)" AD11 LA13 AD12 AD13
+    LA07 AD14 AD15 LA11 LA12 LA01 LA10 AD08
+    AD09 AD10 LA15 ST0 LA00 "Net-(U16-Pad13)" FCLK RDY
+    LA20 LA19 LA18 LA17 LA16 "Net-(U17-Pad34)" "Net-(U17-Pad36)" "Net-(U17-Pad37)"
+    "Net-(U17-Pad39)" ST3 ST2 "Net-(U18-Pad3)" "Net-(U18-Pad16)" "Net-(U18-Pad17)" "Net-(U20-Pad32)" "Net-(U21-Pad2)"
+    "Net-(U21-Pad5)" "Net-(U23-Pad26)" "Net-(U24-Pad26)" "Net-(U25-Pad26)" "Net-(U26-Pad26)" "Net-(U27-Pad26)" "Net-(U28-Pad26)" "Net-(U29-Pad26)"
+    "Net-(U30-Pad26)" "unconnected-(CONN1-Pad5)" "unconnected-(CONN1-Pad6)" "unconnected-(CONN1-Pad7)" "unconnected-(CONN1-Pad8)" "unconnected-(CONN1-Pad9)" "unconnected-(CONN1-Pad11)" "unconnected-(CONN1-Pad12)"
+    "(slash)IOW" "(slash)IOR" "unconnected-(CONN1-Pad15)" "unconnected-(CONN1-Pad16)" "unconnected-(CONN1-Pad17)" "unconnected-(CONN1-Pad18)" "unconnected-(CONN1-Pad19)" "unconnected-(CONN1-Pad20)"
+    "unconnected-(CONN1-Pad26)" "unconnected-(CONN1-Pad27)" "unconnected-(CONN1-Pad28)" "unconnected-(CONN1-Pad30)" "unconnected-(CONN1-Pad32)" "(slash)IWAIT" "unconnected-(CONN1-Pad43)" "unconnected-(CONN1-Pad44)"
+    "unconnected-(CONN1-Pad45)" "unconnected-(CONN1-Pad46)" "unconnected-(CONN1-Pad47)" "unconnected-(CONN1-Pad48)" "unconnected-(CONN1-Pad49)" "unconnected-(CONN1-Pad50)" "unconnected-(CONN1-Pad51)" "unconnected-(CONN1-Pad52)"
+    "unconnected-(CONN1-Pad62)" "(slash)ISEL1" "(slash)ISEL" "(slash)INT86" "Net-(J3-Pad2)" "(slash)EPROM" "(slash)CWAIT" "(slash)CASH"
+    "(slash)CASL" "(slash)WER" "(slash)RAS3R" "(slash)RAS2R" "(slash)RAS1R" "(slash)RAS0R" "(slash)PPORT" "(slash)DDIN"
+    "(slash)TSO" "(slash)DBE" "unconnected-(U1-Pad13)" "unconnected-(U1-Pad14)" "unconnected-(U1-Pad21)" "unconnected-(U1-Pad23)" "(slash)RSTO" "unconnected-(U2-Pad8)"
+    "(slash)RD" "(slash)ICU" "(slash)RAMS" "(slash)INT32" "(slash)ADS" "(slash)RSTI" "unconnected-(U7-Pad2)" "unconnected-(U7-Pad6)"
+    "(slash)INT" "unconnected-(U7-Pad11)" "unconnected-(U7-Pad15)" "unconnected-(U8-Pad4)" "unconnected-(U8-Pad5)" "unconnected-(U8-Pad6)" "unconnected-(U8-Pad7)" "unconnected-(U8-Pad8)"
+    "unconnected-(U8-Pad11)" "(slash)WR" "unconnected-(U8-Pad33)" "unconnected-(U8-Pad34)" "unconnected-(U8-Pad35)" "unconnected-(U8-Pad36)" "unconnected-(U8-Pad37)" "unconnected-(U8-Pad38)"
+    "unconnected-(U17-Pad31)" "(slash)HBE" "(slash)FLT" "unconnected-(U17-Pad44)" "(slash)NMI" "unconnected-(U18-Pad13)" "unconnected-(U18-Pad14)" "unconnected-(U18-Pad15)"
+    "unconnected-(U18-Pad18)" "unconnected-(U18-Pad19)" "unconnected-(U19-Pad32)" "unconnected-(U4-Pad8)" "unconnected-(U4-Pad9)" "unconnected-(U4-Pad10)" "unconnected-(U22-Pad4)" "unconnected-(U22-Pad5)"
+    "unconnected-(U22-Pad6)" "unconnected-(U22-Pad8)" "unconnected-(U22-Pad9)" "unconnected-(U22-Pad10)" "unconnected-(U22-Pad11)" "unconnected-(U22-Pad12)" "unconnected-(U22-Pad13)" "unconnected-(U23-Pad24)"
+    "unconnected-(U24-Pad24)" "unconnected-(U25-Pad24)" "unconnected-(U26-Pad24)" "unconnected-(U27-Pad24)" "unconnected-(U28-Pad24)" "unconnected-(U29-Pad24)" "unconnected-(U30-Pad24)" "unconnected-(U21-Pad11)"
+    "unconnected-(U21-Pad12)" "unconnected-(U21-Pad13)" "unconnected-(U23-Pad31)" "unconnected-(U23-Pad32)" "unconnected-(U24-Pad31)" "unconnected-(U24-Pad32)" "unconnected-(U25-Pad31)" "unconnected-(U25-Pad32)"
+    "unconnected-(U26-Pad31)" "unconnected-(U26-Pad32)" "unconnected-(U27-Pad31)" "unconnected-(U27-Pad32)" "unconnected-(U28-Pad31)" "unconnected-(U28-Pad32)" "unconnected-(U29-Pad31)" "unconnected-(U29-Pad32)"
+    "unconnected-(U30-Pad31)" "unconnected-(U30-Pad32)" "Net-(RES1-Pad9)" "Net-(RES1-Pad10)" "Net-(RES1-Pad11)" "Net-(RES1-Pad12)" "Net-(RES1-Pad13)" "Net-(RES1-Pad14)"
+    "Net-(RES1-Pad15)" "Net-(RES1-Pad16)" "Net-(RES2-Pad9)" "Net-(RES2-Pad10)" "Net-(RES2-Pad11)" "Net-(RES2-Pad12)" "Net-(RES2-Pad13)" "Net-(RES2-Pad14)"
+    "Net-(RES2-Pad15)" "Net-(RES2-Pad16)" "Net-(J3-Pad6)" "Net-(U10-Pad2)" "Net-(J3-Pad9)" "Net-(J3-Pad10)" "Net-(J3-Pad13)" "Net-(J3-Pad14)"
+    "Net-(J5-Pad2)" "Net-(JP1-Pad2)"
+    (clearance_class default)
+    (via_rule default)
+    (rule
+      (width 250.0)
+    )
+    (layer_rule In1.Cu
+      (rule 
+        (width 0.0) 
+      )
+    )
+    (layer_rule In2.Cu
+      (rule 
+        (width 0.0) 
+      )
+    )
+    (circuit 
+      (use_layer Component Copper)
+    )
+  )
+  (class "kicad_default"
+    (clearance_class default)
+    (via_rule kicad_default)
+    (rule
+      (width 250.0)
+    )
+    (layer_rule In1.Cu
+      (rule 
+        (width 0.0) 
+      )
+    )
+    (layer_rule In2.Cu
+      (rule 
+        (width 0.0) 
+      )
+    )
+    (circuit 
+      (use_layer Component Copper)
+    )
+  )
+  (class Power
+    VCC GND
+    (clearance_class default)
+    (via_rule Power)
+    (rule
+      (width 1250.0)
+    )
+    (layer_rule In1.Cu
+      (rule 
+        (width 0.0) 
+      )
+    )
+    (layer_rule In2.Cu
+      (rule 
+        (width 0.0) 
+      )
+    )
+    (circuit 
+      (use_layer Component Copper)
+    )
+  )
+)

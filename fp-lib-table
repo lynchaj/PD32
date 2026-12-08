@@ -1,0 +1,4 @@
+(fp_lib_table
+  (lib (name "ISA_Bus_8_Bit")(type "KiCad")(uri "${KIPRJMOD}/ISA_Bus_8_Bit.pretty")(options "")(descr ""))
+  (lib (name "SIMM")(type "KiCad")(uri "${KIPRJMOD}/SIMM.pretty")(options "")(descr ""))
+)

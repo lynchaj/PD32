@@ -1,0 +1,3666 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<export version="E">
+  <design>
+    <source>C:\Users\Andrew\Desktop\System CD Updates\data\Old designs\PD32\PD32.kicad_sch</source>
+    <date>2/14/2024 9:48:31 AM</date>
+    <tool>Eeschema (6.0.11)</tool>
+    <sheet number="1" name="/" tstamps="/">
+      <title_block>
+        <title/>
+        <company/>
+        <rev/>
+        <date/>
+        <source>PD32.kicad_sch</source>
+        <comment number="1" value=""/>
+        <comment number="2" value=""/>
+        <comment number="3" value=""/>
+        <comment number="4" value=""/>
+        <comment number="5" value=""/>
+        <comment number="6" value=""/>
+        <comment number="7" value=""/>
+        <comment number="8" value=""/>
+        <comment number="9" value=""/>
+      </title_block>
+    </sheet>
+    <sheet number="2" name="/CPU/" tstamps="/00000000-0000-0000-0000-00005941c4d6/">
+      <title_block>
+        <title/>
+        <company/>
+        <rev/>
+        <date/>
+        <source>CPU.kicad_sch</source>
+        <comment number="1" value=""/>
+        <comment number="2" value=""/>
+        <comment number="3" value=""/>
+        <comment number="4" value=""/>
+        <comment number="5" value=""/>
+        <comment number="6" value=""/>
+        <comment number="7" value=""/>
+        <comment number="8" value=""/>
+        <comment number="9" value=""/>
+      </title_block>
+    </sheet>
+    <sheet number="3" name="/INT-ADD/" tstamps="/00000000-0000-0000-0000-00005941c661/">
+      <title_block>
+        <title/>
+        <company/>
+        <rev/>
+        <date/>
+        <source>INT-ADD.kicad_sch</source>
+        <comment number="1" value=""/>
+        <comment number="2" value=""/>
+        <comment number="3" value=""/>
+        <comment number="4" value=""/>
+        <comment number="5" value=""/>
+        <comment number="6" value=""/>
+        <comment number="7" value=""/>
+        <comment number="8" value=""/>
+        <comment number="9" value=""/>
+      </title_block>
+    </sheet>
+    <sheet number="4" name="/DRAM-EPROM/" tstamps="/00000000-0000-0000-0000-0000595809b4/">
+      <title_block>
+        <title/>
+        <company/>
+        <rev/>
+        <date/>
+        <source>DRAM-EPROM.kicad_sch</source>
+        <comment number="1" value=""/>
+        <comment number="2" value=""/>
+        <comment number="3" value=""/>
+        <comment number="4" value=""/>
+        <comment number="5" value=""/>
+        <comment number="6" value=""/>
+        <comment number="7" value=""/>
+        <comment number="8" value=""/>
+        <comment number="9" value=""/>
+      </title_block>
+    </sheet>
+    <sheet number="5" name="/DRAM-CON/" tstamps="/00000000-0000-0000-0000-00005941c7d0/">
+      <title_block>
+        <title/>
+        <company/>
+        <rev/>
+        <date/>
+        <source>DRAM-CON.kicad_sch</source>
+        <comment number="1" value=""/>
+        <comment number="2" value=""/>
+        <comment number="3" value=""/>
+        <comment number="4" value=""/>
+        <comment number="5" value=""/>
+        <comment number="6" value=""/>
+        <comment number="7" value=""/>
+        <comment number="8" value=""/>
+        <comment number="9" value=""/>
+      </title_block>
+    </sheet>
+  </design>
+  <components>
+    <comp ref="C3">
+      <value>100 uF</value>
+      <footprint>Capacitor_THT:CP_Radial_D4.0mm_P2.00mm</footprint>
+      <libsource lib="Device" part="C_Polarized" description="Polarized capacitor"/>
+      <property name="Sheetname" value=""/>
+      <property name="Sheetfile" value="PD32.kicad_sch"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>00000000-0000-0000-0000-0000596d9114</tstamps>
+    </comp>
+    <comp ref="C4">
+      <value>100 uF</value>
+      <footprint>Capacitor_THT:CP_Radial_D5.0mm_P2.50mm</footprint>
+      <libsource lib="Device" part="C_Polarized" description="Polarized capacitor"/>
+      <property name="Sheetname" value=""/>
+      <property name="Sheetfile" value="PD32.kicad_sch"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>00000000-0000-0000-0000-0000596d91e9</tstamps>
+    </comp>
+    <comp ref="C5">
+      <value>100 uF</value>
+      <footprint>Capacitor_THT:CP_Radial_D4.0mm_P2.00mm</footprint>
+      <libsource lib="Device" part="C_Polarized" description="Polarized capacitor"/>
+      <property name="Sheetname" value=""/>
+      <property name="Sheetfile" value="PD32.kicad_sch"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>00000000-0000-0000-0000-0000596d9281</tstamps>
+    </comp>
+    <comp ref="CONN1">
+      <value>BUSPC</value>
+      <footprint>ISA_Bus_8_Bit:BUS_PC</footprint>
+      <datasheet>https://en.wikipedia.org/wiki/Industry_Standard_Architecture</datasheet>
+      <libsource lib="Connector" part="Bus_ISA_8bit" description="8-bit ISA-PC bus connector"/>
+      <property name="Sheetname" value=""/>
+      <property name="Sheetfile" value="PD32.kicad_sch"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>00000000-0000-0000-0000-0000596e3611</tstamps>
+    </comp>
+    <comp ref="CONN2">
+      <value>Z80 INTERFACE</value>
+      <footprint>Connector_PinHeader_2.54mm:PinHeader_2x13_P2.54mm_Vertical</footprint>
+      <libsource lib="Connector_Generic" part="Conn_02x13_Odd_Even" description="Generic connector, double row, 02x13, odd/even pin numbering scheme (row 1 odd numbers, row 2 even numbers), script generated (kicad-library-utils/schlib/autogen/connector/)"/>
+      <property name="Sheetname" value=""/>
+      <property name="Sheetfile" value="PD32.kicad_sch"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>00000000-0000-0000-0000-0000596e39d7</tstamps>
+    </comp>
+    <comp ref="J2">
+      <value>INT SEL</value>
+      <footprint>Connector_PinHeader_2.54mm:PinHeader_2x06_P2.54mm_Vertical</footprint>
+      <libsource lib="Connector_Generic" part="Conn_02x06_Odd_Even" description="Generic connector, double row, 02x06, odd/even pin numbering scheme (row 1 odd numbers, row 2 even numbers), script generated (kicad-library-utils/schlib/autogen/connector/)"/>
+      <property name="Sheetname" value=""/>
+      <property name="Sheetfile" value="PD32.kicad_sch"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>00000000-0000-0000-0000-0000596d2e5c</tstamps>
+    </comp>
+    <comp ref="P1">
+      <value>CONN_1</value>
+      <footprint>MountingHole:MountingHole_3.2mm_M3_Pad</footprint>
+      <libsource lib="Mechanical" part="MountingHole_Pad" description="Mounting Hole with connection"/>
+      <property name="Sheetname" value=""/>
+      <property name="Sheetfile" value="PD32.kicad_sch"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>00000000-0000-0000-0000-0000596d96a0</tstamps>
+    </comp>
+    <comp ref="P2">
+      <value>CONN_1</value>
+      <footprint>MountingHole:MountingHole_3.2mm_M3_Pad</footprint>
+      <libsource lib="Mechanical" part="MountingHole_Pad" description="Mounting Hole with connection"/>
+      <property name="Sheetname" value=""/>
+      <property name="Sheetfile" value="PD32.kicad_sch"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>00000000-0000-0000-0000-0000596d9815</tstamps>
+    </comp>
+    <comp ref="C1">
+      <value>30 pF</value>
+      <footprint>Capacitor_THT:C_Rect_L4.0mm_W2.5mm_P2.50mm</footprint>
+      <libsource lib="Device" part="C" description="Unpolarized capacitor"/>
+      <property name="Sheetname" value="CPU"/>
+      <property name="Sheetfile" value="CPU.kicad_sch"/>
+      <sheetpath names="/CPU/" tstamps="/00000000-0000-0000-0000-00005941c4d6/"/>
+      <tstamps>00000000-0000-0000-0000-0000596bc06b</tstamps>
+    </comp>
+    <comp ref="C2">
+      <value>1 uF</value>
+      <footprint>Capacitor_THT:CP_Radial_D5.0mm_P2.50mm</footprint>
+      <libsource lib="Device" part="C_Polarized" description="Polarized capacitor"/>
+      <property name="Sheetname" value="CPU"/>
+      <property name="Sheetfile" value="CPU.kicad_sch"/>
+      <sheetpath names="/CPU/" tstamps="/00000000-0000-0000-0000-00005941c4d6/"/>
+      <tstamps>322501da-4e41-46d4-a3f2-37930bf70cb6</tstamps>
+    </comp>
+    <comp ref="C7">
+      <value>0.1 uF</value>
+      <footprint>Capacitor_THT:C_Rect_L7.0mm_W2.5mm_P5.00mm</footprint>
+      <libsource lib="Device" part="C" description="Unpolarized capacitor"/>
+      <property name="Sheetname" value="CPU"/>
+      <property name="Sheetfile" value="CPU.kicad_sch"/>
+      <sheetpath names="/CPU/" tstamps="/00000000-0000-0000-0000-00005941c4d6/"/>
+      <tstamps>00000000-0000-0000-0000-0000596dadc8</tstamps>
+    </comp>
+    <comp ref="C10">
+      <value>0.1 uF</value>
+      <footprint>Capacitor_THT:C_Rect_L7.0mm_W2.5mm_P5.00mm</footprint>
+      <libsource lib="Device" part="C" description="Unpolarized capacitor"/>
+      <property name="Sheetname" value="CPU"/>
+      <property name="Sheetfile" value="CPU.kicad_sch"/>
+      <sheetpath names="/CPU/" tstamps="/00000000-0000-0000-0000-00005941c4d6/"/>
+      <tstamps>00000000-0000-0000-0000-0000596dadcf</tstamps>
+    </comp>
+    <comp ref="C12">
+      <value>0.1 uF</value>
+      <footprint>Capacitor_THT:C_Rect_L7.0mm_W2.5mm_P5.00mm</footprint>
+      <libsource lib="Device" part="C" description="Unpolarized capacitor"/>
+      <property name="Sheetname" value="CPU"/>
+      <property name="Sheetfile" value="CPU.kicad_sch"/>
+      <sheetpath names="/CPU/" tstamps="/00000000-0000-0000-0000-00005941c4d6/"/>
+      <tstamps>00000000-0000-0000-0000-0000596dadd6</tstamps>
+    </comp>
+    <comp ref="C13">
+      <value>0.1 uF</value>
+      <footprint>Capacitor_THT:C_Rect_L7.0mm_W2.5mm_P5.00mm</footprint>
+      <libsource lib="Device" part="C" description="Unpolarized capacitor"/>
+      <property name="Sheetname" value="CPU"/>
+      <property name="Sheetfile" value="CPU.kicad_sch"/>
+      <sheetpath names="/CPU/" tstamps="/00000000-0000-0000-0000-00005941c4d6/"/>
+      <tstamps>00000000-0000-0000-0000-0000596daddd</tstamps>
+    </comp>
+    <comp ref="C15">
+      <value>25 pF</value>
+      <footprint>Capacitor_THT:C_Rect_L4.0mm_W2.5mm_P2.50mm</footprint>
+      <libsource lib="Device" part="C" description="Unpolarized capacitor"/>
+      <property name="Sheetname" value="CPU"/>
+      <property name="Sheetfile" value="CPU.kicad_sch"/>
+      <sheetpath names="/CPU/" tstamps="/00000000-0000-0000-0000-00005941c4d6/"/>
+      <tstamps>00000000-0000-0000-0000-0000596e5fb1</tstamps>
+    </comp>
+    <comp ref="C16">
+      <value>25 pF</value>
+      <footprint>Capacitor_THT:C_Rect_L4.0mm_W2.5mm_P2.50mm</footprint>
+      <libsource lib="Device" part="C" description="Unpolarized capacitor"/>
+      <property name="Sheetname" value="CPU"/>
+      <property name="Sheetfile" value="CPU.kicad_sch"/>
+      <sheetpath names="/CPU/" tstamps="/00000000-0000-0000-0000-00005941c4d6/"/>
+      <tstamps>00000000-0000-0000-0000-0000596e6031</tstamps>
+    </comp>
+    <comp ref="C21">
+      <value>1000 pF</value>
+      <footprint>Capacitor_THT:C_Rect_L4.0mm_W2.5mm_P2.50mm</footprint>
+      <libsource lib="Device" part="C" description="Unpolarized capacitor"/>
+      <property name="Sheetname" value="CPU"/>
+      <property name="Sheetfile" value="CPU.kicad_sch"/>
+      <sheetpath names="/CPU/" tstamps="/00000000-0000-0000-0000-00005941c4d6/"/>
+      <tstamps>278f7c18-79f2-4dd9-ae72-bd62cf1b75aa</tstamps>
+    </comp>
+    <comp ref="J6">
+      <value>EPROM WS</value>
+      <footprint>Connector_PinHeader_2.54mm:PinHeader_2x01_P2.54mm_Vertical</footprint>
+      <libsource lib="Jumper" part="Jumper_2_Bridged" description="Jumper, 2-pole, closed/bridged"/>
+      <property name="Sheetname" value="CPU"/>
+      <property name="Sheetfile" value="CPU.kicad_sch"/>
+      <sheetpath names="/CPU/" tstamps="/00000000-0000-0000-0000-00005941c4d6/"/>
+      <tstamps>00000000-0000-0000-0000-0000596be3df</tstamps>
+    </comp>
+    <comp ref="R4">
+      <value>10K</value>
+      <footprint>Resistor_THT:R_Axial_DIN0204_L3.6mm_D1.6mm_P7.62mm_Horizontal</footprint>
+      <libsource lib="Device" part="R" description="Resistor"/>
+      <property name="Sheetname" value="CPU"/>
+      <property name="Sheetfile" value="CPU.kicad_sch"/>
+      <sheetpath names="/CPU/" tstamps="/00000000-0000-0000-0000-00005941c4d6/"/>
+      <tstamps>00000000-0000-0000-0000-0000596c37f0</tstamps>
+    </comp>
+    <comp ref="R5">
+      <value>4700</value>
+      <footprint>Resistor_THT:R_Axial_DIN0204_L3.6mm_D1.6mm_P7.62mm_Horizontal</footprint>
+      <libsource lib="Device" part="R" description="Resistor"/>
+      <property name="Sheetname" value="CPU"/>
+      <property name="Sheetfile" value="CPU.kicad_sch"/>
+      <sheetpath names="/CPU/" tstamps="/00000000-0000-0000-0000-00005941c4d6/"/>
+      <tstamps>00000000-0000-0000-0000-0000596c271f</tstamps>
+    </comp>
+    <comp ref="R7">
+      <value>100</value>
+      <footprint>Resistor_THT:R_Axial_DIN0204_L3.6mm_D1.6mm_P7.62mm_Horizontal</footprint>
+      <libsource lib="Device" part="R" description="Resistor"/>
+      <property name="Sheetname" value="CPU"/>
+      <property name="Sheetfile" value="CPU.kicad_sch"/>
+      <sheetpath names="/CPU/" tstamps="/00000000-0000-0000-0000-00005941c4d6/"/>
+      <tstamps>00000000-0000-0000-0000-0000596bbd73</tstamps>
+    </comp>
+    <comp ref="R9">
+      <value>4700</value>
+      <footprint>Resistor_THT:R_Axial_DIN0204_L3.6mm_D1.6mm_P7.62mm_Horizontal</footprint>
+      <libsource lib="Device" part="R" description="Resistor"/>
+      <property name="Sheetname" value="CPU"/>
+      <property name="Sheetfile" value="CPU.kicad_sch"/>
+      <sheetpath names="/CPU/" tstamps="/00000000-0000-0000-0000-00005941c4d6/"/>
+      <tstamps>00000000-0000-0000-0000-0000596be112</tstamps>
+    </comp>
+    <comp ref="U13">
+      <value>NS32081</value>
+      <footprint>Package_DIP:DIP-24_W15.24mm_Socket</footprint>
+      <libsource lib="NS_32k" part="NS32081" description=""/>
+      <property name="Sheetname" value="CPU"/>
+      <property name="Sheetfile" value="CPU.kicad_sch"/>
+      <sheetpath names="/CPU/" tstamps="/00000000-0000-0000-0000-00005941c4d6/"/>
+      <tstamps>00000000-0000-0000-0000-0000569a3459</tstamps>
+    </comp>
+    <comp ref="U16">
+      <value>NS32201</value>
+      <footprint>Package_DIP:DIP-24_W15.24mm_Socket</footprint>
+      <libsource lib="NS_32k" part="NS32201" description=""/>
+      <property name="Sheetname" value="CPU"/>
+      <property name="Sheetfile" value="CPU.kicad_sch"/>
+      <sheetpath names="/CPU/" tstamps="/00000000-0000-0000-0000-00005941c4d6/"/>
+      <tstamps>00000000-0000-0000-0000-0000569a4a4f</tstamps>
+    </comp>
+    <comp ref="U17">
+      <value>NS32016</value>
+      <footprint>Package_DIP:DIP-48_W15.24mm_Socket</footprint>
+      <libsource lib="NS_32k" part="NS32016" description=""/>
+      <property name="Sheetname" value="CPU"/>
+      <property name="Sheetfile" value="CPU.kicad_sch"/>
+      <sheetpath names="/CPU/" tstamps="/00000000-0000-0000-0000-00005941c4d6/"/>
+      <tstamps>00000000-0000-0000-0000-000056998a03</tstamps>
+    </comp>
+    <comp ref="U19">
+      <value>NS32082</value>
+      <footprint>Package_DIP:DIP-48_W15.24mm_Socket</footprint>
+      <libsource lib="NS_32k" part="NS32082" description=""/>
+      <property name="Sheetname" value="CPU"/>
+      <property name="Sheetfile" value="CPU.kicad_sch"/>
+      <sheetpath names="/CPU/" tstamps="/00000000-0000-0000-0000-00005941c4d6/"/>
+      <tstamps>00000000-0000-0000-0000-0000569aa39e</tstamps>
+    </comp>
+    <comp ref="XTAL1">
+      <value>20MHz</value>
+      <footprint>Crystal:Crystal_HC49-4H_Vertical</footprint>
+      <libsource lib="Device" part="Crystal" description="Two pin crystal"/>
+      <property name="Sheetname" value="CPU"/>
+      <property name="Sheetfile" value="CPU.kicad_sch"/>
+      <sheetpath names="/CPU/" tstamps="/00000000-0000-0000-0000-00005941c4d6/"/>
+      <tstamps>00000000-0000-0000-0000-0000596bbe0e</tstamps>
+    </comp>
+    <comp ref="C18">
+      <value>0.1 uF</value>
+      <footprint>Capacitor_THT:C_Rect_L7.0mm_W2.5mm_P5.00mm</footprint>
+      <libsource lib="Device" part="C" description="Unpolarized capacitor"/>
+      <property name="Sheetname" value="INT-ADD"/>
+      <property name="Sheetfile" value="INT-ADD.kicad_sch"/>
+      <sheetpath names="/INT-ADD/" tstamps="/00000000-0000-0000-0000-00005941c661/"/>
+      <tstamps>00000000-0000-0000-0000-0000596de966</tstamps>
+    </comp>
+    <comp ref="C19">
+      <value>0.1 uF</value>
+      <footprint>Capacitor_THT:C_Rect_L7.0mm_W2.5mm_P5.00mm</footprint>
+      <libsource lib="Device" part="C" description="Unpolarized capacitor"/>
+      <property name="Sheetname" value="INT-ADD"/>
+      <property name="Sheetfile" value="INT-ADD.kicad_sch"/>
+      <sheetpath names="/INT-ADD/" tstamps="/00000000-0000-0000-0000-00005941c661/"/>
+      <tstamps>00000000-0000-0000-0000-0000596de96c</tstamps>
+    </comp>
+    <comp ref="C32">
+      <value>0.1 uF</value>
+      <footprint>Capacitor_THT:C_Rect_L7.0mm_W2.5mm_P5.00mm</footprint>
+      <libsource lib="Device" part="C" description="Unpolarized capacitor"/>
+      <property name="Sheetname" value="INT-ADD"/>
+      <property name="Sheetfile" value="INT-ADD.kicad_sch"/>
+      <sheetpath names="/INT-ADD/" tstamps="/00000000-0000-0000-0000-00005941c661/"/>
+      <tstamps>00000000-0000-0000-0000-0000594fc4cc</tstamps>
+    </comp>
+    <comp ref="C34">
+      <value>0.1 uF</value>
+      <footprint>Capacitor_THT:C_Rect_L7.0mm_W2.5mm_P5.00mm</footprint>
+      <libsource lib="Device" part="C" description="Unpolarized capacitor"/>
+      <property name="Sheetname" value="INT-ADD"/>
+      <property name="Sheetfile" value="INT-ADD.kicad_sch"/>
+      <sheetpath names="/INT-ADD/" tstamps="/00000000-0000-0000-0000-00005941c661/"/>
+      <tstamps>00000000-0000-0000-0000-0000594fc4d3</tstamps>
+    </comp>
+    <comp ref="C36">
+      <value>0.1 uF</value>
+      <footprint>Capacitor_THT:C_Rect_L7.0mm_W2.5mm_P5.00mm</footprint>
+      <libsource lib="Device" part="C" description="Unpolarized capacitor"/>
+      <property name="Sheetname" value="INT-ADD"/>
+      <property name="Sheetfile" value="INT-ADD.kicad_sch"/>
+      <sheetpath names="/INT-ADD/" tstamps="/00000000-0000-0000-0000-00005941c661/"/>
+      <tstamps>00000000-0000-0000-0000-0000594fc4da</tstamps>
+    </comp>
+    <comp ref="C38">
+      <value>0.1 uF</value>
+      <footprint>Capacitor_THT:C_Rect_L7.0mm_W2.5mm_P5.00mm</footprint>
+      <libsource lib="Device" part="C" description="Unpolarized capacitor"/>
+      <property name="Sheetname" value="INT-ADD"/>
+      <property name="Sheetfile" value="INT-ADD.kicad_sch"/>
+      <sheetpath names="/INT-ADD/" tstamps="/00000000-0000-0000-0000-00005941c661/"/>
+      <tstamps>00000000-0000-0000-0000-0000594fc4e1</tstamps>
+    </comp>
+    <comp ref="C40">
+      <value>0.1 uF</value>
+      <footprint>Capacitor_THT:C_Rect_L7.0mm_W2.5mm_P5.00mm</footprint>
+      <libsource lib="Device" part="C" description="Unpolarized capacitor"/>
+      <property name="Sheetname" value="INT-ADD"/>
+      <property name="Sheetfile" value="INT-ADD.kicad_sch"/>
+      <sheetpath names="/INT-ADD/" tstamps="/00000000-0000-0000-0000-00005941c661/"/>
+      <tstamps>00000000-0000-0000-0000-0000594fc4e8</tstamps>
+    </comp>
+    <comp ref="C42">
+      <value>0.1 uF</value>
+      <footprint>Capacitor_THT:C_Rect_L7.0mm_W2.5mm_P5.00mm</footprint>
+      <libsource lib="Device" part="C" description="Unpolarized capacitor"/>
+      <property name="Sheetname" value="INT-ADD"/>
+      <property name="Sheetfile" value="INT-ADD.kicad_sch"/>
+      <sheetpath names="/INT-ADD/" tstamps="/00000000-0000-0000-0000-00005941c661/"/>
+      <tstamps>00000000-0000-0000-0000-0000594fc4ef</tstamps>
+    </comp>
+    <comp ref="C44">
+      <value>0.1 uF</value>
+      <footprint>Capacitor_THT:C_Rect_L7.0mm_W2.5mm_P5.00mm</footprint>
+      <libsource lib="Device" part="C" description="Unpolarized capacitor"/>
+      <property name="Sheetname" value="INT-ADD"/>
+      <property name="Sheetfile" value="INT-ADD.kicad_sch"/>
+      <sheetpath names="/INT-ADD/" tstamps="/00000000-0000-0000-0000-00005941c661/"/>
+      <tstamps>00000000-0000-0000-0000-0000594fc4f6</tstamps>
+    </comp>
+    <comp ref="C46">
+      <value>0.1 uF</value>
+      <footprint>Capacitor_THT:C_Rect_L7.0mm_W2.5mm_P5.00mm</footprint>
+      <libsource lib="Device" part="C" description="Unpolarized capacitor"/>
+      <property name="Sheetname" value="INT-ADD"/>
+      <property name="Sheetfile" value="INT-ADD.kicad_sch"/>
+      <sheetpath names="/INT-ADD/" tstamps="/00000000-0000-0000-0000-00005941c661/"/>
+      <tstamps>00000000-0000-0000-0000-0000594fc4fd</tstamps>
+    </comp>
+    <comp ref="J4">
+      <value>MEM TST</value>
+      <footprint>Connector_PinHeader_2.54mm:PinHeader_2x01_P2.54mm_Vertical</footprint>
+      <libsource lib="Jumper" part="Jumper_2_Bridged" description="Jumper, 2-pole, closed/bridged"/>
+      <property name="Sheetname" value="INT-ADD"/>
+      <property name="Sheetfile" value="INT-ADD.kicad_sch"/>
+      <sheetpath names="/INT-ADD/" tstamps="/00000000-0000-0000-0000-00005941c661/"/>
+      <tstamps>00000000-0000-0000-0000-0000596c4ded</tstamps>
+    </comp>
+    <comp ref="LED1">
+      <value>PAR PRT</value>
+      <footprint>LED_THT:LED_D5.0mm</footprint>
+      <libsource lib="Device" part="LED" description="Light emitting diode"/>
+      <property name="Sheetname" value="INT-ADD"/>
+      <property name="Sheetfile" value="INT-ADD.kicad_sch"/>
+      <sheetpath names="/INT-ADD/" tstamps="/00000000-0000-0000-0000-00005941c661/"/>
+      <tstamps>00000000-0000-0000-0000-0000596d1d60</tstamps>
+    </comp>
+    <comp ref="R1">
+      <value>4700</value>
+      <footprint>Resistor_THT:R_Axial_DIN0204_L3.6mm_D1.6mm_P7.62mm_Horizontal</footprint>
+      <libsource lib="Device" part="R" description="Resistor"/>
+      <property name="Sheetname" value="INT-ADD"/>
+      <property name="Sheetfile" value="INT-ADD.kicad_sch"/>
+      <sheetpath names="/INT-ADD/" tstamps="/00000000-0000-0000-0000-00005941c661/"/>
+      <tstamps>00000000-0000-0000-0000-0000596c51f6</tstamps>
+    </comp>
+    <comp ref="R2">
+      <value>4700</value>
+      <footprint>Resistor_THT:R_Axial_DIN0204_L3.6mm_D1.6mm_P7.62mm_Horizontal</footprint>
+      <libsource lib="Device" part="R" description="Resistor"/>
+      <property name="Sheetname" value="INT-ADD"/>
+      <property name="Sheetfile" value="INT-ADD.kicad_sch"/>
+      <sheetpath names="/INT-ADD/" tstamps="/00000000-0000-0000-0000-00005941c661/"/>
+      <tstamps>00000000-0000-0000-0000-0000596c4a2e</tstamps>
+    </comp>
+    <comp ref="R3">
+      <value>4700</value>
+      <footprint>Resistor_THT:R_Axial_DIN0204_L3.6mm_D1.6mm_P7.62mm_Horizontal</footprint>
+      <libsource lib="Device" part="R" description="Resistor"/>
+      <property name="Sheetname" value="INT-ADD"/>
+      <property name="Sheetfile" value="INT-ADD.kicad_sch"/>
+      <sheetpath names="/INT-ADD/" tstamps="/00000000-0000-0000-0000-00005941c661/"/>
+      <tstamps>00000000-0000-0000-0000-0000596c499d</tstamps>
+    </comp>
+    <comp ref="R10">
+      <value>1000</value>
+      <footprint>Resistor_THT:R_Axial_DIN0204_L3.6mm_D1.6mm_P7.62mm_Horizontal</footprint>
+      <libsource lib="Device" part="R" description="Resistor"/>
+      <property name="Sheetname" value="INT-ADD"/>
+      <property name="Sheetfile" value="INT-ADD.kicad_sch"/>
+      <sheetpath names="/INT-ADD/" tstamps="/00000000-0000-0000-0000-00005941c661/"/>
+      <tstamps>00000000-0000-0000-0000-0000596d1e1d</tstamps>
+    </comp>
+    <comp ref="U1">
+      <value>PAL24</value>
+      <footprint>Package_DIP:DIP-24_W7.62mm_Socket</footprint>
+      <libsource lib="Logic_Programmable" part="PAL24" description="generic 24-pin Programmable Array Logic (PAL) device"/>
+      <property name="Sheetname" value="INT-ADD"/>
+      <property name="Sheetfile" value="INT-ADD.kicad_sch"/>
+      <sheetpath names="/INT-ADD/" tstamps="/00000000-0000-0000-0000-00005941c661/"/>
+      <tstamps>00000000-0000-0000-0000-0000596c8b62</tstamps>
+    </comp>
+    <comp ref="U2">
+      <value>74LS74</value>
+      <footprint>Package_DIP:DIP-14_W7.62mm_Socket</footprint>
+      <datasheet>74xx/74hc_hct74.pdf</datasheet>
+      <libsource lib="74xx" part="74LS74" description="Dual D Flip-flop, Set &amp; Reset"/>
+      <property name="Sheetname" value="INT-ADD"/>
+      <property name="Sheetfile" value="INT-ADD.kicad_sch"/>
+      <sheetpath names="/INT-ADD/" tstamps="/00000000-0000-0000-0000-00005941c661/"/>
+      <tstamps>00000000-0000-0000-0000-0000596cf2f3 83b88478-7e19-4983-b91f-1b8ca8914997 00000000-0000-0000-0000-0000596cf19b</tstamps>
+    </comp>
+    <comp ref="U3">
+      <value>PAL24</value>
+      <footprint>Package_DIP:DIP-24_W7.62mm_Socket</footprint>
+      <libsource lib="Logic_Programmable" part="PAL24" description="generic 24-pin Programmable Array Logic (PAL) device"/>
+      <property name="Sheetname" value="INT-ADD"/>
+      <property name="Sheetfile" value="INT-ADD.kicad_sch"/>
+      <sheetpath names="/INT-ADD/" tstamps="/00000000-0000-0000-0000-00005941c661/"/>
+      <tstamps>00000000-0000-0000-0000-0000596d29d9</tstamps>
+    </comp>
+    <comp ref="U4">
+      <value>74LS32</value>
+      <footprint>Package_DIP:DIP-14_W7.62mm_Socket</footprint>
+      <datasheet>http://www.ti.com/lit/gpn/sn74LS32</datasheet>
+      <libsource lib="74xx" part="74LS32" description="Quad 2-input OR"/>
+      <property name="Sheetname" value="INT-ADD"/>
+      <property name="Sheetfile" value="INT-ADD.kicad_sch"/>
+      <sheetpath names="/INT-ADD/" tstamps="/00000000-0000-0000-0000-00005941c661/"/>
+      <tstamps>00000000-0000-0000-0000-0000596d0f2d 00000000-0000-0000-0000-0000596d1983 6e2429b5-ba06-4333-be2a-15083f0e97e7 b69e1d2b-cd9e-464c-b4fc-24b60a0bd7e7 00000000-0000-0000-0000-0000596c972f</tstamps>
+    </comp>
+    <comp ref="U5">
+      <value>74LS646</value>
+      <footprint>Package_DIP:DIP-24_W7.62mm_Socket</footprint>
+      <libsource lib="74ls646" part="74LS646" description=""/>
+      <property name="Sheetname" value="INT-ADD"/>
+      <property name="Sheetfile" value="INT-ADD.kicad_sch"/>
+      <sheetpath names="/INT-ADD/" tstamps="/00000000-0000-0000-0000-00005941c661/"/>
+      <tstamps>00000000-0000-0000-0000-0000596cc9cb</tstamps>
+    </comp>
+    <comp ref="U6">
+      <value>74ALS00</value>
+      <footprint>Package_DIP:DIP-14_W7.62mm_Socket</footprint>
+      <datasheet>http://www.ti.com/lit/gpn/sn74ls00</datasheet>
+      <libsource lib="74xx" part="74LS00" description="quad 2-input NAND gate"/>
+      <property name="Sheetname" value="INT-ADD"/>
+      <property name="Sheetfile" value="INT-ADD.kicad_sch"/>
+      <sheetpath names="/INT-ADD/" tstamps="/00000000-0000-0000-0000-00005941c661/"/>
+      <tstamps>00000000-0000-0000-0000-0000596d652c faab859b-1e49-4a19-b811-63427a949860 00000000-0000-0000-0000-0000596d5cc2 00000000-0000-0000-0000-0000596c6026 00000000-0000-0000-0000-0000596c1fa7</tstamps>
+    </comp>
+    <comp ref="U7">
+      <value>74LS175</value>
+      <footprint>Package_DIP:DIP-16_W7.62mm_Socket</footprint>
+      <datasheet>http://www.ti.com/lit/gpn/sn74LS175</datasheet>
+      <libsource lib="74xx" part="74LS175" description="4-bit D Flip-Flop, reset"/>
+      <property name="Sheetname" value="INT-ADD"/>
+      <property name="Sheetfile" value="INT-ADD.kicad_sch"/>
+      <sheetpath names="/INT-ADD/" tstamps="/00000000-0000-0000-0000-00005941c661/"/>
+      <tstamps>00000000-0000-0000-0000-0000596c4246</tstamps>
+    </comp>
+    <comp ref="U8">
+      <value>NS32202</value>
+      <footprint>Package_DIP:DIP-40_W15.24mm_Socket</footprint>
+      <libsource lib="NS_32k" part="NS32202" description=""/>
+      <property name="Sheetname" value="INT-ADD"/>
+      <property name="Sheetfile" value="INT-ADD.kicad_sch"/>
+      <sheetpath names="/INT-ADD/" tstamps="/00000000-0000-0000-0000-00005941c661/"/>
+      <tstamps>00000000-0000-0000-0000-0000596beab3</tstamps>
+    </comp>
+    <comp ref="U14">
+      <value>74ALS573</value>
+      <footprint>Package_DIP:DIP-20_W7.62mm_Socket</footprint>
+      <datasheet>74xx/74hc573.pdf</datasheet>
+      <libsource lib="74xx" part="74LS573" description="8-bit Latch 3-state outputs"/>
+      <property name="Sheetname" value="INT-ADD"/>
+      <property name="Sheetfile" value="INT-ADD.kicad_sch"/>
+      <sheetpath names="/INT-ADD/" tstamps="/00000000-0000-0000-0000-00005941c661/"/>
+      <tstamps>00000000-0000-0000-0000-0000596bfdc1</tstamps>
+    </comp>
+    <comp ref="U15">
+      <value>74ALS573</value>
+      <footprint>Package_DIP:DIP-20_W7.62mm_Socket</footprint>
+      <datasheet>74xx/74hc573.pdf</datasheet>
+      <libsource lib="74xx" part="74LS573" description="8-bit Latch 3-state outputs"/>
+      <property name="Sheetname" value="INT-ADD"/>
+      <property name="Sheetfile" value="INT-ADD.kicad_sch"/>
+      <sheetpath names="/INT-ADD/" tstamps="/00000000-0000-0000-0000-00005941c661/"/>
+      <tstamps>00000000-0000-0000-0000-0000596c28fa</tstamps>
+    </comp>
+    <comp ref="C33">
+      <value>0.1 uF</value>
+      <footprint>Capacitor_THT:C_Rect_L7.0mm_W2.5mm_P5.00mm</footprint>
+      <libsource lib="Device" part="C" description="Unpolarized capacitor"/>
+      <property name="Sheetname" value="DRAM-EPROM"/>
+      <property name="Sheetfile" value="DRAM-EPROM.kicad_sch"/>
+      <sheetpath names="/DRAM-EPROM/" tstamps="/00000000-0000-0000-0000-0000595809b4/"/>
+      <tstamps>00000000-0000-0000-0000-0000594fc961</tstamps>
+    </comp>
+    <comp ref="C35">
+      <value>0.1 uF</value>
+      <footprint>Capacitor_THT:C_Rect_L7.0mm_W2.5mm_P5.00mm</footprint>
+      <libsource lib="Device" part="C" description="Unpolarized capacitor"/>
+      <property name="Sheetname" value="DRAM-EPROM"/>
+      <property name="Sheetfile" value="DRAM-EPROM.kicad_sch"/>
+      <sheetpath names="/DRAM-EPROM/" tstamps="/00000000-0000-0000-0000-0000595809b4/"/>
+      <tstamps>00000000-0000-0000-0000-0000594fc968</tstamps>
+    </comp>
+    <comp ref="J5">
+      <value>EPROM</value>
+      <footprint>Connector_PinHeader_2.54mm:PinHeader_2x02_P2.54mm_Vertical</footprint>
+      <libsource lib="Connector_Generic" part="Conn_02x02_Odd_Even" description="Generic connector, double row, 02x02, odd/even pin numbering scheme (row 1 odd numbers, row 2 even numbers), script generated (kicad-library-utils/schlib/autogen/connector/)"/>
+      <property name="Sheetname" value="DRAM-EPROM"/>
+      <property name="Sheetfile" value="DRAM-EPROM.kicad_sch"/>
+      <sheetpath names="/DRAM-EPROM/" tstamps="/00000000-0000-0000-0000-0000595809b4/"/>
+      <tstamps>00000000-0000-0000-0000-0000596d81c3</tstamps>
+    </comp>
+    <comp ref="JP1">
+      <value>VPP</value>
+      <footprint>Connector_PinHeader_2.54mm:PinHeader_1x02_P2.54mm_Vertical</footprint>
+      <libsource lib="Jumper" part="Jumper_2_Bridged" description="Jumper, 2-pole, closed/bridged"/>
+      <property name="Sheetname" value="DRAM-EPROM"/>
+      <property name="Sheetfile" value="DRAM-EPROM.kicad_sch"/>
+      <sheetpath names="/DRAM-EPROM/" tstamps="/00000000-0000-0000-0000-0000595809b4/"/>
+      <tstamps>4ec8d315-217b-4787-a3fe-b5e9dabc335d</tstamps>
+    </comp>
+    <comp ref="U11">
+      <value>27256</value>
+      <footprint>Package_DIP:DIP-28_W15.24mm_Socket</footprint>
+      <datasheet>http://datasheet.octopart.com/D27256-2-Intel-datasheet-17852618.pdf</datasheet>
+      <libsource lib="Memory_EPROM" part="27256" description="UV Erasable EPROM 256 KiBit, [Obsolete 2000-11]"/>
+      <property name="Sheetname" value="DRAM-EPROM"/>
+      <property name="Sheetfile" value="DRAM-EPROM.kicad_sch"/>
+      <sheetpath names="/DRAM-EPROM/" tstamps="/00000000-0000-0000-0000-0000595809b4/"/>
+      <tstamps>00000000-0000-0000-0000-0000596d6ff3</tstamps>
+    </comp>
+    <comp ref="U12">
+      <value>27256</value>
+      <footprint>Package_DIP:DIP-28_W15.24mm_Socket</footprint>
+      <datasheet>http://datasheet.octopart.com/D27256-2-Intel-datasheet-17852618.pdf</datasheet>
+      <libsource lib="Memory_EPROM" part="27256" description="UV Erasable EPROM 256 KiBit, [Obsolete 2000-11]"/>
+      <property name="Sheetname" value="DRAM-EPROM"/>
+      <property name="Sheetfile" value="DRAM-EPROM.kicad_sch"/>
+      <sheetpath names="/DRAM-EPROM/" tstamps="/00000000-0000-0000-0000-0000595809b4/"/>
+      <tstamps>00000000-0000-0000-0000-0000596d6f1b</tstamps>
+    </comp>
+    <comp ref="U23">
+      <value>SIMM</value>
+      <footprint>SIMM:SIMM</footprint>
+      <libsource lib="NS_32k" part="SIMM" description=""/>
+      <property name="Sheetname" value="DRAM-EPROM"/>
+      <property name="Sheetfile" value="DRAM-EPROM.kicad_sch"/>
+      <sheetpath names="/DRAM-EPROM/" tstamps="/00000000-0000-0000-0000-0000595809b4/"/>
+      <tstamps>00000000-0000-0000-0000-0000596d4277</tstamps>
+    </comp>
+    <comp ref="U24">
+      <value>SIMM</value>
+      <footprint>SIMM:SIMM</footprint>
+      <libsource lib="NS_32k" part="SIMM" description=""/>
+      <property name="Sheetname" value="DRAM-EPROM"/>
+      <property name="Sheetfile" value="DRAM-EPROM.kicad_sch"/>
+      <sheetpath names="/DRAM-EPROM/" tstamps="/00000000-0000-0000-0000-0000595809b4/"/>
+      <tstamps>00000000-0000-0000-0000-0000596d4f7e</tstamps>
+    </comp>
+    <comp ref="U25">
+      <value>SIMM</value>
+      <footprint>SIMM:SIMM</footprint>
+      <libsource lib="NS_32k" part="SIMM" description=""/>
+      <property name="Sheetname" value="DRAM-EPROM"/>
+      <property name="Sheetfile" value="DRAM-EPROM.kicad_sch"/>
+      <sheetpath names="/DRAM-EPROM/" tstamps="/00000000-0000-0000-0000-0000595809b4/"/>
+      <tstamps>00000000-0000-0000-0000-0000596d548f</tstamps>
+    </comp>
+    <comp ref="U26">
+      <value>SIMM</value>
+      <footprint>SIMM:SIMM</footprint>
+      <libsource lib="NS_32k" part="SIMM" description=""/>
+      <property name="Sheetname" value="DRAM-EPROM"/>
+      <property name="Sheetfile" value="DRAM-EPROM.kicad_sch"/>
+      <sheetpath names="/DRAM-EPROM/" tstamps="/00000000-0000-0000-0000-0000595809b4/"/>
+      <tstamps>00000000-0000-0000-0000-0000596d54c4</tstamps>
+    </comp>
+    <comp ref="U27">
+      <value>SIMM</value>
+      <footprint>SIMM:SIMM</footprint>
+      <libsource lib="NS_32k" part="SIMM" description=""/>
+      <property name="Sheetname" value="DRAM-EPROM"/>
+      <property name="Sheetfile" value="DRAM-EPROM.kicad_sch"/>
+      <sheetpath names="/DRAM-EPROM/" tstamps="/00000000-0000-0000-0000-0000595809b4/"/>
+      <tstamps>00000000-0000-0000-0000-0000596d5bcc</tstamps>
+    </comp>
+    <comp ref="U28">
+      <value>SIMM</value>
+      <footprint>SIMM:SIMM</footprint>
+      <libsource lib="NS_32k" part="SIMM" description=""/>
+      <property name="Sheetname" value="DRAM-EPROM"/>
+      <property name="Sheetfile" value="DRAM-EPROM.kicad_sch"/>
+      <sheetpath names="/DRAM-EPROM/" tstamps="/00000000-0000-0000-0000-0000595809b4/"/>
+      <tstamps>00000000-0000-0000-0000-0000596d5c01</tstamps>
+    </comp>
+    <comp ref="U29">
+      <value>SIMM</value>
+      <footprint>SIMM:SIMM</footprint>
+      <libsource lib="" part="SIMM_5" description=""/>
+      <property name="Sheetname" value="DRAM-EPROM"/>
+      <property name="Sheetfile" value="DRAM-EPROM.kicad_sch"/>
+      <sheetpath names="/DRAM-EPROM/" tstamps="/00000000-0000-0000-0000-0000595809b4/"/>
+      <tstamps>00000000-0000-0000-0000-0000596d5c36</tstamps>
+    </comp>
+    <comp ref="U30">
+      <value>SIMM</value>
+      <footprint>SIMM:SIMM</footprint>
+      <libsource lib="" part="SIMM_6" description=""/>
+      <property name="Sheetname" value="DRAM-EPROM"/>
+      <property name="Sheetfile" value="DRAM-EPROM.kicad_sch"/>
+      <sheetpath names="/DRAM-EPROM/" tstamps="/00000000-0000-0000-0000-0000595809b4/"/>
+      <tstamps>00000000-0000-0000-0000-0000596d5c6b</tstamps>
+    </comp>
+    <comp ref="C6">
+      <value>0.1 uF</value>
+      <footprint>Capacitor_THT:C_Rect_L7.0mm_W2.5mm_P5.00mm</footprint>
+      <libsource lib="Device" part="C" description="Unpolarized capacitor"/>
+      <property name="Sheetname" value="DRAM-CON"/>
+      <property name="Sheetfile" value="DRAM-CON.kicad_sch"/>
+      <sheetpath names="/DRAM-CON/" tstamps="/00000000-0000-0000-0000-00005941c7d0/"/>
+      <tstamps>00000000-0000-0000-0000-0000594f9d0a</tstamps>
+    </comp>
+    <comp ref="C8">
+      <value>1 uF</value>
+      <footprint>Capacitor_THT:C_Rect_L7.0mm_W2.5mm_P5.00mm</footprint>
+      <libsource lib="Device" part="C" description="Unpolarized capacitor"/>
+      <property name="Sheetname" value="DRAM-CON"/>
+      <property name="Sheetfile" value="DRAM-CON.kicad_sch"/>
+      <sheetpath names="/DRAM-CON/" tstamps="/00000000-0000-0000-0000-00005941c7d0/"/>
+      <tstamps>00000000-0000-0000-0000-0000594e955e</tstamps>
+    </comp>
+    <comp ref="C9">
+      <value>1 uF</value>
+      <footprint>Capacitor_THT:CP_Radial_D4.0mm_P2.00mm</footprint>
+      <libsource lib="Device" part="C_Polarized" description="Polarized capacitor"/>
+      <property name="Sheetname" value="DRAM-CON"/>
+      <property name="Sheetfile" value="DRAM-CON.kicad_sch"/>
+      <sheetpath names="/DRAM-CON/" tstamps="/00000000-0000-0000-0000-00005941c7d0/"/>
+      <tstamps>00000000-0000-0000-0000-0000594e96a4</tstamps>
+    </comp>
+    <comp ref="C11">
+      <value>0.1 uF</value>
+      <footprint>Capacitor_THT:C_Rect_L7.0mm_W2.5mm_P5.00mm</footprint>
+      <libsource lib="Device" part="C" description="Unpolarized capacitor"/>
+      <property name="Sheetname" value="DRAM-CON"/>
+      <property name="Sheetfile" value="DRAM-CON.kicad_sch"/>
+      <sheetpath names="/DRAM-CON/" tstamps="/00000000-0000-0000-0000-00005941c7d0/"/>
+      <tstamps>00000000-0000-0000-0000-0000594f9d10</tstamps>
+    </comp>
+    <comp ref="C14">
+      <value>0.1 uF</value>
+      <footprint>Capacitor_THT:C_Rect_L7.0mm_W2.5mm_P5.00mm</footprint>
+      <libsource lib="Device" part="C" description="Unpolarized capacitor"/>
+      <property name="Sheetname" value="DRAM-CON"/>
+      <property name="Sheetfile" value="DRAM-CON.kicad_sch"/>
+      <sheetpath names="/DRAM-CON/" tstamps="/00000000-0000-0000-0000-00005941c7d0/"/>
+      <tstamps>00000000-0000-0000-0000-0000594f9d16</tstamps>
+    </comp>
+    <comp ref="C17">
+      <value>0.1 uF</value>
+      <footprint>Capacitor_THT:C_Rect_L7.0mm_W2.5mm_P5.00mm</footprint>
+      <libsource lib="Device" part="C" description="Unpolarized capacitor"/>
+      <property name="Sheetname" value="DRAM-CON"/>
+      <property name="Sheetfile" value="DRAM-CON.kicad_sch"/>
+      <sheetpath names="/DRAM-CON/" tstamps="/00000000-0000-0000-0000-00005941c7d0/"/>
+      <tstamps>00000000-0000-0000-0000-0000594f9d1c</tstamps>
+    </comp>
+    <comp ref="C20">
+      <value>0.1 uF</value>
+      <footprint>Capacitor_THT:C_Rect_L7.0mm_W2.5mm_P5.00mm</footprint>
+      <libsource lib="Device" part="C" description="Unpolarized capacitor"/>
+      <property name="Sheetname" value="DRAM-CON"/>
+      <property name="Sheetfile" value="DRAM-CON.kicad_sch"/>
+      <sheetpath names="/DRAM-CON/" tstamps="/00000000-0000-0000-0000-00005941c7d0/"/>
+      <tstamps>00000000-0000-0000-0000-0000594f9d22</tstamps>
+    </comp>
+    <comp ref="J1">
+      <value>/ISEL</value>
+      <footprint>Connector_PinHeader_2.54mm:PinHeader_2x02_P2.54mm_Vertical</footprint>
+      <libsource lib="Connector_Generic" part="Conn_02x02_Odd_Even" description="Generic connector, double row, 02x02, odd/even pin numbering scheme (row 1 odd numbers, row 2 even numbers), script generated (kicad-library-utils/schlib/autogen/connector/)"/>
+      <property name="Sheetname" value="DRAM-CON"/>
+      <property name="Sheetfile" value="DRAM-CON.kicad_sch"/>
+      <sheetpath names="/DRAM-CON/" tstamps="/00000000-0000-0000-0000-00005941c7d0/"/>
+      <tstamps>00000000-0000-0000-0000-0000596f57fd</tstamps>
+    </comp>
+    <comp ref="J3">
+      <value>IO ADDR</value>
+      <footprint>Connector_PinHeader_2.54mm:PinHeader_2x08_P2.54mm_Vertical</footprint>
+      <libsource lib="Connector_Generic" part="Conn_02x08_Odd_Even" description="Generic connector, double row, 02x08, odd/even pin numbering scheme (row 1 odd numbers, row 2 even numbers), script generated (kicad-library-utils/schlib/autogen/connector/)"/>
+      <property name="Sheetname" value="DRAM-CON"/>
+      <property name="Sheetfile" value="DRAM-CON.kicad_sch"/>
+      <sheetpath names="/DRAM-CON/" tstamps="/00000000-0000-0000-0000-00005941c7d0/"/>
+      <tstamps>00000000-0000-0000-0000-0000596f52e9</tstamps>
+    </comp>
+    <comp ref="J7">
+      <value>ADD WS</value>
+      <footprint>Connector_PinHeader_2.54mm:PinHeader_2x01_P2.54mm_Vertical</footprint>
+      <libsource lib="Jumper" part="Jumper_2_Bridged" description="Jumper, 2-pole, closed/bridged"/>
+      <property name="Sheetname" value="DRAM-CON"/>
+      <property name="Sheetfile" value="DRAM-CON.kicad_sch"/>
+      <sheetpath names="/DRAM-CON/" tstamps="/00000000-0000-0000-0000-00005941c7d0/"/>
+      <tstamps>00000000-0000-0000-0000-0000596ea237</tstamps>
+    </comp>
+    <comp ref="R6">
+      <value>4700</value>
+      <footprint>Resistor_THT:R_Axial_DIN0204_L3.6mm_D1.6mm_P7.62mm_Horizontal</footprint>
+      <libsource lib="Device" part="R" description="Resistor"/>
+      <property name="Sheetname" value="DRAM-CON"/>
+      <property name="Sheetfile" value="DRAM-CON.kicad_sch"/>
+      <sheetpath names="/DRAM-CON/" tstamps="/00000000-0000-0000-0000-00005941c7d0/"/>
+      <tstamps>00000000-0000-0000-0000-0000596ea63f</tstamps>
+    </comp>
+    <comp ref="R8">
+      <value>4700</value>
+      <footprint>Resistor_THT:R_Axial_DIN0204_L3.6mm_D1.6mm_P7.62mm_Horizontal</footprint>
+      <libsource lib="Device" part="R" description="Resistor"/>
+      <property name="Sheetname" value="DRAM-CON"/>
+      <property name="Sheetfile" value="DRAM-CON.kicad_sch"/>
+      <sheetpath names="/DRAM-CON/" tstamps="/00000000-0000-0000-0000-00005941c7d0/"/>
+      <tstamps>00000000-0000-0000-0000-0000596ea197</tstamps>
+    </comp>
+    <comp ref="RES1">
+      <value>33</value>
+      <footprint>Package_DIP:DIP-16_W7.62mm_Socket</footprint>
+      <libsource lib="Device" part="R_Pack08" description="8 resistor network, parallel topology"/>
+      <property name="Sheetname" value="DRAM-CON"/>
+      <property name="Sheetfile" value="DRAM-CON.kicad_sch"/>
+      <sheetpath names="/DRAM-CON/" tstamps="/00000000-0000-0000-0000-00005941c7d0/"/>
+      <tstamps>00000000-0000-0000-0000-0000594f1ac6</tstamps>
+    </comp>
+    <comp ref="RES2">
+      <value>33</value>
+      <footprint>Package_DIP:DIP-16_W7.62mm_Socket</footprint>
+      <libsource lib="Device" part="R_Pack08" description="8 resistor network, parallel topology"/>
+      <property name="Sheetname" value="DRAM-CON"/>
+      <property name="Sheetfile" value="DRAM-CON.kicad_sch"/>
+      <sheetpath names="/DRAM-CON/" tstamps="/00000000-0000-0000-0000-00005941c7d0/"/>
+      <tstamps>00000000-0000-0000-0000-0000594f1ee2</tstamps>
+    </comp>
+    <comp ref="U9">
+      <value>74LS30</value>
+      <footprint>Package_DIP:DIP-14_W7.62mm_Socket</footprint>
+      <datasheet>http://www.ti.com/lit/gpn/sn74LS30</datasheet>
+      <libsource lib="74xx" part="74LS30" description="8-input NAND"/>
+      <property name="Sheetname" value="DRAM-CON"/>
+      <property name="Sheetfile" value="DRAM-CON.kicad_sch"/>
+      <sheetpath names="/DRAM-CON/" tstamps="/00000000-0000-0000-0000-00005941c7d0/"/>
+      <tstamps>d9ab7526-38a6-4d2b-973d-79e9a9d6a564 00000000-0000-0000-0000-0000596f53ab</tstamps>
+    </comp>
+    <comp ref="U10">
+      <value>74LS04</value>
+      <footprint>Package_DIP:DIP-14_W7.62mm_Socket</footprint>
+      <datasheet>http://www.ti.com/lit/gpn/sn74LS04</datasheet>
+      <libsource lib="74xx" part="74LS04" description="Hex Inverter"/>
+      <property name="Sheetname" value="DRAM-CON"/>
+      <property name="Sheetfile" value="DRAM-CON.kicad_sch"/>
+      <sheetpath names="/DRAM-CON/" tstamps="/00000000-0000-0000-0000-00005941c7d0/"/>
+      <tstamps>00000000-0000-0000-0000-0000596f7ebb 00000000-0000-0000-0000-0000596f7ec8 00000000-0000-0000-0000-0000596f7eb3 00000000-0000-0000-0000-0000596f79ed 00000000-0000-0000-0000-0000596f7467 e6ce05dd-62de-4d74-bbb5-0afeeb198298 00000000-0000-0000-0000-0000596f4753</tstamps>
+    </comp>
+    <comp ref="U18">
+      <value>PAL20</value>
+      <footprint>Package_DIP:DIP-20_W7.62mm_Socket</footprint>
+      <libsource lib="Logic_Programmable" part="PAL20" description="generic 20-pin Programmable Array Logic (PAL) device"/>
+      <property name="Sheetname" value="DRAM-CON"/>
+      <property name="Sheetfile" value="DRAM-CON.kicad_sch"/>
+      <sheetpath names="/DRAM-CON/" tstamps="/00000000-0000-0000-0000-00005941c7d0/"/>
+      <tstamps>00000000-0000-0000-0000-0000596e4844</tstamps>
+    </comp>
+    <comp ref="U20">
+      <value>DP8419</value>
+      <footprint>Package_DIP:DIP-48_W15.24mm_Socket</footprint>
+      <libsource lib="dp8419" part="DP8419" description=""/>
+      <property name="Sheetname" value="DRAM-CON"/>
+      <property name="Sheetfile" value="DRAM-CON.kicad_sch"/>
+      <sheetpath names="/DRAM-CON/" tstamps="/00000000-0000-0000-0000-00005941c7d0/"/>
+      <tstamps>00000000-0000-0000-0000-0000594e664e</tstamps>
+    </comp>
+    <comp ref="U21">
+      <value>74S32</value>
+      <footprint>Package_DIP:DIP-14_W7.62mm_Socket</footprint>
+      <datasheet>http://www.ti.com/lit/gpn/sn74LS32</datasheet>
+      <libsource lib="74xx" part="74LS32" description="Quad 2-input OR"/>
+      <property name="Sheetname" value="DRAM-CON"/>
+      <property name="Sheetfile" value="DRAM-CON.kicad_sch"/>
+      <sheetpath names="/DRAM-CON/" tstamps="/00000000-0000-0000-0000-00005941c7d0/"/>
+      <tstamps>fdb3f9ef-a036-4027-b0ce-5b636e8effa2 95a784ed-d5d5-4c55-a664-844aa01941cc 00000000-0000-0000-0000-0000596ee401 00000000-0000-0000-0000-0000596ee2ef 00000000-0000-0000-0000-0000596edfe7</tstamps>
+    </comp>
+    <comp ref="U22">
+      <value>74LS08</value>
+      <footprint>Package_DIP:DIP-14_W7.62mm_Socket</footprint>
+      <datasheet>http://www.ti.com/lit/gpn/sn74LS08</datasheet>
+      <libsource lib="74xx" part="74LS08" description="Quad And2"/>
+      <property name="Sheetname" value="DRAM-CON"/>
+      <property name="Sheetfile" value="DRAM-CON.kicad_sch"/>
+      <sheetpath names="/DRAM-CON/" tstamps="/00000000-0000-0000-0000-00005941c7d0/"/>
+      <tstamps>eb3f050b-4a1a-4c80-9306-1477f66ec725 be93b4a1-b818-4312-bf44-781b2d3671aa daea1377-51a4-4486-bb0e-8189477357d5 8ea388ae-da26-4585-813e-14a3f12903d7 00000000-0000-0000-0000-0000596f02ad</tstamps>
+    </comp>
+  </components>
+  <libparts>
+    <libpart lib="" part="SIMM_5">
+      <fields>
+        <field name="Reference">U</field>
+        <field name="Value">SIMM_5</field>
+      </fields>
+      <pins>
+        <pin num="1" name="VCC" type="power_in"/>
+        <pin num="2" name="CAS" type="input"/>
+        <pin num="3" name="DQ0" type="tri_state"/>
+        <pin num="4" name="A0" type="input"/>
+        <pin num="5" name="A1" type="input"/>
+        <pin num="6" name="DQ1" type="tri_state"/>
+        <pin num="7" name="A2" type="input"/>
+        <pin num="8" name="A3" type="input"/>
+        <pin num="9" name="GND" type="power_in"/>
+        <pin num="10" name="DQ2" type="tri_state"/>
+        <pin num="11" name="A4" type="input"/>
+        <pin num="12" name="A5" type="input"/>
+        <pin num="13" name="DQ3" type="tri_state"/>
+        <pin num="14" name="A6" type="input"/>
+        <pin num="15" name="A7" type="input"/>
+        <pin num="16" name="DQ4" type="tri_state"/>
+        <pin num="17" name="A8" type="input"/>
+        <pin num="18" name="A9" type="input"/>
+        <pin num="19" name="A10" type="input"/>
+        <pin num="20" name="DQ5" type="tri_state"/>
+        <pin num="21" name="WR" type="input"/>
+        <pin num="22" name="GND" type="power_in"/>
+        <pin num="23" name="DQ6" type="tri_state"/>
+        <pin num="24" name="NC" type="no_connect"/>
+        <pin num="25" name="DQ7" type="input"/>
+        <pin num="26" name="QP" type="tri_state"/>
+        <pin num="27" name="RAS" type="input"/>
+        <pin num="28" name="CASP" type="input"/>
+        <pin num="29" name="DP" type="input"/>
+        <pin num="30" name="VCC" type="power_in"/>
+        <pin num="31" name="NC" type="no_connect"/>
+        <pin num="32" name="NC" type="no_connect"/>
+      </pins>
+    </libpart>
+    <libpart lib="" part="SIMM_6">
+      <fields>
+        <field name="Reference">U</field>
+        <field name="Value">SIMM_6</field>
+      </fields>
+      <pins>
+        <pin num="1" name="VCC" type="power_in"/>
+        <pin num="2" name="CAS" type="input"/>
+        <pin num="3" name="DQ0" type="tri_state"/>
+        <pin num="4" name="A0" type="input"/>
+        <pin num="5" name="A1" type="input"/>
+        <pin num="6" name="DQ1" type="tri_state"/>
+        <pin num="7" name="A2" type="input"/>
+        <pin num="8" name="A3" type="input"/>
+        <pin num="9" name="GND" type="power_in"/>
+        <pin num="10" name="DQ2" type="tri_state"/>
+        <pin num="11" name="A4" type="input"/>
+        <pin num="12" name="A5" type="input"/>
+        <pin num="13" name="DQ3" type="tri_state"/>
+        <pin num="14" name="A6" type="input"/>
+        <pin num="15" name="A7" type="input"/>
+        <pin num="16" name="DQ4" type="tri_state"/>
+        <pin num="17" name="A8" type="input"/>
+        <pin num="18" name="A9" type="input"/>
+        <pin num="19" name="A10" type="input"/>
+        <pin num="20" name="DQ5" type="tri_state"/>
+        <pin num="21" name="WR" type="input"/>
+        <pin num="22" name="GND" type="power_in"/>
+        <pin num="23" name="DQ6" type="tri_state"/>
+        <pin num="24" name="NC" type="no_connect"/>
+        <pin num="25" name="DQ7" type="input"/>
+        <pin num="26" name="QP" type="tri_state"/>
+        <pin num="27" name="RAS" type="input"/>
+        <pin num="28" name="CASP" type="input"/>
+        <pin num="29" name="DP" type="input"/>
+        <pin num="30" name="VCC" type="power_in"/>
+        <pin num="31" name="NC" type="no_connect"/>
+        <pin num="32" name="NC" type="no_connect"/>
+      </pins>
+    </libpart>
+    <libpart lib="74ls646" part="74LS646">
+      <fields>
+        <field name="Reference">U</field>
+        <field name="Value">74LS646</field>
+      </fields>
+      <pins>
+        <pin num="1" name="CAB" type="input"/>
+        <pin num="2" name="SAB" type="input"/>
+        <pin num="3" name="DIR" type="input"/>
+        <pin num="4" name="A1" type="bidirectional"/>
+        <pin num="5" name="A2" type="bidirectional"/>
+        <pin num="6" name="A3" type="bidirectional"/>
+        <pin num="7" name="A4" type="bidirectional"/>
+        <pin num="8" name="A5" type="bidirectional"/>
+        <pin num="9" name="A6" type="bidirectional"/>
+        <pin num="10" name="A7" type="bidirectional"/>
+        <pin num="11" name="A8" type="bidirectional"/>
+        <pin num="12" name="GND" type="power_in"/>
+        <pin num="13" name="B8" type="bidirectional"/>
+        <pin num="14" name="B7" type="bidirectional"/>
+        <pin num="15" name="B6" type="bidirectional"/>
+        <pin num="16" name="B5" type="bidirectional"/>
+        <pin num="17" name="B4" type="bidirectional"/>
+        <pin num="18" name="B3" type="bidirectional"/>
+        <pin num="19" name="B2" type="bidirectional"/>
+        <pin num="20" name="B1" type="bidirectional"/>
+        <pin num="21" name="/G" type="input"/>
+        <pin num="22" name="SBA" type="input"/>
+        <pin num="23" name="CBA" type="input"/>
+        <pin num="24" name="VCC" type="power_in"/>
+      </pins>
+    </libpart>
+    <libpart lib="74xx" part="74LS00">
+      <description>quad 2-input NAND gate</description>
+      <docs>http://www.ti.com/lit/gpn/sn74ls00</docs>
+      <footprints>
+        <fp>DIP*W7.62mm*</fp>
+        <fp>SO14*</fp>
+      </footprints>
+      <fields>
+        <field name="Reference">U</field>
+        <field name="Value">74LS00</field>
+        <field name="Datasheet">http://www.ti.com/lit/gpn/sn74ls00</field>
+      </fields>
+      <pins>
+        <pin num="1" name="" type="input"/>
+        <pin num="2" name="" type="input"/>
+        <pin num="3" name="" type="output"/>
+        <pin num="4" name="" type="input"/>
+        <pin num="5" name="" type="input"/>
+        <pin num="6" name="" type="output"/>
+        <pin num="7" name="GND" type="power_in"/>
+        <pin num="8" name="" type="output"/>
+        <pin num="9" name="" type="input"/>
+        <pin num="10" name="" type="input"/>
+        <pin num="11" name="" type="output"/>
+        <pin num="12" name="" type="input"/>
+        <pin num="13" name="" type="input"/>
+        <pin num="14" name="VCC" type="power_in"/>
+      </pins>
+    </libpart>
+    <libpart lib="74xx" part="74LS04">
+      <description>Hex Inverter</description>
+      <docs>http://www.ti.com/lit/gpn/sn74LS04</docs>
+      <footprints>
+        <fp>DIP*W7.62mm*</fp>
+        <fp>SSOP?14*</fp>
+        <fp>TSSOP?14*</fp>
+      </footprints>
+      <fields>
+        <field name="Reference">U</field>
+        <field name="Value">74LS04</field>
+        <field name="Datasheet">http://www.ti.com/lit/gpn/sn74LS04</field>
+      </fields>
+      <pins>
+        <pin num="1" name="" type="input"/>
+        <pin num="2" name="" type="output"/>
+        <pin num="3" name="" type="input"/>
+        <pin num="4" name="" type="output"/>
+        <pin num="5" name="" type="input"/>
+        <pin num="6" name="" type="output"/>
+        <pin num="7" name="GND" type="power_in"/>
+        <pin num="8" name="" type="output"/>
+        <pin num="9" name="" type="input"/>
+        <pin num="10" name="" type="output"/>
+        <pin num="11" name="" type="input"/>
+        <pin num="12" name="" type="output"/>
+        <pin num="13" name="" type="input"/>
+        <pin num="14" name="VCC" type="power_in"/>
+      </pins>
+    </libpart>
+    <libpart lib="74xx" part="74LS08">
+      <description>Quad And2</description>
+      <docs>http://www.ti.com/lit/gpn/sn74LS08</docs>
+      <footprints>
+        <fp>DIP*W7.62mm*</fp>
+      </footprints>
+      <fields>
+        <field name="Reference">U</field>
+        <field name="Value">74LS08</field>
+        <field name="Datasheet">http://www.ti.com/lit/gpn/sn74LS08</field>
+      </fields>
+      <pins>
+        <pin num="1" name="" type="input"/>
+        <pin num="2" name="" type="input"/>
+        <pin num="3" name="" type="output"/>
+        <pin num="4" name="" type="input"/>
+        <pin num="5" name="" type="input"/>
+        <pin num="6" name="" type="output"/>
+        <pin num="7" name="GND" type="power_in"/>
+        <pin num="8" name="" type="output"/>
+        <pin num="9" name="" type="input"/>
+        <pin num="10" name="" type="input"/>
+        <pin num="11" name="" type="output"/>
+        <pin num="12" name="" type="input"/>
+        <pin num="13" name="" type="input"/>
+        <pin num="14" name="VCC" type="power_in"/>
+      </pins>
+    </libpart>
+    <libpart lib="74xx" part="74LS175">
+      <description>4-bit D Flip-Flop, reset</description>
+      <docs>http://www.ti.com/lit/gpn/sn74LS175</docs>
+      <footprints>
+        <fp>DIP?16*</fp>
+      </footprints>
+      <fields>
+        <field name="Reference">U</field>
+        <field name="Value">74LS175</field>
+        <field name="Datasheet">http://www.ti.com/lit/gpn/sn74LS175</field>
+      </fields>
+      <pins>
+        <pin num="1" name="~{Mr}" type="input"/>
+        <pin num="2" name="Q0" type="output"/>
+        <pin num="3" name="~{Q0}" type="output"/>
+        <pin num="4" name="D0" type="input"/>
+        <pin num="5" name="D1" type="input"/>
+        <pin num="6" name="~{Q1}" type="output"/>
+        <pin num="7" name="Q1" type="output"/>
+        <pin num="8" name="GND" type="power_in"/>
+        <pin num="9" name="Cp" type="input"/>
+        <pin num="10" name="Q2" type="output"/>
+        <pin num="11" name="~{Q2}" type="output"/>
+        <pin num="12" name="D2" type="input"/>
+        <pin num="13" name="D3" type="input"/>
+        <pin num="14" name="~{Q3}" type="output"/>
+        <pin num="15" name="Q3" type="output"/>
+        <pin num="16" name="VCC" type="power_in"/>
+      </pins>
+    </libpart>
+    <libpart lib="74xx" part="74LS30">
+      <description>8-input NAND</description>
+      <docs>http://www.ti.com/lit/gpn/sn74LS30</docs>
+      <footprints>
+        <fp>DIP*W7.62mm*</fp>
+      </footprints>
+      <fields>
+        <field name="Reference">U</field>
+        <field name="Value">74LS30</field>
+        <field name="Datasheet">http://www.ti.com/lit/gpn/sn74LS30</field>
+      </fields>
+      <pins>
+        <pin num="1" name="" type="input"/>
+        <pin num="2" name="" type="input"/>
+        <pin num="3" name="" type="input"/>
+        <pin num="4" name="" type="input"/>
+        <pin num="5" name="" type="input"/>
+        <pin num="6" name="" type="input"/>
+        <pin num="7" name="GND" type="power_in"/>
+        <pin num="8" name="" type="output"/>
+        <pin num="11" name="" type="input"/>
+        <pin num="12" name="" type="input"/>
+        <pin num="14" name="VCC" type="power_in"/>
+      </pins>
+    </libpart>
+    <libpart lib="74xx" part="74LS32">
+      <description>Quad 2-input OR</description>
+      <docs>http://www.ti.com/lit/gpn/sn74LS32</docs>
+      <footprints>
+        <fp>DIP?14*</fp>
+      </footprints>
+      <fields>
+        <field name="Reference">U</field>
+        <field name="Value">74LS32</field>
+        <field name="Datasheet">http://www.ti.com/lit/gpn/sn74LS32</field>
+      </fields>
+      <pins>
+        <pin num="1" name="" type="input"/>
+        <pin num="2" name="" type="input"/>
+        <pin num="3" name="" type="output"/>
+        <pin num="4" name="" type="input"/>
+        <pin num="5" name="" type="input"/>
+        <pin num="6" name="" type="output"/>
+        <pin num="7" name="GND" type="power_in"/>
+        <pin num="8" name="" type="output"/>
+        <pin num="9" name="" type="input"/>
+        <pin num="10" name="" type="input"/>
+        <pin num="11" name="" type="output"/>
+        <pin num="12" name="" type="input"/>
+        <pin num="13" name="" type="input"/>
+        <pin num="14" name="VCC" type="power_in"/>
+      </pins>
+    </libpart>
+    <libpart lib="74xx" part="74LS573">
+      <description>8-bit Latch 3-state outputs</description>
+      <docs>74xx/74hc573.pdf</docs>
+      <footprints>
+        <fp>DIP?20*</fp>
+      </footprints>
+      <fields>
+        <field name="Reference">U</field>
+        <field name="Value">74LS573</field>
+        <field name="Datasheet">74xx/74hc573.pdf</field>
+      </fields>
+      <pins>
+        <pin num="1" name="OE" type="input"/>
+        <pin num="2" name="D0" type="input"/>
+        <pin num="3" name="D1" type="input"/>
+        <pin num="4" name="D2" type="input"/>
+        <pin num="5" name="D3" type="input"/>
+        <pin num="6" name="D4" type="input"/>
+        <pin num="7" name="D5" type="input"/>
+        <pin num="8" name="D6" type="input"/>
+        <pin num="9" name="D7" type="input"/>
+        <pin num="10" name="GND" type="power_in"/>
+        <pin num="11" name="Load" type="input"/>
+        <pin num="12" name="Q7" type="tri_state"/>
+        <pin num="13" name="Q6" type="tri_state"/>
+        <pin num="14" name="Q5" type="tri_state"/>
+        <pin num="15" name="Q4" type="tri_state"/>
+        <pin num="16" name="Q3" type="tri_state"/>
+        <pin num="17" name="Q2" type="tri_state"/>
+        <pin num="18" name="Q1" type="tri_state"/>
+        <pin num="19" name="Q0" type="tri_state"/>
+        <pin num="20" name="VCC" type="power_in"/>
+      </pins>
+    </libpart>
+    <libpart lib="74xx" part="74LS74">
+      <description>Dual D Flip-flop, Set &amp; Reset</description>
+      <docs>74xx/74hc_hct74.pdf</docs>
+      <footprints>
+        <fp>DIP*W7.62mm*</fp>
+      </footprints>
+      <fields>
+        <field name="Reference">U</field>
+        <field name="Value">74LS74</field>
+        <field name="Datasheet">74xx/74hc_hct74.pdf</field>
+      </fields>
+      <pins>
+        <pin num="1" name="~{R}" type="input"/>
+        <pin num="2" name="D" type="input"/>
+        <pin num="3" name="C" type="input"/>
+        <pin num="4" name="~{S}" type="input"/>
+        <pin num="5" name="Q" type="output"/>
+        <pin num="6" name="~{Q}" type="output"/>
+        <pin num="7" name="GND" type="power_in"/>
+        <pin num="8" name="~{Q}" type="output"/>
+        <pin num="9" name="Q" type="output"/>
+        <pin num="10" name="~{S}" type="input"/>
+        <pin num="11" name="C" type="input"/>
+        <pin num="12" name="D" type="input"/>
+        <pin num="13" name="~{R}" type="input"/>
+        <pin num="14" name="VCC" type="power_in"/>
+      </pins>
+    </libpart>
+    <libpart lib="Connector" part="Bus_ISA_8bit">
+      <description>8-bit ISA-PC bus connector</description>
+      <docs>https://en.wikipedia.org/wiki/Industry_Standard_Architecture</docs>
+      <fields>
+        <field name="Reference">J</field>
+        <field name="Value">Bus_ISA_8bit</field>
+        <field name="Datasheet">https://en.wikipedia.org/wiki/Industry_Standard_Architecture</field>
+      </fields>
+      <pins>
+        <pin num="1" name="GND" type="power_in"/>
+        <pin num="2" name="RESET" type="output"/>
+        <pin num="3" name="VCC" type="power_in"/>
+        <pin num="4" name="IRQ2" type="passive"/>
+        <pin num="5" name="-5V" type="power_in"/>
+        <pin num="6" name="DRQ2" type="passive"/>
+        <pin num="7" name="-12V" type="power_in"/>
+        <pin num="8" name="UNUSED" type="passive"/>
+        <pin num="9" name="+12V" type="power_in"/>
+        <pin num="10" name="GND" type="power_in"/>
+        <pin num="11" name="~{SMEMW}" type="output"/>
+        <pin num="12" name="~{SMEMR}" type="output"/>
+        <pin num="13" name="~{IOW}" type="output"/>
+        <pin num="14" name="~{IOR}" type="output"/>
+        <pin num="15" name="~{DACK3}" type="passive"/>
+        <pin num="16" name="DRQ3" type="passive"/>
+        <pin num="17" name="~{DACK1}" type="passive"/>
+        <pin num="18" name="DRQ1" type="passive"/>
+        <pin num="19" name="~{DACK0}" type="passive"/>
+        <pin num="20" name="CLK" type="output"/>
+        <pin num="21" name="IRQ7" type="passive"/>
+        <pin num="22" name="IRQ6" type="passive"/>
+        <pin num="23" name="IRQ5" type="passive"/>
+        <pin num="24" name="IRQ4" type="passive"/>
+        <pin num="25" name="IRQ3" type="passive"/>
+        <pin num="26" name="~{DACK2}" type="passive"/>
+        <pin num="27" name="TC" type="passive"/>
+        <pin num="28" name="ALE" type="output"/>
+        <pin num="29" name="VCC" type="power_in"/>
+        <pin num="30" name="OSC" type="output"/>
+        <pin num="31" name="GND" type="power_in"/>
+        <pin num="32" name="IO" type="passive"/>
+        <pin num="33" name="DB7" type="tri_state"/>
+        <pin num="34" name="DB6" type="tri_state"/>
+        <pin num="35" name="DB5" type="tri_state"/>
+        <pin num="36" name="DB4" type="tri_state"/>
+        <pin num="37" name="DB3" type="tri_state"/>
+        <pin num="38" name="DB2" type="tri_state"/>
+        <pin num="39" name="DB1" type="tri_state"/>
+        <pin num="40" name="DB0" type="tri_state"/>
+        <pin num="41" name="IO_READY" type="passive"/>
+        <pin num="42" name="AEN" type="output"/>
+        <pin num="43" name="BA19" type="tri_state"/>
+        <pin num="44" name="BA18" type="tri_state"/>
+        <pin num="45" name="BA17" type="tri_state"/>
+        <pin num="46" name="BA16" type="tri_state"/>
+        <pin num="47" name="BA15" type="tri_state"/>
+        <pin num="48" name="BA14" type="tri_state"/>
+        <pin num="49" name="BA13" type="tri_state"/>
+        <pin num="50" name="BA12" type="tri_state"/>
+        <pin num="51" name="BA11" type="tri_state"/>
+        <pin num="52" name="BA10" type="tri_state"/>
+        <pin num="53" name="BA09" type="tri_state"/>
+        <pin num="54" name="BA08" type="tri_state"/>
+        <pin num="55" name="BA07" type="tri_state"/>
+        <pin num="56" name="BA06" type="tri_state"/>
+        <pin num="57" name="BA05" type="tri_state"/>
+        <pin num="58" name="BA04" type="tri_state"/>
+        <pin num="59" name="BA03" type="tri_state"/>
+        <pin num="60" name="BA02" type="tri_state"/>
+        <pin num="61" name="BA01" type="tri_state"/>
+        <pin num="62" name="BA00" type="tri_state"/>
+      </pins>
+    </libpart>
+    <libpart lib="Connector_Generic" part="Conn_02x02_Odd_Even">
+      <description>Generic connector, double row, 02x02, odd/even pin numbering scheme (row 1 odd numbers, row 2 even numbers), script generated (kicad-library-utils/schlib/autogen/connector/)</description>
+      <docs>~</docs>
+      <footprints>
+        <fp>Connector*:*_2x??_*</fp>
+      </footprints>
+      <fields>
+        <field name="Reference">J</field>
+        <field name="Value">Conn_02x02_Odd_Even</field>
+        <field name="Datasheet">~</field>
+      </fields>
+      <pins>
+        <pin num="1" name="Pin_1" type="passive"/>
+        <pin num="2" name="Pin_2" type="passive"/>
+        <pin num="3" name="Pin_3" type="passive"/>
+        <pin num="4" name="Pin_4" type="passive"/>
+      </pins>
+    </libpart>
+    <libpart lib="Connector_Generic" part="Conn_02x06_Odd_Even">
+      <description>Generic connector, double row, 02x06, odd/even pin numbering scheme (row 1 odd numbers, row 2 even numbers), script generated (kicad-library-utils/schlib/autogen/connector/)</description>
+      <docs>~</docs>
+      <footprints>
+        <fp>Connector*:*_2x??_*</fp>
+      </footprints>
+      <fields>
+        <field name="Reference">J</field>
+        <field name="Value">Conn_02x06_Odd_Even</field>
+        <field name="Datasheet">~</field>
+      </fields>
+      <pins>
+        <pin num="1" name="Pin_1" type="passive"/>
+        <pin num="2" name="Pin_2" type="passive"/>
+        <pin num="3" name="Pin_3" type="passive"/>
+        <pin num="4" name="Pin_4" type="passive"/>
+        <pin num="5" name="Pin_5" type="passive"/>
+        <pin num="6" name="Pin_6" type="passive"/>
+        <pin num="7" name="Pin_7" type="passive"/>
+        <pin num="8" name="Pin_8" type="passive"/>
+        <pin num="9" name="Pin_9" type="passive"/>
+        <pin num="10" name="Pin_10" type="passive"/>
+        <pin num="11" name="Pin_11" type="passive"/>
+        <pin num="12" name="Pin_12" type="passive"/>
+      </pins>
+    </libpart>
+    <libpart lib="Connector_Generic" part="Conn_02x08_Odd_Even">
+      <description>Generic connector, double row, 02x08, odd/even pin numbering scheme (row 1 odd numbers, row 2 even numbers), script generated (kicad-library-utils/schlib/autogen/connector/)</description>
+      <docs>~</docs>
+      <footprints>
+        <fp>Connector*:*_2x??_*</fp>
+      </footprints>
+      <fields>
+        <field name="Reference">J</field>
+        <field name="Value">Conn_02x08_Odd_Even</field>
+        <field name="Datasheet">~</field>
+      </fields>
+      <pins>
+        <pin num="1" name="Pin_1" type="passive"/>
+        <pin num="2" name="Pin_2" type="passive"/>
+        <pin num="3" name="Pin_3" type="passive"/>
+        <pin num="4" name="Pin_4" type="passive"/>
+        <pin num="5" name="Pin_5" type="passive"/>
+        <pin num="6" name="Pin_6" type="passive"/>
+        <pin num="7" name="Pin_7" type="passive"/>
+        <pin num="8" name="Pin_8" type="passive"/>
+        <pin num="9" name="Pin_9" type="passive"/>
+        <pin num="10" name="Pin_10" type="passive"/>
+        <pin num="11" name="Pin_11" type="passive"/>
+        <pin num="12" name="Pin_12" type="passive"/>
+        <pin num="13" name="Pin_13" type="passive"/>
+        <pin num="14" name="Pin_14" type="passive"/>
+        <pin num="15" name="Pin_15" type="passive"/>
+        <pin num="16" name="Pin_16" type="passive"/>
+      </pins>
+    </libpart>
+    <libpart lib="Connector_Generic" part="Conn_02x13_Odd_Even">
+      <description>Generic connector, double row, 02x13, odd/even pin numbering scheme (row 1 odd numbers, row 2 even numbers), script generated (kicad-library-utils/schlib/autogen/connector/)</description>
+      <docs>~</docs>
+      <footprints>
+        <fp>Connector*:*_2x??_*</fp>
+      </footprints>
+      <fields>
+        <field name="Reference">J</field>
+        <field name="Value">Conn_02x13_Odd_Even</field>
+        <field name="Datasheet">~</field>
+      </fields>
+      <pins>
+        <pin num="1" name="Pin_1" type="passive"/>
+        <pin num="2" name="Pin_2" type="passive"/>
+        <pin num="3" name="Pin_3" type="passive"/>
+        <pin num="4" name="Pin_4" type="passive"/>
+        <pin num="5" name="Pin_5" type="passive"/>
+        <pin num="6" name="Pin_6" type="passive"/>
+        <pin num="7" name="Pin_7" type="passive"/>
+        <pin num="8" name="Pin_8" type="passive"/>
+        <pin num="9" name="Pin_9" type="passive"/>
+        <pin num="10" name="Pin_10" type="passive"/>
+        <pin num="11" name="Pin_11" type="passive"/>
+        <pin num="12" name="Pin_12" type="passive"/>
+        <pin num="13" name="Pin_13" type="passive"/>
+        <pin num="14" name="Pin_14" type="passive"/>
+        <pin num="15" name="Pin_15" type="passive"/>
+        <pin num="16" name="Pin_16" type="passive"/>
+        <pin num="17" name="Pin_17" type="passive"/>
+        <pin num="18" name="Pin_18" type="passive"/>
+        <pin num="19" name="Pin_19" type="passive"/>
+        <pin num="20" name="Pin_20" type="passive"/>
+        <pin num="21" name="Pin_21" type="passive"/>
+        <pin num="22" name="Pin_22" type="passive"/>
+        <pin num="23" name="Pin_23" type="passive"/>
+        <pin num="24" name="Pin_24" type="passive"/>
+        <pin num="25" name="Pin_25" type="passive"/>
+        <pin num="26" name="Pin_26" type="passive"/>
+      </pins>
+    </libpart>
+    <libpart lib="Device" part="C">
+      <description>Unpolarized capacitor</description>
+      <docs>~</docs>
+      <footprints>
+        <fp>C_*</fp>
+      </footprints>
+      <fields>
+        <field name="Reference">C</field>
+        <field name="Value">C</field>
+        <field name="Datasheet">~</field>
+      </fields>
+      <pins>
+        <pin num="1" name="" type="passive"/>
+        <pin num="2" name="" type="passive"/>
+      </pins>
+    </libpart>
+    <libpart lib="Device" part="C_Polarized">
+      <description>Polarized capacitor</description>
+      <docs>~</docs>
+      <footprints>
+        <fp>CP_*</fp>
+      </footprints>
+      <fields>
+        <field name="Reference">C</field>
+        <field name="Value">C_Polarized</field>
+        <field name="Datasheet">~</field>
+      </fields>
+      <pins>
+        <pin num="1" name="" type="passive"/>
+        <pin num="2" name="" type="passive"/>
+      </pins>
+    </libpart>
+    <libpart lib="Device" part="Crystal">
+      <description>Two pin crystal</description>
+      <docs>~</docs>
+      <footprints>
+        <fp>Crystal*</fp>
+      </footprints>
+      <fields>
+        <field name="Reference">Y</field>
+        <field name="Value">Crystal</field>
+        <field name="Datasheet">~</field>
+      </fields>
+      <pins>
+        <pin num="1" name="1" type="passive"/>
+        <pin num="2" name="2" type="passive"/>
+      </pins>
+    </libpart>
+    <libpart lib="Device" part="LED">
+      <description>Light emitting diode</description>
+      <docs>~</docs>
+      <footprints>
+        <fp>LED*</fp>
+        <fp>LED_SMD:*</fp>
+        <fp>LED_THT:*</fp>
+      </footprints>
+      <fields>
+        <field name="Reference">D</field>
+        <field name="Value">LED</field>
+        <field name="Datasheet">~</field>
+      </fields>
+      <pins>
+        <pin num="1" name="K" type="passive"/>
+        <pin num="2" name="A" type="passive"/>
+      </pins>
+    </libpart>
+    <libpart lib="Device" part="R">
+      <description>Resistor</description>
+      <docs>~</docs>
+      <footprints>
+        <fp>R_*</fp>
+      </footprints>
+      <fields>
+        <field name="Reference">R</field>
+        <field name="Value">R</field>
+        <field name="Datasheet">~</field>
+      </fields>
+      <pins>
+        <pin num="1" name="" type="passive"/>
+        <pin num="2" name="" type="passive"/>
+      </pins>
+    </libpart>
+    <libpart lib="Device" part="R_Pack08">
+      <description>8 resistor network, parallel topology</description>
+      <docs>~</docs>
+      <footprints>
+        <fp>DIP*</fp>
+        <fp>SOIC*</fp>
+        <fp>R*Array*Concave*</fp>
+        <fp>R*Array*Convex*</fp>
+      </footprints>
+      <fields>
+        <field name="Reference">RN</field>
+        <field name="Value">R_Pack08</field>
+        <field name="Datasheet">~</field>
+      </fields>
+      <pins>
+        <pin num="1" name="R1.1" type="passive"/>
+        <pin num="2" name="R2.1" type="passive"/>
+        <pin num="3" name="R3.1" type="passive"/>
+        <pin num="4" name="R4.1" type="passive"/>
+        <pin num="5" name="R5.1" type="passive"/>
+        <pin num="6" name="R6.1" type="passive"/>
+        <pin num="7" name="R7.1" type="passive"/>
+        <pin num="8" name="R8.1" type="passive"/>
+        <pin num="9" name="R8.2" type="passive"/>
+        <pin num="10" name="R7.2" type="passive"/>
+        <pin num="11" name="R6.2" type="passive"/>
+        <pin num="12" name="R5.2" type="passive"/>
+        <pin num="13" name="R4.2" type="passive"/>
+        <pin num="14" name="R3.2" type="passive"/>
+        <pin num="15" name="R2.2" type="passive"/>
+        <pin num="16" name="R1.2" type="passive"/>
+      </pins>
+    </libpart>
+    <libpart lib="Jumper" part="Jumper_2_Bridged">
+      <description>Jumper, 2-pole, closed/bridged</description>
+      <docs>~</docs>
+      <footprints>
+        <fp>Jumper*</fp>
+        <fp>TestPoint*2Pads*</fp>
+        <fp>TestPoint*Bridge*</fp>
+      </footprints>
+      <fields>
+        <field name="Reference">JP</field>
+        <field name="Value">Jumper_2_Bridged</field>
+        <field name="Datasheet">~</field>
+      </fields>
+      <pins>
+        <pin num="1" name="A" type="passive"/>
+        <pin num="2" name="B" type="passive"/>
+      </pins>
+    </libpart>
+    <libpart lib="Logic_Programmable" part="PAL20">
+      <description>generic 20-pin Programmable Array Logic (PAL) device</description>
+      <docs>~</docs>
+      <fields>
+        <field name="Reference">U</field>
+        <field name="Value">PAL20</field>
+        <field name="Datasheet">~</field>
+      </fields>
+      <pins>
+        <pin num="1" name="OD/CLK" type="passive"/>
+        <pin num="2" name="I0" type="passive"/>
+        <pin num="3" name="I1" type="passive"/>
+        <pin num="4" name="I2" type="passive"/>
+        <pin num="5" name="I3" type="passive"/>
+        <pin num="6" name="I4" type="passive"/>
+        <pin num="7" name="I5" type="passive"/>
+        <pin num="8" name="I6" type="passive"/>
+        <pin num="9" name="I7" type="passive"/>
+        <pin num="10" name="GND" type="passive"/>
+        <pin num="11" name="CLK/OD" type="passive"/>
+        <pin num="12" name="LR/O3" type="passive"/>
+        <pin num="13" name="A2/O2" type="passive"/>
+        <pin num="14" name="A1/O1" type="passive"/>
+        <pin num="15" name="A0/O0" type="passive"/>
+        <pin num="16" name="O3/A2" type="passive"/>
+        <pin num="17" name="O2/A1" type="passive"/>
+        <pin num="18" name="O1/A0" type="passive"/>
+        <pin num="19" name="O0/LR" type="passive"/>
+        <pin num="20" name="VCC" type="passive"/>
+      </pins>
+    </libpart>
+    <libpart lib="Logic_Programmable" part="PAL24">
+      <description>generic 24-pin Programmable Array Logic (PAL) device</description>
+      <docs>~</docs>
+      <fields>
+        <field name="Reference">U</field>
+        <field name="Value">PAL24</field>
+        <field name="Datasheet">~</field>
+      </fields>
+      <pins>
+        <pin num="1" name="OD/CLK" type="passive"/>
+        <pin num="2" name="I0" type="passive"/>
+        <pin num="3" name="I1" type="passive"/>
+        <pin num="4" name="I2" type="passive"/>
+        <pin num="5" name="I3" type="passive"/>
+        <pin num="6" name="I4" type="passive"/>
+        <pin num="7" name="I5" type="passive"/>
+        <pin num="8" name="I6" type="passive"/>
+        <pin num="9" name="I7" type="passive"/>
+        <pin num="10" name="I8" type="passive"/>
+        <pin num="11" name="I9" type="passive"/>
+        <pin num="12" name="GND" type="passive"/>
+        <pin num="13" name="CLK/OD" type="passive"/>
+        <pin num="14" name="LR/O4" type="passive"/>
+        <pin num="15" name="A0/O3" type="passive"/>
+        <pin num="16" name="A1/O2" type="passive"/>
+        <pin num="17" name="A2/O1" type="passive"/>
+        <pin num="18" name="NC/O0" type="passive"/>
+        <pin num="19" name="O4/NC" type="passive"/>
+        <pin num="20" name="O3/A2" type="passive"/>
+        <pin num="21" name="O2/A1" type="passive"/>
+        <pin num="22" name="O1/A0" type="passive"/>
+        <pin num="23" name="O0/LR" type="passive"/>
+        <pin num="24" name="VCC" type="passive"/>
+      </pins>
+    </libpart>
+    <libpart lib="Mechanical" part="MountingHole_Pad">
+      <description>Mounting Hole with connection</description>
+      <docs>~</docs>
+      <footprints>
+        <fp>MountingHole*Pad*</fp>
+      </footprints>
+      <fields>
+        <field name="Reference">H</field>
+        <field name="Value">MountingHole_Pad</field>
+        <field name="Datasheet">~</field>
+      </fields>
+      <pins>
+        <pin num="1" name="1" type="input"/>
+      </pins>
+    </libpart>
+    <libpart lib="Memory_EPROM" part="27256">
+      <description>UV Erasable EPROM 256 KiBit, [Obsolete 2000-11]</description>
+      <docs>http://datasheet.octopart.com/D27256-2-Intel-datasheet-17852618.pdf</docs>
+      <footprints>
+        <fp>DIP*W15.24mm*</fp>
+      </footprints>
+      <fields>
+        <field name="Reference">U</field>
+        <field name="Value">27256</field>
+        <field name="Footprint">Package_DIP:DIP-28_W15.24mm</field>
+        <field name="Datasheet">http://datasheet.octopart.com/D27256-2-Intel-datasheet-17852618.pdf</field>
+      </fields>
+      <pins>
+        <pin num="1" name="VPP" type="input"/>
+        <pin num="2" name="A12" type="input"/>
+        <pin num="3" name="A7" type="input"/>
+        <pin num="4" name="A6" type="input"/>
+        <pin num="5" name="A5" type="input"/>
+        <pin num="6" name="A4" type="input"/>
+        <pin num="7" name="A3" type="input"/>
+        <pin num="8" name="A2" type="input"/>
+        <pin num="9" name="A1" type="input"/>
+        <pin num="10" name="A0" type="input"/>
+        <pin num="11" name="D0" type="tri_state"/>
+        <pin num="12" name="D1" type="tri_state"/>
+        <pin num="13" name="D2" type="tri_state"/>
+        <pin num="14" name="GND" type="power_in"/>
+        <pin num="15" name="D3" type="tri_state"/>
+        <pin num="16" name="D4" type="tri_state"/>
+        <pin num="17" name="D5" type="tri_state"/>
+        <pin num="18" name="D6" type="tri_state"/>
+        <pin num="19" name="D7" type="tri_state"/>
+        <pin num="20" name="~{CE}" type="input"/>
+        <pin num="21" name="A10" type="input"/>
+        <pin num="22" name="~{OE}" type="input"/>
+        <pin num="23" name="A11" type="input"/>
+        <pin num="24" name="A9" type="input"/>
+        <pin num="25" name="A8" type="input"/>
+        <pin num="26" name="A13" type="input"/>
+        <pin num="27" name="A14" type="input"/>
+        <pin num="28" name="VCC" type="power_in"/>
+      </pins>
+    </libpart>
+    <libpart lib="NS_32k" part="NS32016">
+      <fields>
+        <field name="Reference">U</field>
+        <field name="Value">NS32016</field>
+      </fields>
+      <pins>
+        <pin num="1" name="A22" type="bidirectional"/>
+        <pin num="2" name="A21" type="bidirectional"/>
+        <pin num="3" name="A20" type="bidirectional"/>
+        <pin num="4" name="A19" type="bidirectional"/>
+        <pin num="5" name="A18" type="bidirectional"/>
+        <pin num="6" name="A17" type="bidirectional"/>
+        <pin num="7" name="A16" type="bidirectional"/>
+        <pin num="8" name="AD15" type="bidirectional"/>
+        <pin num="9" name="AD14" type="bidirectional"/>
+        <pin num="10" name="AD13" type="bidirectional"/>
+        <pin num="11" name="AD12" type="bidirectional"/>
+        <pin num="12" name="AD11" type="bidirectional"/>
+        <pin num="13" name="AD10" type="bidirectional"/>
+        <pin num="14" name="AD9" type="bidirectional"/>
+        <pin num="15" name="AD8" type="bidirectional"/>
+        <pin num="16" name="AD7" type="bidirectional"/>
+        <pin num="17" name="AD6" type="bidirectional"/>
+        <pin num="18" name="AD5" type="bidirectional"/>
+        <pin num="19" name="AD4" type="bidirectional"/>
+        <pin num="20" name="AD3" type="bidirectional"/>
+        <pin num="21" name="AD2" type="bidirectional"/>
+        <pin num="22" name="AD1" type="bidirectional"/>
+        <pin num="23" name="AD0" type="bidirectional"/>
+        <pin num="24" name="GNDL" type="power_in"/>
+        <pin num="25" name="GNDB" type="power_in"/>
+        <pin num="26" name="PHI1" type="input"/>
+        <pin num="27" name="PHI2" type="input"/>
+        <pin num="28" name="RDY" type="input"/>
+        <pin num="29" name="BBG" type="power_out"/>
+        <pin num="30" name="~{HOLD}" type="input"/>
+        <pin num="31" name="~{HLDA}" type="output"/>
+        <pin num="32" name="~{HBE}" type="output"/>
+        <pin num="33" name="~{DS}/~{FLT}" type="bidirectional"/>
+        <pin num="34" name="~{RST}/~{ABT}" type="input"/>
+        <pin num="35" name="~{AT}/~{SPC}" type="bidirectional"/>
+        <pin num="36" name="U/~{S}" type="output"/>
+        <pin num="37" name="~{ADS}" type="output"/>
+        <pin num="38" name="~{DDIN}" type="output"/>
+        <pin num="39" name="~{PFS}" type="output"/>
+        <pin num="40" name="ST3" type="output"/>
+        <pin num="41" name="ST2" type="output"/>
+        <pin num="42" name="ST1" type="output"/>
+        <pin num="43" name="ST0" type="output"/>
+        <pin num="44" name="~{ILO}" type="output"/>
+        <pin num="45" name="~{NMI}" type="input"/>
+        <pin num="46" name="~{INT}" type="input"/>
+        <pin num="47" name="A23" type="bidirectional"/>
+        <pin num="48" name="VCC" type="power_in"/>
+      </pins>
+    </libpart>
+    <libpart lib="NS_32k" part="NS32081">
+      <fields>
+        <field name="Reference">U</field>
+        <field name="Value">NS32081</field>
+      </fields>
+      <pins>
+        <pin num="1" name="D10" type="bidirectional"/>
+        <pin num="2" name="D9" type="bidirectional"/>
+        <pin num="3" name="D8" type="bidirectional"/>
+        <pin num="4" name="D7" type="bidirectional"/>
+        <pin num="5" name="D6" type="bidirectional"/>
+        <pin num="6" name="D5" type="bidirectional"/>
+        <pin num="7" name="D4" type="bidirectional"/>
+        <pin num="8" name="D3" type="bidirectional"/>
+        <pin num="9" name="D2" type="bidirectional"/>
+        <pin num="10" name="D1" type="bidirectional"/>
+        <pin num="11" name="D0" type="bidirectional"/>
+        <pin num="12" name="GNDL" type="power_in"/>
+        <pin num="13" name="GNDB" type="power_in"/>
+        <pin num="14" name="CLK" type="input"/>
+        <pin num="15" name="~{RST}" type="input"/>
+        <pin num="16" name="D15" type="bidirectional"/>
+        <pin num="17" name="D14" type="bidirectional"/>
+        <pin num="18" name="D13" type="bidirectional"/>
+        <pin num="19" name="D12" type="bidirectional"/>
+        <pin num="20" name="D11" type="bidirectional"/>
+        <pin num="21" name="~{SPC}" type="bidirectional"/>
+        <pin num="22" name="ST1" type="input"/>
+        <pin num="23" name="ST0" type="input"/>
+        <pin num="24" name="VCC" type="power_in"/>
+      </pins>
+    </libpart>
+    <libpart lib="NS_32k" part="NS32082">
+      <fields>
+        <field name="Reference">U</field>
+        <field name="Value">NS32082</field>
+      </fields>
+      <pins>
+        <pin num="1" name="A22" type="bidirectional"/>
+        <pin num="2" name="A21" type="bidirectional"/>
+        <pin num="3" name="A20" type="bidirectional"/>
+        <pin num="4" name="A19" type="bidirectional"/>
+        <pin num="5" name="A18" type="bidirectional"/>
+        <pin num="6" name="A17" type="bidirectional"/>
+        <pin num="7" name="A16" type="bidirectional"/>
+        <pin num="8" name="AD15" type="bidirectional"/>
+        <pin num="9" name="AD14" type="bidirectional"/>
+        <pin num="10" name="AD13" type="bidirectional"/>
+        <pin num="11" name="AD12" type="bidirectional"/>
+        <pin num="12" name="AD11" type="bidirectional"/>
+        <pin num="13" name="AD10" type="bidirectional"/>
+        <pin num="14" name="AD9" type="bidirectional"/>
+        <pin num="15" name="AD8" type="bidirectional"/>
+        <pin num="16" name="AD7" type="bidirectional"/>
+        <pin num="17" name="AD6" type="bidirectional"/>
+        <pin num="18" name="AD5" type="bidirectional"/>
+        <pin num="19" name="AD4" type="bidirectional"/>
+        <pin num="20" name="AD3" type="bidirectional"/>
+        <pin num="21" name="AD2" type="bidirectional"/>
+        <pin num="22" name="AD1" type="bidirectional"/>
+        <pin num="23" name="AD0" type="bidirectional"/>
+        <pin num="24" name="GNDL" type="power_in"/>
+        <pin num="25" name="GNDS" type="power_in"/>
+        <pin num="26" name="PHI1" type="input"/>
+        <pin num="27" name="PHI2" type="input"/>
+        <pin num="28" name="RDY" type="input"/>
+        <pin num="29" name="~{RSTI}" type="input"/>
+        <pin num="30" name="~{HOLD}" type="input"/>
+        <pin num="31" name="~{HLDAI}" type="input"/>
+        <pin num="32" name="~{HLDAO}" type="output"/>
+        <pin num="33" name="~{FLT}" type="output"/>
+        <pin num="34" name="~{RST}/~{ABT}" type="output"/>
+        <pin num="35" name="~{AT}/~{SPC}" type="bidirectional"/>
+        <pin num="36" name="U/~{S}" type="input"/>
+        <pin num="37" name="~{ADS}" type="input"/>
+        <pin num="38" name="~{DDIN}" type="bidirectional"/>
+        <pin num="39" name="~{PFS}" type="input"/>
+        <pin num="40" name="ST3" type="input"/>
+        <pin num="41" name="ST2" type="input"/>
+        <pin num="42" name="ST1" type="input"/>
+        <pin num="43" name="ST0" type="input"/>
+        <pin num="44" name="~{PAV}" type="output"/>
+        <pin num="45" name="~{INT}" type="output"/>
+        <pin num="46" name="A24/~{HBF}" type="bidirectional"/>
+        <pin num="47" name="A23" type="bidirectional"/>
+        <pin num="48" name="VCC" type="power_in"/>
+      </pins>
+    </libpart>
+    <libpart lib="NS_32k" part="NS32201">
+      <fields>
+        <field name="Reference">U</field>
+        <field name="Value">NS32201</field>
+      </fields>
+      <pins>
+        <pin num="1" name="~{DBE}" type="output"/>
+        <pin num="2" name="~{RWEN}/SYNC" type="input"/>
+        <pin num="3" name="~{RD}" type="output"/>
+        <pin num="4" name="~{WR}" type="output"/>
+        <pin num="5" name="~{DDIN}" type="input"/>
+        <pin num="6" name="~{ADS}" type="input"/>
+        <pin num="7" name="~{RSTI}" type="input"/>
+        <pin num="8" name="~{RSTO}" type="output"/>
+        <pin num="9" name="RDY" type="output"/>
+        <pin num="10" name="PHI2" type="output"/>
+        <pin num="11" name="PHI1" type="output"/>
+        <pin num="12" name="GND" type="power_in"/>
+        <pin num="13" name="XIN" type="input"/>
+        <pin num="14" name="XOUT" type="output"/>
+        <pin num="15" name="FCLK" type="output"/>
+        <pin num="16" name="CTTL" type="output"/>
+        <pin num="17" name="~{TSO}" type="output"/>
+        <pin num="18" name="~{WAIT8}" type="input"/>
+        <pin num="19" name="~{WAIT4}" type="input"/>
+        <pin num="20" name="~{WAIT2}" type="input"/>
+        <pin num="21" name="~{WAIT1}" type="input"/>
+        <pin num="22" name="~{CWAIT}" type="input"/>
+        <pin num="23" name="~{PER}" type="input"/>
+        <pin num="24" name="VCC" type="power_in"/>
+      </pins>
+    </libpart>
+    <libpart lib="NS_32k" part="NS32202">
+      <fields>
+        <field name="Reference">U</field>
+        <field name="Value">NS32202</field>
+      </fields>
+      <pins>
+        <pin num="1" name="IR15" type="input"/>
+        <pin num="2" name="~{INT}" type="output"/>
+        <pin num="3" name="ST1" type="input"/>
+        <pin num="4" name="G7/IR14" type="bidirectional"/>
+        <pin num="5" name="G6/IR12" type="bidirectional"/>
+        <pin num="6" name="G5/IR10" type="bidirectional"/>
+        <pin num="7" name="G4/IR8" type="bidirectional"/>
+        <pin num="8" name="G3/IR6" type="bidirectional"/>
+        <pin num="9" name="G2/IR4" type="bidirectional"/>
+        <pin num="10" name="G1/IR2" type="bidirectional"/>
+        <pin num="11" name="G0/IR0" type="bidirectional"/>
+        <pin num="12" name="D7" type="bidirectional"/>
+        <pin num="13" name="D6" type="bidirectional"/>
+        <pin num="14" name="D5" type="bidirectional"/>
+        <pin num="15" name="D4" type="bidirectional"/>
+        <pin num="16" name="D3" type="bidirectional"/>
+        <pin num="17" name="D2" type="bidirectional"/>
+        <pin num="18" name="D1" type="bidirectional"/>
+        <pin num="19" name="D0" type="bidirectional"/>
+        <pin num="20" name="GND" type="power_in"/>
+        <pin num="21" name="~{CS}" type="input"/>
+        <pin num="22" name="A0" type="input"/>
+        <pin num="23" name="A1" type="input"/>
+        <pin num="24" name="A2" type="input"/>
+        <pin num="25" name="A3" type="input"/>
+        <pin num="26" name="A4" type="input"/>
+        <pin num="27" name="~{RST}" type="input"/>
+        <pin num="28" name="~{HBE}" type="input"/>
+        <pin num="29" name="Cout/SCin" type="bidirectional"/>
+        <pin num="30" name="~{RD}" type="input"/>
+        <pin num="31" name="~{WR}" type="input"/>
+        <pin num="32" name="CLK" type="input"/>
+        <pin num="33" name="IR1" type="input"/>
+        <pin num="34" name="IR3" type="input"/>
+        <pin num="35" name="IR5" type="input"/>
+        <pin num="36" name="IR7" type="input"/>
+        <pin num="37" name="IR9" type="input"/>
+        <pin num="38" name="IR11" type="bidirectional"/>
+        <pin num="39" name="IR13" type="input"/>
+        <pin num="40" name="VCC" type="power_in"/>
+      </pins>
+    </libpart>
+    <libpart lib="NS_32k" part="SIMM">
+      <fields>
+        <field name="Reference">U</field>
+        <field name="Value">SIMM</field>
+      </fields>
+      <pins>
+        <pin num="1" name="VCC" type="power_in"/>
+        <pin num="2" name="CAS" type="input"/>
+        <pin num="3" name="DQ0" type="tri_state"/>
+        <pin num="4" name="A0" type="input"/>
+        <pin num="5" name="A1" type="input"/>
+        <pin num="6" name="DQ1" type="tri_state"/>
+        <pin num="7" name="A2" type="input"/>
+        <pin num="8" name="A3" type="input"/>
+        <pin num="9" name="GND" type="power_in"/>
+        <pin num="10" name="DQ2" type="tri_state"/>
+        <pin num="11" name="A4" type="input"/>
+        <pin num="12" name="A5" type="input"/>
+        <pin num="13" name="DQ3" type="tri_state"/>
+        <pin num="14" name="A6" type="input"/>
+        <pin num="15" name="A7" type="input"/>
+        <pin num="16" name="DQ4" type="tri_state"/>
+        <pin num="17" name="A8" type="input"/>
+        <pin num="18" name="A9" type="input"/>
+        <pin num="19" name="A10" type="input"/>
+        <pin num="20" name="DQ5" type="tri_state"/>
+        <pin num="21" name="WR" type="input"/>
+        <pin num="22" name="GND" type="power_in"/>
+        <pin num="23" name="DQ6" type="tri_state"/>
+        <pin num="24" name="NC" type="no_connect"/>
+        <pin num="25" name="DQ7" type="input"/>
+        <pin num="26" name="QP" type="tri_state"/>
+        <pin num="27" name="RAS" type="input"/>
+        <pin num="28" name="CASP" type="input"/>
+        <pin num="29" name="DP" type="input"/>
+        <pin num="30" name="VCC" type="power_in"/>
+        <pin num="31" name="NC" type="no_connect"/>
+        <pin num="32" name="NC" type="no_connect"/>
+      </pins>
+    </libpart>
+    <libpart lib="dp8419" part="DP8419">
+      <fields>
+        <field name="Reference">U</field>
+        <field name="Value">DP8419</field>
+      </fields>
+      <pins>
+        <pin num="1" name="RFCK" type="input"/>
+        <pin num="2" name="RGCK" type="input"/>
+        <pin num="3" name="M0" type="input"/>
+        <pin num="4" name="RAHS" type="input"/>
+        <pin num="5" name="RFSH#" type="input"/>
+        <pin num="6" name="ADS" type="input"/>
+        <pin num="7" name="R0" type="input"/>
+        <pin num="8" name="C0" type="input"/>
+        <pin num="9" name="R1" type="input"/>
+        <pin num="10" name="C1" type="input"/>
+        <pin num="11" name="R2" type="input"/>
+        <pin num="12" name="C2" type="input"/>
+        <pin num="13" name="GND" type="input"/>
+        <pin num="14" name="R3" type="input"/>
+        <pin num="15" name="C3" type="input"/>
+        <pin num="16" name="R4" type="input"/>
+        <pin num="17" name="C4" type="input"/>
+        <pin num="18" name="R5" type="input"/>
+        <pin num="19" name="C5" type="input"/>
+        <pin num="20" name="R6" type="input"/>
+        <pin num="21" name="C6" type="input"/>
+        <pin num="22" name="R7" type="input"/>
+        <pin num="23" name="C7" type="input"/>
+        <pin num="24" name="R8" type="input"/>
+        <pin num="25" name="C8" type="input"/>
+        <pin num="26" name="B1" type="input"/>
+        <pin num="27" name="B0" type="input"/>
+        <pin num="28" name="RAS0#" type="output"/>
+        <pin num="29" name="RAS1#" type="output"/>
+        <pin num="30" name="RAS2#" type="output"/>
+        <pin num="31" name="RAS3#" type="output"/>
+        <pin num="32" name="CAS#" type="output"/>
+        <pin num="33" name="Q8" type="output"/>
+        <pin num="34" name="Q7" type="output"/>
+        <pin num="35" name="Q6" type="output"/>
+        <pin num="36" name="VCC" type="input"/>
+        <pin num="37" name="Q5" type="output"/>
+        <pin num="38" name="GND" type="input"/>
+        <pin num="39" name="Q4" type="output"/>
+        <pin num="40" name="Q3" type="output"/>
+        <pin num="41" name="Q2" type="output"/>
+        <pin num="42" name="Q1" type="output"/>
+        <pin num="43" name="Q0" type="output"/>
+        <pin num="44" name="WE#" type="output"/>
+        <pin num="45" name="WIN#" type="input"/>
+        <pin num="46" name="RFI/O" type="bidirectional"/>
+        <pin num="47" name="CS#" type="input"/>
+        <pin num="48" name="RASIN#" type="input"/>
+      </pins>
+    </libpart>
+  </libparts>
+  <libraries>
+    <library logical="74ls646">
+      <uri>C:\Users\Andrew\Desktop\System CD Updates\data\Old designs\PD32/74ls646.kicad_sym</uri>
+    </library>
+    <library logical="74xx">
+      <uri>C:\Program Files\KiCad\6.0\share\kicad\symbols\/74xx.kicad_sym</uri>
+    </library>
+    <library logical="Connector">
+      <uri>C:\Program Files\KiCad\6.0\share\kicad\symbols\/Connector.kicad_sym</uri>
+    </library>
+    <library logical="Connector_Generic">
+      <uri>C:\Program Files\KiCad\6.0\share\kicad\symbols\/Connector_Generic.kicad_sym</uri>
+    </library>
+    <library logical="Device">
+      <uri>C:\Program Files\KiCad\6.0\share\kicad\symbols\/Device.kicad_sym</uri>
+    </library>
+    <library logical="Jumper">
+      <uri>C:\Program Files\KiCad\6.0\share\kicad\symbols\/Jumper.kicad_sym</uri>
+    </library>
+    <library logical="Logic_Programmable">
+      <uri>C:\Program Files\KiCad\6.0\share\kicad\symbols\/Logic_Programmable.kicad_sym</uri>
+    </library>
+    <library logical="Mechanical">
+      <uri>C:\Program Files\KiCad\6.0\share\kicad\symbols\/Mechanical.kicad_sym</uri>
+    </library>
+    <library logical="Memory_EPROM">
+      <uri>C:\Program Files\KiCad\6.0\share\kicad\symbols\/Memory_EPROM.kicad_sym</uri>
+    </library>
+    <library logical="NS_32k">
+      <uri>C:\Users\Andrew\Desktop\System CD Updates\data\Old designs\PD32/NS_32k.kicad_sym</uri>
+    </library>
+    <library logical="dp8419">
+      <uri>C:\Users\Andrew\Desktop\System CD Updates\data\Old designs\PD32/dp8419.kicad_sym</uri>
+    </library>
+  </libraries>
+  <nets>
+    <net code="1" name="/CPU/BBG">
+      <node ref="C2" pin="2" pintype="passive"/>
+      <node ref="C21" pin="1" pintype="passive"/>
+      <node ref="U17" pin="29" pinfunction="BBG" pintype="power_out"/>
+    </net>
+    <net code="2" name="AD00">
+      <node ref="U12" pin="11" pinfunction="D0" pintype="tri_state"/>
+      <node ref="U13" pin="11" pinfunction="D0" pintype="bidirectional"/>
+      <node ref="U14" pin="9" pinfunction="D7" pintype="input"/>
+      <node ref="U17" pin="23" pinfunction="AD0" pintype="bidirectional"/>
+      <node ref="U19" pin="23" pinfunction="AD0" pintype="bidirectional"/>
+      <node ref="U23" pin="25" pinfunction="DQ7" pintype="input"/>
+      <node ref="U25" pin="25" pinfunction="DQ7" pintype="input"/>
+      <node ref="U27" pin="25" pinfunction="DQ7" pintype="input"/>
+      <node ref="U29" pin="25" pinfunction="DQ7" pintype="input"/>
+      <node ref="U5" pin="11" pinfunction="A8" pintype="bidirectional"/>
+      <node ref="U8" pin="19" pinfunction="D0" pintype="bidirectional"/>
+    </net>
+    <net code="3" name="AD01">
+      <node ref="U12" pin="12" pinfunction="D1" pintype="tri_state"/>
+      <node ref="U13" pin="10" pinfunction="D1" pintype="bidirectional"/>
+      <node ref="U14" pin="8" pinfunction="D6" pintype="input"/>
+      <node ref="U17" pin="22" pinfunction="AD1" pintype="bidirectional"/>
+      <node ref="U19" pin="22" pinfunction="AD1" pintype="bidirectional"/>
+      <node ref="U20" pin="25" pinfunction="C8" pintype="input"/>
+      <node ref="U23" pin="23" pinfunction="DQ6" pintype="tri_state"/>
+      <node ref="U25" pin="23" pinfunction="DQ6" pintype="tri_state"/>
+      <node ref="U27" pin="23" pinfunction="DQ6" pintype="tri_state"/>
+      <node ref="U29" pin="23" pinfunction="DQ6" pintype="tri_state"/>
+      <node ref="U5" pin="10" pinfunction="A7" pintype="bidirectional"/>
+      <node ref="U8" pin="18" pinfunction="D1" pintype="bidirectional"/>
+    </net>
+    <net code="4" name="AD02">
+      <node ref="U12" pin="13" pinfunction="D2" pintype="tri_state"/>
+      <node ref="U13" pin="9" pinfunction="D2" pintype="bidirectional"/>
+      <node ref="U14" pin="7" pinfunction="D5" pintype="input"/>
+      <node ref="U17" pin="21" pinfunction="AD2" pintype="bidirectional"/>
+      <node ref="U19" pin="21" pinfunction="AD2" pintype="bidirectional"/>
+      <node ref="U20" pin="24" pinfunction="R8" pintype="input"/>
+      <node ref="U23" pin="20" pinfunction="DQ5" pintype="tri_state"/>
+      <node ref="U25" pin="20" pinfunction="DQ5" pintype="tri_state"/>
+      <node ref="U27" pin="20" pinfunction="DQ5" pintype="tri_state"/>
+      <node ref="U29" pin="20" pinfunction="DQ5" pintype="tri_state"/>
+      <node ref="U5" pin="9" pinfunction="A6" pintype="bidirectional"/>
+      <node ref="U8" pin="17" pinfunction="D2" pintype="bidirectional"/>
+    </net>
+    <net code="5" name="AD03">
+      <node ref="U12" pin="15" pinfunction="D3" pintype="tri_state"/>
+      <node ref="U13" pin="8" pinfunction="D3" pintype="bidirectional"/>
+      <node ref="U14" pin="6" pinfunction="D4" pintype="input"/>
+      <node ref="U17" pin="20" pinfunction="AD3" pintype="bidirectional"/>
+      <node ref="U19" pin="20" pinfunction="AD3" pintype="bidirectional"/>
+      <node ref="U20" pin="23" pinfunction="C7" pintype="input"/>
+      <node ref="U23" pin="16" pinfunction="DQ4" pintype="tri_state"/>
+      <node ref="U25" pin="16" pinfunction="DQ4" pintype="tri_state"/>
+      <node ref="U27" pin="16" pinfunction="DQ4" pintype="tri_state"/>
+      <node ref="U29" pin="16" pinfunction="DQ4" pintype="tri_state"/>
+      <node ref="U5" pin="8" pinfunction="A5" pintype="bidirectional"/>
+      <node ref="U8" pin="16" pinfunction="D3" pintype="bidirectional"/>
+    </net>
+    <net code="6" name="AD04">
+      <node ref="U12" pin="16" pinfunction="D4" pintype="tri_state"/>
+      <node ref="U13" pin="7" pinfunction="D4" pintype="bidirectional"/>
+      <node ref="U14" pin="5" pinfunction="D3" pintype="input"/>
+      <node ref="U17" pin="19" pinfunction="AD4" pintype="bidirectional"/>
+      <node ref="U19" pin="19" pinfunction="AD4" pintype="bidirectional"/>
+      <node ref="U20" pin="22" pinfunction="R7" pintype="input"/>
+      <node ref="U23" pin="13" pinfunction="DQ3" pintype="tri_state"/>
+      <node ref="U25" pin="13" pinfunction="DQ3" pintype="tri_state"/>
+      <node ref="U27" pin="13" pinfunction="DQ3" pintype="tri_state"/>
+      <node ref="U29" pin="13" pinfunction="DQ3" pintype="tri_state"/>
+      <node ref="U5" pin="7" pinfunction="A4" pintype="bidirectional"/>
+      <node ref="U8" pin="15" pinfunction="D4" pintype="bidirectional"/>
+    </net>
+    <net code="7" name="AD05">
+      <node ref="U12" pin="17" pinfunction="D5" pintype="tri_state"/>
+      <node ref="U13" pin="6" pinfunction="D5" pintype="bidirectional"/>
+      <node ref="U14" pin="4" pinfunction="D2" pintype="input"/>
+      <node ref="U17" pin="18" pinfunction="AD5" pintype="bidirectional"/>
+      <node ref="U19" pin="18" pinfunction="AD5" pintype="bidirectional"/>
+      <node ref="U20" pin="21" pinfunction="C6" pintype="input"/>
+      <node ref="U23" pin="10" pinfunction="DQ2" pintype="tri_state"/>
+      <node ref="U25" pin="10" pinfunction="DQ2" pintype="tri_state"/>
+      <node ref="U27" pin="10" pinfunction="DQ2" pintype="tri_state"/>
+      <node ref="U29" pin="10" pinfunction="DQ2" pintype="tri_state"/>
+      <node ref="U5" pin="6" pinfunction="A3" pintype="bidirectional"/>
+      <node ref="U8" pin="14" pinfunction="D5" pintype="bidirectional"/>
+    </net>
+    <net code="8" name="AD06">
+      <node ref="U12" pin="18" pinfunction="D6" pintype="tri_state"/>
+      <node ref="U13" pin="5" pinfunction="D6" pintype="bidirectional"/>
+      <node ref="U14" pin="3" pinfunction="D1" pintype="input"/>
+      <node ref="U17" pin="17" pinfunction="AD6" pintype="bidirectional"/>
+      <node ref="U19" pin="17" pinfunction="AD6" pintype="bidirectional"/>
+      <node ref="U20" pin="20" pinfunction="R6" pintype="input"/>
+      <node ref="U23" pin="6" pinfunction="DQ1" pintype="tri_state"/>
+      <node ref="U25" pin="6" pinfunction="DQ1" pintype="tri_state"/>
+      <node ref="U27" pin="6" pinfunction="DQ1" pintype="tri_state"/>
+      <node ref="U29" pin="6" pinfunction="DQ1" pintype="tri_state"/>
+      <node ref="U5" pin="5" pinfunction="A2" pintype="bidirectional"/>
+      <node ref="U8" pin="13" pinfunction="D6" pintype="bidirectional"/>
+    </net>
+    <net code="9" name="AD07">
+      <node ref="U12" pin="19" pinfunction="D7" pintype="tri_state"/>
+      <node ref="U13" pin="4" pinfunction="D7" pintype="bidirectional"/>
+      <node ref="U14" pin="2" pinfunction="D0" pintype="input"/>
+      <node ref="U17" pin="16" pinfunction="AD7" pintype="bidirectional"/>
+      <node ref="U19" pin="16" pinfunction="AD7" pintype="bidirectional"/>
+      <node ref="U20" pin="19" pinfunction="C5" pintype="input"/>
+      <node ref="U23" pin="3" pinfunction="DQ0" pintype="tri_state"/>
+      <node ref="U25" pin="3" pinfunction="DQ0" pintype="tri_state"/>
+      <node ref="U27" pin="3" pinfunction="DQ0" pintype="tri_state"/>
+      <node ref="U29" pin="3" pinfunction="DQ0" pintype="tri_state"/>
+      <node ref="U5" pin="4" pinfunction="A1" pintype="bidirectional"/>
+      <node ref="U8" pin="12" pinfunction="D7" pintype="bidirectional"/>
+    </net>
+    <net code="10" name="AD08">
+      <node ref="U11" pin="11" pinfunction="D0" pintype="tri_state"/>
+      <node ref="U13" pin="3" pinfunction="D8" pintype="bidirectional"/>
+      <node ref="U15" pin="9" pinfunction="D7" pintype="input"/>
+      <node ref="U17" pin="15" pinfunction="AD8" pintype="bidirectional"/>
+      <node ref="U19" pin="15" pinfunction="AD8" pintype="bidirectional"/>
+      <node ref="U20" pin="18" pinfunction="R5" pintype="input"/>
+      <node ref="U24" pin="3" pinfunction="DQ0" pintype="tri_state"/>
+      <node ref="U26" pin="3" pinfunction="DQ0" pintype="tri_state"/>
+      <node ref="U28" pin="3" pinfunction="DQ0" pintype="tri_state"/>
+      <node ref="U30" pin="3" pinfunction="DQ0" pintype="tri_state"/>
+    </net>
+    <net code="11" name="AD09">
+      <node ref="U11" pin="12" pinfunction="D1" pintype="tri_state"/>
+      <node ref="U13" pin="2" pinfunction="D9" pintype="bidirectional"/>
+      <node ref="U15" pin="8" pinfunction="D6" pintype="input"/>
+      <node ref="U17" pin="14" pinfunction="AD9" pintype="bidirectional"/>
+      <node ref="U19" pin="14" pinfunction="AD9" pintype="bidirectional"/>
+      <node ref="U20" pin="17" pinfunction="C4" pintype="input"/>
+      <node ref="U24" pin="6" pinfunction="DQ1" pintype="tri_state"/>
+      <node ref="U26" pin="6" pinfunction="DQ1" pintype="tri_state"/>
+      <node ref="U28" pin="6" pinfunction="DQ1" pintype="tri_state"/>
+      <node ref="U30" pin="6" pinfunction="DQ1" pintype="tri_state"/>
+    </net>
+    <net code="12" name="AD10">
+      <node ref="U11" pin="13" pinfunction="D2" pintype="tri_state"/>
+      <node ref="U13" pin="1" pinfunction="D10" pintype="bidirectional"/>
+      <node ref="U15" pin="7" pinfunction="D5" pintype="input"/>
+      <node ref="U17" pin="13" pinfunction="AD10" pintype="bidirectional"/>
+      <node ref="U19" pin="13" pinfunction="AD10" pintype="bidirectional"/>
+      <node ref="U20" pin="16" pinfunction="R4" pintype="input"/>
+      <node ref="U24" pin="10" pinfunction="DQ2" pintype="tri_state"/>
+      <node ref="U26" pin="10" pinfunction="DQ2" pintype="tri_state"/>
+      <node ref="U28" pin="10" pinfunction="DQ2" pintype="tri_state"/>
+      <node ref="U30" pin="10" pinfunction="DQ2" pintype="tri_state"/>
+    </net>
+    <net code="13" name="AD11">
+      <node ref="U11" pin="15" pinfunction="D3" pintype="tri_state"/>
+      <node ref="U13" pin="20" pinfunction="D11" pintype="bidirectional"/>
+      <node ref="U15" pin="6" pinfunction="D4" pintype="input"/>
+      <node ref="U17" pin="12" pinfunction="AD11" pintype="bidirectional"/>
+      <node ref="U19" pin="12" pinfunction="AD11" pintype="bidirectional"/>
+      <node ref="U20" pin="15" pinfunction="C3" pintype="input"/>
+      <node ref="U24" pin="13" pinfunction="DQ3" pintype="tri_state"/>
+      <node ref="U26" pin="13" pinfunction="DQ3" pintype="tri_state"/>
+      <node ref="U28" pin="13" pinfunction="DQ3" pintype="tri_state"/>
+      <node ref="U30" pin="13" pinfunction="DQ3" pintype="tri_state"/>
+    </net>
+    <net code="14" name="AD12">
+      <node ref="U11" pin="16" pinfunction="D4" pintype="tri_state"/>
+      <node ref="U13" pin="19" pinfunction="D12" pintype="bidirectional"/>
+      <node ref="U15" pin="5" pinfunction="D3" pintype="input"/>
+      <node ref="U17" pin="11" pinfunction="AD12" pintype="bidirectional"/>
+      <node ref="U19" pin="11" pinfunction="AD12" pintype="bidirectional"/>
+      <node ref="U20" pin="14" pinfunction="R3" pintype="input"/>
+      <node ref="U24" pin="16" pinfunction="DQ4" pintype="tri_state"/>
+      <node ref="U26" pin="16" pinfunction="DQ4" pintype="tri_state"/>
+      <node ref="U28" pin="16" pinfunction="DQ4" pintype="tri_state"/>
+      <node ref="U30" pin="16" pinfunction="DQ4" pintype="tri_state"/>
+    </net>
+    <net code="15" name="AD13">
+      <node ref="U11" pin="17" pinfunction="D5" pintype="tri_state"/>
+      <node ref="U13" pin="18" pinfunction="D13" pintype="bidirectional"/>
+      <node ref="U15" pin="4" pinfunction="D2" pintype="input"/>
+      <node ref="U17" pin="10" pinfunction="AD13" pintype="bidirectional"/>
+      <node ref="U19" pin="10" pinfunction="AD13" pintype="bidirectional"/>
+      <node ref="U20" pin="12" pinfunction="C2" pintype="input"/>
+      <node ref="U24" pin="20" pinfunction="DQ5" pintype="tri_state"/>
+      <node ref="U26" pin="20" pinfunction="DQ5" pintype="tri_state"/>
+      <node ref="U28" pin="20" pinfunction="DQ5" pintype="tri_state"/>
+      <node ref="U30" pin="20" pinfunction="DQ5" pintype="tri_state"/>
+    </net>
+    <net code="16" name="AD14">
+      <node ref="U11" pin="18" pinfunction="D6" pintype="tri_state"/>
+      <node ref="U13" pin="17" pinfunction="D14" pintype="bidirectional"/>
+      <node ref="U15" pin="3" pinfunction="D1" pintype="input"/>
+      <node ref="U17" pin="9" pinfunction="AD14" pintype="bidirectional"/>
+      <node ref="U19" pin="9" pinfunction="AD14" pintype="bidirectional"/>
+      <node ref="U20" pin="11" pinfunction="R2" pintype="input"/>
+      <node ref="U24" pin="23" pinfunction="DQ6" pintype="tri_state"/>
+      <node ref="U26" pin="23" pinfunction="DQ6" pintype="tri_state"/>
+      <node ref="U28" pin="23" pinfunction="DQ6" pintype="tri_state"/>
+      <node ref="U30" pin="23" pinfunction="DQ6" pintype="tri_state"/>
+    </net>
+    <net code="17" name="AD15">
+      <node ref="U11" pin="19" pinfunction="D7" pintype="tri_state"/>
+      <node ref="U13" pin="16" pinfunction="D15" pintype="bidirectional"/>
+      <node ref="U15" pin="2" pinfunction="D0" pintype="input"/>
+      <node ref="U17" pin="8" pinfunction="AD15" pintype="bidirectional"/>
+      <node ref="U19" pin="8" pinfunction="AD15" pintype="bidirectional"/>
+      <node ref="U20" pin="10" pinfunction="C1" pintype="input"/>
+      <node ref="U24" pin="25" pinfunction="DQ7" pintype="input"/>
+      <node ref="U26" pin="25" pinfunction="DQ7" pintype="input"/>
+      <node ref="U28" pin="25" pinfunction="DQ7" pintype="input"/>
+      <node ref="U30" pin="25" pinfunction="DQ7" pintype="input"/>
+    </net>
+    <net code="18" name="ADS">
+      <node ref="U14" pin="11" pinfunction="Load" pintype="input"/>
+      <node ref="U15" pin="11" pinfunction="Load" pintype="input"/>
+      <node ref="U20" pin="6" pinfunction="ADS" pintype="input"/>
+      <node ref="U6" pin="6" pintype="output"/>
+    </net>
+    <net code="19" name="CTTL">
+      <node ref="U13" pin="14" pinfunction="CLK" pintype="input"/>
+      <node ref="U16" pin="16" pinfunction="CTTL" pintype="output"/>
+      <node ref="U18" pin="7" pinfunction="I5" pintype="passive"/>
+      <node ref="U20" pin="2" pinfunction="RGCK" pintype="input"/>
+      <node ref="U7" pin="9" pinfunction="Cp" pintype="input"/>
+    </net>
+    <net code="20" name="FCLK">
+      <node ref="U16" pin="15" pinfunction="FCLK" pintype="output"/>
+      <node ref="U18" pin="1" pinfunction="OD/CLK" pintype="passive"/>
+    </net>
+    <net code="21" name="GND">
+      <node ref="C10" pin="2" pintype="passive"/>
+      <node ref="C11" pin="2" pintype="passive"/>
+      <node ref="C12" pin="2" pintype="passive"/>
+      <node ref="C13" pin="2" pintype="passive"/>
+      <node ref="C14" pin="2" pintype="passive"/>
+      <node ref="C15" pin="2" pintype="passive"/>
+      <node ref="C16" pin="2" pintype="passive"/>
+      <node ref="C17" pin="2" pintype="passive"/>
+      <node ref="C18" pin="2" pintype="passive"/>
+      <node ref="C19" pin="2" pintype="passive"/>
+      <node ref="C2" pin="1" pintype="passive"/>
+      <node ref="C20" pin="2" pintype="passive"/>
+      <node ref="C21" pin="2" pintype="passive"/>
+      <node ref="C3" pin="2" pintype="passive"/>
+      <node ref="C32" pin="2" pintype="passive"/>
+      <node ref="C33" pin="2" pintype="passive"/>
+      <node ref="C34" pin="2" pintype="passive"/>
+      <node ref="C35" pin="2" pintype="passive"/>
+      <node ref="C36" pin="2" pintype="passive"/>
+      <node ref="C38" pin="2" pintype="passive"/>
+      <node ref="C4" pin="2" pintype="passive"/>
+      <node ref="C40" pin="2" pintype="passive"/>
+      <node ref="C42" pin="2" pintype="passive"/>
+      <node ref="C44" pin="2" pintype="passive"/>
+      <node ref="C46" pin="2" pintype="passive"/>
+      <node ref="C5" pin="2" pintype="passive"/>
+      <node ref="C6" pin="2" pintype="passive"/>
+      <node ref="C7" pin="2" pintype="passive"/>
+      <node ref="C8" pin="2" pintype="passive"/>
+      <node ref="C9" pin="2" pintype="passive"/>
+      <node ref="CONN1" pin="1" pinfunction="GND" pintype="power_in"/>
+      <node ref="CONN1" pin="10" pinfunction="GND" pintype="power_in"/>
+      <node ref="CONN1" pin="31" pinfunction="GND" pintype="power_in"/>
+      <node ref="CONN2" pin="1" pinfunction="Pin_1" pintype="passive"/>
+      <node ref="CONN2" pin="11" pinfunction="Pin_11" pintype="passive"/>
+      <node ref="CONN2" pin="13" pinfunction="Pin_13" pintype="passive"/>
+      <node ref="CONN2" pin="15" pinfunction="Pin_15" pintype="passive"/>
+      <node ref="CONN2" pin="17" pinfunction="Pin_17" pintype="passive"/>
+      <node ref="CONN2" pin="19" pinfunction="Pin_19" pintype="passive"/>
+      <node ref="CONN2" pin="21" pinfunction="Pin_21" pintype="passive"/>
+      <node ref="CONN2" pin="23" pinfunction="Pin_23" pintype="passive"/>
+      <node ref="CONN2" pin="3" pinfunction="Pin_3" pintype="passive"/>
+      <node ref="CONN2" pin="5" pinfunction="Pin_5" pintype="passive"/>
+      <node ref="CONN2" pin="7" pinfunction="Pin_7" pintype="passive"/>
+      <node ref="CONN2" pin="9" pinfunction="Pin_9" pintype="passive"/>
+      <node ref="J4" pin="1" pinfunction="A" pintype="passive"/>
+      <node ref="J7" pin="2" pinfunction="B" pintype="passive"/>
+      <node ref="P1" pin="1" pinfunction="1" pintype="input"/>
+      <node ref="P2" pin="1" pinfunction="1" pintype="input"/>
+      <node ref="U1" pin="12" pinfunction="GND" pintype="passive"/>
+      <node ref="U10" pin="7" pinfunction="GND" pintype="power_in"/>
+      <node ref="U11" pin="14" pinfunction="GND" pintype="power_in"/>
+      <node ref="U12" pin="14" pinfunction="GND" pintype="power_in"/>
+      <node ref="U13" pin="12" pinfunction="GNDL" pintype="power_in"/>
+      <node ref="U13" pin="13" pinfunction="GNDB" pintype="power_in"/>
+      <node ref="U14" pin="1" pinfunction="OE" pintype="input"/>
+      <node ref="U14" pin="10" pinfunction="GND" pintype="power_in"/>
+      <node ref="U15" pin="1" pinfunction="OE" pintype="input"/>
+      <node ref="U15" pin="10" pinfunction="GND" pintype="power_in"/>
+      <node ref="U16" pin="12" pinfunction="GND" pintype="power_in"/>
+      <node ref="U16" pin="2" pinfunction="~{RWEN}/SYNC" pintype="input"/>
+      <node ref="U17" pin="24" pinfunction="GNDL" pintype="power_in"/>
+      <node ref="U17" pin="25" pinfunction="GNDB" pintype="power_in"/>
+      <node ref="U18" pin="10" pinfunction="GND" pintype="passive"/>
+      <node ref="U18" pin="11" pinfunction="CLK/OD" pintype="passive"/>
+      <node ref="U19" pin="24" pinfunction="GNDL" pintype="power_in"/>
+      <node ref="U19" pin="25" pinfunction="GNDS" pintype="power_in"/>
+      <node ref="U2" pin="7" pinfunction="GND" pintype="power_in"/>
+      <node ref="U20" pin="13" pinfunction="GND" pintype="input"/>
+      <node ref="U20" pin="38" pinfunction="GND" pintype="input"/>
+      <node ref="U20" pin="4" pinfunction="RAHS" pintype="input"/>
+      <node ref="U20" pin="47" pinfunction="CS#" pintype="input"/>
+      <node ref="U21" pin="7" pinfunction="GND" pintype="power_in"/>
+      <node ref="U22" pin="7" pinfunction="GND" pintype="power_in"/>
+      <node ref="U23" pin="18" pinfunction="A9" pintype="input"/>
+      <node ref="U23" pin="19" pinfunction="A10" pintype="input"/>
+      <node ref="U23" pin="22" pinfunction="GND" pintype="power_in"/>
+      <node ref="U23" pin="9" pinfunction="GND" pintype="power_in"/>
+      <node ref="U24" pin="18" pinfunction="A9" pintype="input"/>
+      <node ref="U24" pin="19" pinfunction="A10" pintype="input"/>
+      <node ref="U24" pin="22" pinfunction="GND" pintype="power_in"/>
+      <node ref="U24" pin="9" pinfunction="GND" pintype="power_in"/>
+      <node ref="U25" pin="18" pinfunction="A9" pintype="input"/>
+      <node ref="U25" pin="19" pinfunction="A10" pintype="input"/>
+      <node ref="U25" pin="22" pinfunction="GND" pintype="power_in"/>
+      <node ref="U25" pin="9" pinfunction="GND" pintype="power_in"/>
+      <node ref="U26" pin="18" pinfunction="A9" pintype="input"/>
+      <node ref="U26" pin="19" pinfunction="A10" pintype="input"/>
+      <node ref="U26" pin="22" pinfunction="GND" pintype="power_in"/>
+      <node ref="U26" pin="9" pinfunction="GND" pintype="power_in"/>
+      <node ref="U27" pin="18" pinfunction="A9" pintype="input"/>
+      <node ref="U27" pin="19" pinfunction="A10" pintype="input"/>
+      <node ref="U27" pin="22" pinfunction="GND" pintype="power_in"/>
+      <node ref="U27" pin="9" pinfunction="GND" pintype="power_in"/>
+      <node ref="U28" pin="18" pinfunction="A9" pintype="input"/>
+      <node ref="U28" pin="19" pinfunction="A10" pintype="input"/>
+      <node ref="U28" pin="22" pinfunction="GND" pintype="power_in"/>
+      <node ref="U28" pin="9" pinfunction="GND" pintype="power_in"/>
+      <node ref="U29" pin="18" pinfunction="A9" pintype="input"/>
+      <node ref="U29" pin="19" pinfunction="A10" pintype="input"/>
+      <node ref="U29" pin="22" pinfunction="GND" pintype="power_in"/>
+      <node ref="U29" pin="9" pinfunction="GND" pintype="power_in"/>
+      <node ref="U3" pin="12" pinfunction="GND" pintype="passive"/>
+      <node ref="U30" pin="18" pinfunction="A9" pintype="input"/>
+      <node ref="U30" pin="19" pinfunction="A10" pintype="input"/>
+      <node ref="U30" pin="22" pinfunction="GND" pintype="power_in"/>
+      <node ref="U30" pin="9" pinfunction="GND" pintype="power_in"/>
+      <node ref="U4" pin="7" pinfunction="GND" pintype="power_in"/>
+      <node ref="U5" pin="12" pinfunction="GND" pintype="power_in"/>
+      <node ref="U6" pin="7" pinfunction="GND" pintype="power_in"/>
+      <node ref="U7" pin="8" pinfunction="GND" pintype="power_in"/>
+      <node ref="U8" pin="20" pinfunction="GND" pintype="power_in"/>
+      <node ref="U9" pin="7" pinfunction="GND" pintype="power_in"/>
+    </net>
+    <net code="22" name="IA1">
+      <node ref="CONN1" pin="61" pinfunction="BA01" pintype="tri_state"/>
+      <node ref="CONN2" pin="24" pinfunction="Pin_24" pintype="passive"/>
+      <node ref="U1" pin="8" pinfunction="I6" pintype="passive"/>
+      <node ref="U3" pin="8" pinfunction="I6" pintype="passive"/>
+    </net>
+    <net code="23" name="IA2">
+      <node ref="CONN1" pin="60" pinfunction="BA02" pintype="tri_state"/>
+      <node ref="CONN2" pin="26" pinfunction="Pin_26" pintype="passive"/>
+      <node ref="U1" pin="9" pinfunction="I7" pintype="passive"/>
+      <node ref="U3" pin="9" pinfunction="I7" pintype="passive"/>
+    </net>
+    <net code="24" name="IA3">
+      <node ref="CONN1" pin="59" pinfunction="BA03" pintype="tri_state"/>
+      <node ref="U9" pin="5" pintype="input"/>
+    </net>
+    <net code="25" name="IA4">
+      <node ref="CONN1" pin="58" pinfunction="BA04" pintype="tri_state"/>
+      <node ref="J3" pin="15" pinfunction="Pin_15" pintype="passive"/>
+      <node ref="U10" pin="9" pintype="input"/>
+    </net>
+    <net code="26" name="IA5">
+      <node ref="CONN1" pin="57" pinfunction="BA05" pintype="tri_state"/>
+      <node ref="J3" pin="11" pinfunction="Pin_11" pintype="passive"/>
+      <node ref="U10" pin="11" pintype="input"/>
+    </net>
+    <net code="27" name="IA6">
+      <node ref="CONN1" pin="56" pinfunction="BA06" pintype="tri_state"/>
+      <node ref="J3" pin="7" pinfunction="Pin_7" pintype="passive"/>
+      <node ref="U10" pin="3" pintype="input"/>
+    </net>
+    <net code="28" name="IA7">
+      <node ref="CONN1" pin="55" pinfunction="BA07" pintype="tri_state"/>
+      <node ref="J3" pin="3" pinfunction="Pin_3" pintype="passive"/>
+      <node ref="U10" pin="13" pintype="input"/>
+    </net>
+    <net code="29" name="IA8">
+      <node ref="CONN1" pin="54" pinfunction="BA08" pintype="tri_state"/>
+      <node ref="U9" pin="1" pintype="input"/>
+    </net>
+    <net code="30" name="IA9">
+      <node ref="CONN1" pin="53" pinfunction="BA09" pintype="tri_state"/>
+      <node ref="U10" pin="1" pintype="input"/>
+    </net>
+    <net code="31" name="IAEN">
+      <node ref="CONN1" pin="42" pinfunction="AEN" pintype="output"/>
+      <node ref="U10" pin="5" pintype="input"/>
+    </net>
+    <net code="32" name="ID0">
+      <node ref="CONN1" pin="40" pinfunction="DB0" pintype="tri_state"/>
+      <node ref="CONN2" pin="18" pinfunction="Pin_18" pintype="passive"/>
+      <node ref="U1" pin="20" pinfunction="O3/A2" pintype="passive"/>
+      <node ref="U5" pin="13" pinfunction="B8" pintype="bidirectional"/>
+    </net>
+    <net code="33" name="ID1">
+      <node ref="CONN1" pin="39" pinfunction="DB1" pintype="tri_state"/>
+      <node ref="CONN2" pin="16" pinfunction="Pin_16" pintype="passive"/>
+      <node ref="U5" pin="14" pinfunction="B7" pintype="bidirectional"/>
+    </net>
+    <net code="34" name="ID2">
+      <node ref="CONN1" pin="38" pinfunction="DB2" pintype="tri_state"/>
+      <node ref="CONN2" pin="14" pinfunction="Pin_14" pintype="passive"/>
+      <node ref="U5" pin="15" pinfunction="B6" pintype="bidirectional"/>
+    </net>
+    <net code="35" name="ID3">
+      <node ref="CONN1" pin="37" pinfunction="DB3" pintype="tri_state"/>
+      <node ref="CONN2" pin="12" pinfunction="Pin_12" pintype="passive"/>
+      <node ref="U5" pin="16" pinfunction="B5" pintype="bidirectional"/>
+    </net>
+    <net code="36" name="ID4">
+      <node ref="CONN1" pin="36" pinfunction="DB4" pintype="tri_state"/>
+      <node ref="CONN2" pin="10" pinfunction="Pin_10" pintype="passive"/>
+      <node ref="U5" pin="17" pinfunction="B4" pintype="bidirectional"/>
+    </net>
+    <net code="37" name="ID5">
+      <node ref="CONN1" pin="35" pinfunction="DB5" pintype="tri_state"/>
+      <node ref="CONN2" pin="8" pinfunction="Pin_8" pintype="passive"/>
+      <node ref="U5" pin="18" pinfunction="B3" pintype="bidirectional"/>
+    </net>
+    <net code="38" name="ID6">
+      <node ref="CONN1" pin="34" pinfunction="DB6" pintype="tri_state"/>
+      <node ref="CONN2" pin="6" pinfunction="Pin_6" pintype="passive"/>
+      <node ref="U5" pin="19" pinfunction="B2" pintype="bidirectional"/>
+    </net>
+    <net code="39" name="ID7">
+      <node ref="CONN1" pin="33" pinfunction="DB7" pintype="tri_state"/>
+      <node ref="CONN2" pin="4" pinfunction="Pin_4" pintype="passive"/>
+      <node ref="U5" pin="20" pinfunction="B1" pintype="bidirectional"/>
+    </net>
+    <net code="40" name="IRESET">
+      <node ref="CONN1" pin="2" pinfunction="RESET" pintype="output"/>
+      <node ref="U3" pin="13" pinfunction="CLK/OD" pintype="passive"/>
+      <node ref="U6" pin="9" pintype="input"/>
+    </net>
+    <net code="41" name="LA00">
+      <node ref="U14" pin="12" pinfunction="Q7" pintype="tri_state"/>
+      <node ref="U21" pin="1" pintype="input"/>
+    </net>
+    <net code="42" name="LA01">
+      <node ref="U11" pin="10" pinfunction="A0" pintype="input"/>
+      <node ref="U12" pin="10" pinfunction="A0" pintype="input"/>
+      <node ref="U14" pin="13" pinfunction="Q6" pintype="tri_state"/>
+    </net>
+    <net code="43" name="LA02">
+      <node ref="U11" pin="9" pinfunction="A1" pintype="input"/>
+      <node ref="U12" pin="9" pinfunction="A1" pintype="input"/>
+      <node ref="U14" pin="14" pinfunction="Q5" pintype="tri_state"/>
+      <node ref="U8" pin="22" pinfunction="A0" pintype="input"/>
+    </net>
+    <net code="44" name="LA03">
+      <node ref="U11" pin="8" pinfunction="A2" pintype="input"/>
+      <node ref="U12" pin="8" pinfunction="A2" pintype="input"/>
+      <node ref="U14" pin="15" pinfunction="Q4" pintype="tri_state"/>
+      <node ref="U8" pin="23" pinfunction="A1" pintype="input"/>
+    </net>
+    <net code="45" name="LA04">
+      <node ref="U11" pin="7" pinfunction="A3" pintype="input"/>
+      <node ref="U12" pin="7" pinfunction="A3" pintype="input"/>
+      <node ref="U14" pin="16" pinfunction="Q3" pintype="tri_state"/>
+      <node ref="U8" pin="24" pinfunction="A2" pintype="input"/>
+    </net>
+    <net code="46" name="LA05">
+      <node ref="U11" pin="6" pinfunction="A4" pintype="input"/>
+      <node ref="U12" pin="6" pinfunction="A4" pintype="input"/>
+      <node ref="U14" pin="17" pinfunction="Q2" pintype="tri_state"/>
+      <node ref="U8" pin="25" pinfunction="A3" pintype="input"/>
+    </net>
+    <net code="47" name="LA06">
+      <node ref="U11" pin="5" pinfunction="A5" pintype="input"/>
+      <node ref="U12" pin="5" pinfunction="A5" pintype="input"/>
+      <node ref="U14" pin="18" pinfunction="Q1" pintype="tri_state"/>
+      <node ref="U8" pin="26" pinfunction="A4" pintype="input"/>
+    </net>
+    <net code="48" name="LA07">
+      <node ref="U11" pin="4" pinfunction="A6" pintype="input"/>
+      <node ref="U12" pin="4" pinfunction="A6" pintype="input"/>
+      <node ref="U14" pin="19" pinfunction="Q0" pintype="tri_state"/>
+    </net>
+    <net code="49" name="LA08">
+      <node ref="U11" pin="3" pinfunction="A7" pintype="input"/>
+      <node ref="U12" pin="3" pinfunction="A7" pintype="input"/>
+      <node ref="U15" pin="12" pinfunction="Q7" pintype="tri_state"/>
+      <node ref="U3" pin="4" pinfunction="I2" pintype="passive"/>
+    </net>
+    <net code="50" name="LA09">
+      <node ref="U11" pin="25" pinfunction="A8" pintype="input"/>
+      <node ref="U12" pin="25" pinfunction="A8" pintype="input"/>
+      <node ref="U15" pin="13" pinfunction="Q6" pintype="tri_state"/>
+      <node ref="U3" pin="5" pinfunction="I3" pintype="passive"/>
+    </net>
+    <net code="51" name="LA10">
+      <node ref="U11" pin="24" pinfunction="A9" pintype="input"/>
+      <node ref="U12" pin="24" pinfunction="A9" pintype="input"/>
+      <node ref="U15" pin="14" pinfunction="Q5" pintype="tri_state"/>
+    </net>
+    <net code="52" name="LA11">
+      <node ref="U11" pin="21" pinfunction="A10" pintype="input"/>
+      <node ref="U12" pin="21" pinfunction="A10" pintype="input"/>
+      <node ref="U15" pin="15" pinfunction="Q4" pintype="tri_state"/>
+    </net>
+    <net code="53" name="LA12">
+      <node ref="U11" pin="23" pinfunction="A11" pintype="input"/>
+      <node ref="U12" pin="23" pinfunction="A11" pintype="input"/>
+      <node ref="U15" pin="16" pinfunction="Q3" pintype="tri_state"/>
+    </net>
+    <net code="54" name="LA13">
+      <node ref="U11" pin="2" pinfunction="A12" pintype="input"/>
+      <node ref="U12" pin="2" pinfunction="A12" pintype="input"/>
+      <node ref="U15" pin="17" pinfunction="Q2" pintype="tri_state"/>
+    </net>
+    <net code="55" name="LA14">
+      <node ref="J5" pin="3" pinfunction="Pin_3" pintype="passive"/>
+      <node ref="U15" pin="18" pinfunction="Q1" pintype="tri_state"/>
+    </net>
+    <net code="56" name="LA15">
+      <node ref="U11" pin="27" pinfunction="A14" pintype="input"/>
+      <node ref="U12" pin="27" pinfunction="A14" pintype="input"/>
+      <node ref="U15" pin="19" pinfunction="Q0" pintype="tri_state"/>
+    </net>
+    <net code="57" name="LA16">
+      <node ref="U17" pin="7" pinfunction="A16" pintype="bidirectional"/>
+      <node ref="U19" pin="7" pinfunction="A16" pintype="bidirectional"/>
+      <node ref="U20" pin="9" pinfunction="R1" pintype="input"/>
+    </net>
+    <net code="58" name="LA17">
+      <node ref="U17" pin="6" pinfunction="A17" pintype="bidirectional"/>
+      <node ref="U19" pin="6" pinfunction="A17" pintype="bidirectional"/>
+      <node ref="U20" pin="8" pinfunction="C0" pintype="input"/>
+    </net>
+    <net code="59" name="LA18">
+      <node ref="U17" pin="5" pinfunction="A18" pintype="bidirectional"/>
+      <node ref="U19" pin="5" pinfunction="A18" pintype="bidirectional"/>
+      <node ref="U20" pin="7" pinfunction="R0" pintype="input"/>
+    </net>
+    <net code="60" name="LA19">
+      <node ref="U17" pin="4" pinfunction="A19" pintype="bidirectional"/>
+      <node ref="U19" pin="4" pinfunction="A19" pintype="bidirectional"/>
+      <node ref="U20" pin="27" pinfunction="B0" pintype="input"/>
+    </net>
+    <net code="61" name="LA20">
+      <node ref="U17" pin="3" pinfunction="A20" pintype="bidirectional"/>
+      <node ref="U19" pin="3" pinfunction="A20" pintype="bidirectional"/>
+      <node ref="U20" pin="26" pinfunction="B1" pintype="input"/>
+    </net>
+    <net code="62" name="LA21">
+      <node ref="U17" pin="2" pinfunction="A21" pintype="bidirectional"/>
+      <node ref="U19" pin="2" pinfunction="A21" pintype="bidirectional"/>
+      <node ref="U3" pin="3" pinfunction="I1" pintype="passive"/>
+    </net>
+    <net code="63" name="LA22">
+      <node ref="U17" pin="1" pinfunction="A22" pintype="bidirectional"/>
+      <node ref="U19" pin="1" pinfunction="A22" pintype="bidirectional"/>
+      <node ref="U3" pin="2" pinfunction="I0" pintype="passive"/>
+    </net>
+    <net code="64" name="LA23">
+      <node ref="U17" pin="47" pinfunction="A23" pintype="bidirectional"/>
+      <node ref="U19" pin="47" pinfunction="A23" pintype="bidirectional"/>
+      <node ref="U3" pin="1" pinfunction="OD/CLK" pintype="passive"/>
+    </net>
+    <net code="65" name="Net-(C1-Pad2)">
+      <node ref="C1" pin="2" pintype="passive"/>
+      <node ref="R7" pin="1" pintype="passive"/>
+      <node ref="XTAL1" pin="2" pinfunction="2" pintype="passive"/>
+    </net>
+    <net code="66" name="Net-(CONN1-Pad4)">
+      <node ref="CONN1" pin="4" pinfunction="IRQ2" pintype="passive"/>
+      <node ref="J2" pin="2" pinfunction="Pin_2" pintype="passive"/>
+    </net>
+    <net code="67" name="Net-(CONN1-Pad21)">
+      <node ref="CONN1" pin="21" pinfunction="IRQ7" pintype="passive"/>
+      <node ref="J2" pin="4" pinfunction="Pin_4" pintype="passive"/>
+    </net>
+    <net code="68" name="Net-(CONN1-Pad22)">
+      <node ref="CONN1" pin="22" pinfunction="IRQ6" pintype="passive"/>
+      <node ref="J2" pin="6" pinfunction="Pin_6" pintype="passive"/>
+    </net>
+    <net code="69" name="Net-(CONN1-Pad23)">
+      <node ref="CONN1" pin="23" pinfunction="IRQ5" pintype="passive"/>
+      <node ref="J2" pin="8" pinfunction="Pin_8" pintype="passive"/>
+    </net>
+    <net code="70" name="Net-(CONN1-Pad24)">
+      <node ref="CONN1" pin="24" pinfunction="IRQ4" pintype="passive"/>
+      <node ref="J2" pin="10" pinfunction="Pin_10" pintype="passive"/>
+    </net>
+    <net code="71" name="Net-(CONN1-Pad25)">
+      <node ref="CONN1" pin="25" pinfunction="IRQ3" pintype="passive"/>
+      <node ref="J2" pin="12" pinfunction="Pin_12" pintype="passive"/>
+    </net>
+    <net code="72" name="Net-(J1-Pad1)">
+      <node ref="J1" pin="1" pinfunction="Pin_1" pintype="passive"/>
+      <node ref="U9" pin="8" pintype="output"/>
+    </net>
+    <net code="73" name="Net-(J3-Pad1)">
+      <node ref="J3" pin="1" pinfunction="Pin_1" pintype="passive"/>
+      <node ref="U10" pin="12" pintype="output"/>
+    </net>
+    <net code="74" name="Net-(J3-Pad2)">
+      <node ref="J3" pin="2" pinfunction="Pin_2" pintype="passive"/>
+      <node ref="J3" pin="4" pinfunction="Pin_4" pintype="passive"/>
+      <node ref="U9" pin="12" pintype="input"/>
+    </net>
+    <net code="75" name="Net-(J3-Pad5)">
+      <node ref="J3" pin="5" pinfunction="Pin_5" pintype="passive"/>
+      <node ref="U10" pin="4" pintype="output"/>
+    </net>
+    <net code="76" name="Net-(J3-Pad6)">
+      <node ref="J3" pin="6" pinfunction="Pin_6" pintype="passive"/>
+      <node ref="J3" pin="8" pinfunction="Pin_8" pintype="passive"/>
+      <node ref="U9" pin="3" pintype="input"/>
+    </net>
+    <net code="77" name="Net-(J3-Pad9)">
+      <node ref="J3" pin="9" pinfunction="Pin_9" pintype="passive"/>
+      <node ref="U10" pin="10" pintype="output"/>
+    </net>
+    <net code="78" name="Net-(J3-Pad10)">
+      <node ref="J3" pin="10" pinfunction="Pin_10" pintype="passive"/>
+      <node ref="J3" pin="12" pinfunction="Pin_12" pintype="passive"/>
+      <node ref="U9" pin="11" pintype="input"/>
+    </net>
+    <net code="79" name="Net-(J3-Pad13)">
+      <node ref="J3" pin="13" pinfunction="Pin_13" pintype="passive"/>
+      <node ref="U10" pin="8" pintype="output"/>
+    </net>
+    <net code="80" name="Net-(J3-Pad14)">
+      <node ref="J3" pin="14" pinfunction="Pin_14" pintype="passive"/>
+      <node ref="J3" pin="16" pinfunction="Pin_16" pintype="passive"/>
+      <node ref="U9" pin="6" pintype="input"/>
+    </net>
+    <net code="81" name="Net-(J4-Pad2)">
+      <node ref="J4" pin="2" pinfunction="B" pintype="passive"/>
+      <node ref="R3" pin="2" pintype="passive"/>
+      <node ref="U8" pin="9" pinfunction="G2/IR4" pintype="bidirectional"/>
+    </net>
+    <net code="82" name="Net-(J5-Pad2)">
+      <node ref="J5" pin="2" pinfunction="Pin_2" pintype="passive"/>
+      <node ref="J5" pin="4" pinfunction="Pin_4" pintype="passive"/>
+      <node ref="U11" pin="26" pinfunction="A13" pintype="input"/>
+      <node ref="U12" pin="26" pinfunction="A13" pintype="input"/>
+    </net>
+    <net code="83" name="Net-(J6-Pad1)">
+      <node ref="J6" pin="1" pinfunction="A" pintype="passive"/>
+      <node ref="R9" pin="2" pintype="passive"/>
+      <node ref="U16" pin="20" pinfunction="~{WAIT2}" pintype="input"/>
+    </net>
+    <net code="84" name="Net-(J7-Pad1)">
+      <node ref="J7" pin="1" pinfunction="A" pintype="passive"/>
+      <node ref="R8" pin="2" pintype="passive"/>
+      <node ref="U18" pin="9" pinfunction="I7" pintype="passive"/>
+    </net>
+    <net code="85" name="Net-(JP1-Pad2)">
+      <node ref="JP1" pin="2" pinfunction="B" pintype="passive"/>
+      <node ref="U11" pin="1" pinfunction="VPP" pintype="input"/>
+      <node ref="U12" pin="1" pinfunction="VPP" pintype="input"/>
+    </net>
+    <net code="86" name="Net-(LED1-Pad1)">
+      <node ref="LED1" pin="1" pinfunction="K" pintype="passive"/>
+      <node ref="U4" pin="3" pintype="output"/>
+    </net>
+    <net code="87" name="Net-(LED1-Pad2)">
+      <node ref="LED1" pin="2" pinfunction="A" pintype="passive"/>
+      <node ref="R10" pin="1" pintype="passive"/>
+    </net>
+    <net code="88" name="Net-(R1-Pad2)">
+      <node ref="R1" pin="2" pintype="passive"/>
+      <node ref="U8" pin="1" pinfunction="IR15" pintype="input"/>
+    </net>
+    <net code="89" name="Net-(R2-Pad2)">
+      <node ref="R2" pin="2" pintype="passive"/>
+      <node ref="U6" pin="1" pintype="input"/>
+      <node ref="U8" pin="10" pinfunction="G1/IR2" pintype="bidirectional"/>
+    </net>
+    <net code="90" name="Net-(R4-Pad2)">
+      <node ref="R4" pin="2" pintype="passive"/>
+      <node ref="U13" pin="21" pinfunction="~{SPC}" pintype="bidirectional"/>
+      <node ref="U17" pin="35" pinfunction="~{AT}/~{SPC}" pintype="bidirectional"/>
+      <node ref="U19" pin="35" pinfunction="~{AT}/~{SPC}" pintype="bidirectional"/>
+    </net>
+    <net code="91" name="Net-(R5-Pad2)">
+      <node ref="R5" pin="2" pintype="passive"/>
+      <node ref="U19" pin="46" pinfunction="A24/~{HBF}" pintype="bidirectional"/>
+    </net>
+    <net code="92" name="Net-(R7-Pad2)">
+      <node ref="R7" pin="2" pintype="passive"/>
+      <node ref="U16" pin="14" pinfunction="XOUT" pintype="output"/>
+    </net>
+    <net code="93" name="Net-(RES1-Pad9)">
+      <node ref="RES1" pin="9" pinfunction="R8.2" pintype="passive"/>
+      <node ref="U20" pin="37" pinfunction="Q5" pintype="output"/>
+    </net>
+    <net code="94" name="Net-(RES1-Pad10)">
+      <node ref="RES1" pin="10" pinfunction="R7.2" pintype="passive"/>
+      <node ref="U20" pin="39" pinfunction="Q4" pintype="output"/>
+    </net>
+    <net code="95" name="Net-(RES1-Pad11)">
+      <node ref="RES1" pin="11" pinfunction="R6.2" pintype="passive"/>
+      <node ref="U20" pin="40" pinfunction="Q3" pintype="output"/>
+    </net>
+    <net code="96" name="Net-(RES1-Pad12)">
+      <node ref="RES1" pin="12" pinfunction="R5.2" pintype="passive"/>
+      <node ref="U20" pin="41" pinfunction="Q2" pintype="output"/>
+    </net>
+    <net code="97" name="Net-(RES1-Pad13)">
+      <node ref="RES1" pin="13" pinfunction="R4.2" pintype="passive"/>
+      <node ref="U20" pin="42" pinfunction="Q1" pintype="output"/>
+    </net>
+    <net code="98" name="Net-(RES1-Pad14)">
+      <node ref="RES1" pin="14" pinfunction="R3.2" pintype="passive"/>
+      <node ref="U20" pin="43" pinfunction="Q0" pintype="output"/>
+    </net>
+    <net code="99" name="Net-(RES1-Pad15)">
+      <node ref="RES1" pin="15" pinfunction="R2.2" pintype="passive"/>
+      <node ref="U21" pin="3" pintype="output"/>
+    </net>
+    <net code="100" name="Net-(RES1-Pad16)">
+      <node ref="RES1" pin="16" pinfunction="R1.2" pintype="passive"/>
+      <node ref="U21" pin="6" pintype="output"/>
+    </net>
+    <net code="101" name="Net-(RES2-Pad9)">
+      <node ref="RES2" pin="9" pinfunction="R8.2" pintype="passive"/>
+      <node ref="U20" pin="28" pinfunction="RAS0#" pintype="output"/>
+    </net>
+    <net code="102" name="Net-(RES2-Pad10)">
+      <node ref="RES2" pin="10" pinfunction="R7.2" pintype="passive"/>
+      <node ref="U20" pin="29" pinfunction="RAS1#" pintype="output"/>
+    </net>
+    <net code="103" name="Net-(RES2-Pad11)">
+      <node ref="RES2" pin="11" pinfunction="R6.2" pintype="passive"/>
+      <node ref="U20" pin="30" pinfunction="RAS2#" pintype="output"/>
+    </net>
+    <net code="104" name="Net-(RES2-Pad12)">
+      <node ref="RES2" pin="12" pinfunction="R5.2" pintype="passive"/>
+      <node ref="U20" pin="31" pinfunction="RAS3#" pintype="output"/>
+    </net>
+    <net code="105" name="Net-(RES2-Pad13)">
+      <node ref="RES2" pin="13" pinfunction="R4.2" pintype="passive"/>
+      <node ref="U20" pin="44" pinfunction="WE#" pintype="output"/>
+    </net>
+    <net code="106" name="Net-(RES2-Pad14)">
+      <node ref="RES2" pin="14" pinfunction="R3.2" pintype="passive"/>
+      <node ref="U20" pin="33" pinfunction="Q8" pintype="output"/>
+    </net>
+    <net code="107" name="Net-(RES2-Pad15)">
+      <node ref="RES2" pin="15" pinfunction="R2.2" pintype="passive"/>
+      <node ref="U20" pin="35" pinfunction="Q6" pintype="output"/>
+    </net>
+    <net code="108" name="Net-(RES2-Pad16)">
+      <node ref="RES2" pin="16" pinfunction="R1.2" pintype="passive"/>
+      <node ref="U20" pin="34" pinfunction="Q7" pintype="output"/>
+    </net>
+    <net code="109" name="Net-(U1-Pad4)">
+      <node ref="U1" pin="4" pinfunction="I2" pintype="passive"/>
+      <node ref="U4" pin="6" pintype="output"/>
+    </net>
+    <net code="110" name="Net-(U1-Pad6)">
+      <node ref="U1" pin="6" pinfunction="I4" pintype="passive"/>
+      <node ref="U2" pin="9" pinfunction="Q" pintype="output"/>
+    </net>
+    <net code="111" name="Net-(U1-Pad15)">
+      <node ref="U1" pin="15" pinfunction="A0/O3" pintype="passive"/>
+      <node ref="U5" pin="21" pinfunction="/G" pintype="input"/>
+    </net>
+    <net code="112" name="Net-(U1-Pad16)">
+      <node ref="U1" pin="16" pinfunction="A1/O2" pintype="passive"/>
+      <node ref="U5" pin="23" pinfunction="CBA" pintype="input"/>
+    </net>
+    <net code="113" name="Net-(U1-Pad17)">
+      <node ref="U1" pin="17" pinfunction="A2/O1" pintype="passive"/>
+      <node ref="U5" pin="1" pinfunction="CAB" pintype="input"/>
+    </net>
+    <net code="114" name="Net-(U1-Pad18)">
+      <node ref="U1" pin="18" pinfunction="NC/O0" pintype="passive"/>
+      <node ref="U2" pin="3" pinfunction="C" pintype="input"/>
+    </net>
+    <net code="115" name="Net-(U2-Pad2)">
+      <node ref="U2" pin="2" pinfunction="D" pintype="input"/>
+      <node ref="U2" pin="6" pinfunction="~{Q}" pintype="output"/>
+      <node ref="U4" pin="1" pintype="input"/>
+      <node ref="U4" pin="2" pintype="input"/>
+    </net>
+    <net code="116" name="Net-(U2-Pad5)">
+      <node ref="U2" pin="5" pinfunction="Q" pintype="output"/>
+      <node ref="U4" pin="4" pintype="input"/>
+      <node ref="U4" pin="5" pintype="input"/>
+    </net>
+    <net code="117" name="Net-(U2-Pad13)">
+      <node ref="U2" pin="13" pinfunction="~{R}" pintype="input"/>
+      <node ref="U3" pin="18" pinfunction="NC/O0" pintype="passive"/>
+    </net>
+    <net code="118" name="Net-(U3-Pad20)">
+      <node ref="U3" pin="20" pinfunction="O3/A2" pintype="passive"/>
+      <node ref="U6" pin="12" pintype="input"/>
+      <node ref="U6" pin="13" pintype="input"/>
+    </net>
+    <net code="119" name="Net-(U3-Pad23)">
+      <node ref="U3" pin="23" pinfunction="O0/LR" pintype="passive"/>
+      <node ref="U6" pin="2" pintype="input"/>
+      <node ref="U7" pin="3" pinfunction="~{Q0}" pintype="output"/>
+    </net>
+    <net code="120" name="Net-(U4-Pad11)">
+      <node ref="U4" pin="11" pintype="output"/>
+      <node ref="U5" pin="3" pinfunction="DIR" pintype="input"/>
+    </net>
+    <net code="121" name="Net-(U6-Pad3)">
+      <node ref="U6" pin="3" pintype="output"/>
+      <node ref="U7" pin="4" pinfunction="D0" pintype="input"/>
+    </net>
+    <net code="122" name="Net-(U6-Pad10)">
+      <node ref="U6" pin="10" pintype="input"/>
+      <node ref="U6" pin="11" pintype="output"/>
+    </net>
+    <net code="123" name="Net-(U7-Pad5)">
+      <node ref="U7" pin="5" pinfunction="D1" pintype="input"/>
+      <node ref="U8" pin="29" pinfunction="Cout/SCin" pintype="bidirectional"/>
+    </net>
+    <net code="124" name="Net-(U7-Pad12)">
+      <node ref="U7" pin="12" pinfunction="D2" pintype="input"/>
+      <node ref="U8" pin="2" pinfunction="~{INT}" pintype="output"/>
+    </net>
+    <net code="125" name="Net-(U7-Pad13)">
+      <node ref="U7" pin="13" pinfunction="D3" pintype="input"/>
+      <node ref="U7" pin="14" pinfunction="~{Q3}" pintype="output"/>
+      <node ref="U8" pin="32" pinfunction="CLK" pintype="input"/>
+    </net>
+    <net code="126" name="Net-(U10-Pad2)">
+      <node ref="U10" pin="2" pintype="output"/>
+      <node ref="U9" pin="2" pintype="input"/>
+    </net>
+    <net code="127" name="Net-(U10-Pad6)">
+      <node ref="U10" pin="6" pintype="output"/>
+      <node ref="U9" pin="4" pintype="input"/>
+    </net>
+    <net code="128" name="Net-(U16-Pad13)">
+      <node ref="U16" pin="13" pinfunction="XIN" pintype="input"/>
+      <node ref="XTAL1" pin="1" pinfunction="1" pintype="passive"/>
+    </net>
+    <net code="129" name="Net-(U17-Pad34)">
+      <node ref="U17" pin="34" pinfunction="~{RST}/~{ABT}" pintype="input"/>
+      <node ref="U19" pin="34" pinfunction="~{RST}/~{ABT}" pintype="output"/>
+    </net>
+    <net code="130" name="Net-(U17-Pad36)">
+      <node ref="U17" pin="36" pinfunction="U/~{S}" pintype="output"/>
+      <node ref="U19" pin="36" pinfunction="U/~{S}" pintype="input"/>
+    </net>
+    <net code="131" name="Net-(U17-Pad37)">
+      <node ref="U17" pin="37" pinfunction="~{ADS}" pintype="output"/>
+      <node ref="U19" pin="37" pinfunction="~{ADS}" pintype="input"/>
+    </net>
+    <net code="132" name="Net-(U17-Pad39)">
+      <node ref="U17" pin="39" pinfunction="~{PFS}" pintype="output"/>
+      <node ref="U19" pin="39" pinfunction="~{PFS}" pintype="input"/>
+    </net>
+    <net code="133" name="Net-(U18-Pad3)">
+      <node ref="U18" pin="3" pinfunction="I1" pintype="passive"/>
+      <node ref="U20" pin="46" pinfunction="RFI/O" pintype="bidirectional"/>
+    </net>
+    <net code="134" name="Net-(U18-Pad16)">
+      <node ref="U18" pin="16" pinfunction="O3/A2" pintype="passive"/>
+      <node ref="U20" pin="5" pinfunction="RFSH#" pintype="input"/>
+    </net>
+    <net code="135" name="Net-(U18-Pad17)">
+      <node ref="U18" pin="17" pinfunction="O2/A1" pintype="passive"/>
+      <node ref="U20" pin="48" pinfunction="RASIN#" pintype="input"/>
+    </net>
+    <net code="136" name="Net-(U20-Pad32)">
+      <node ref="U20" pin="32" pinfunction="CAS#" pintype="output"/>
+      <node ref="U21" pin="9" pintype="input"/>
+    </net>
+    <net code="137" name="Net-(U21-Pad2)">
+      <node ref="U21" pin="2" pintype="input"/>
+      <node ref="U21" pin="4" pintype="input"/>
+      <node ref="U21" pin="8" pintype="output"/>
+    </net>
+    <net code="138" name="Net-(U21-Pad5)">
+      <node ref="U21" pin="5" pintype="input"/>
+      <node ref="U22" pin="3" pintype="output"/>
+    </net>
+    <net code="139" name="Net-(U23-Pad26)">
+      <node ref="U23" pin="26" pinfunction="QP" pintype="tri_state"/>
+      <node ref="U23" pin="29" pinfunction="DP" pintype="input"/>
+    </net>
+    <net code="140" name="Net-(U24-Pad26)">
+      <node ref="U24" pin="26" pinfunction="QP" pintype="tri_state"/>
+      <node ref="U24" pin="29" pinfunction="DP" pintype="input"/>
+    </net>
+    <net code="141" name="Net-(U25-Pad26)">
+      <node ref="U25" pin="26" pinfunction="QP" pintype="tri_state"/>
+      <node ref="U25" pin="29" pinfunction="DP" pintype="input"/>
+    </net>
+    <net code="142" name="Net-(U26-Pad26)">
+      <node ref="U26" pin="26" pinfunction="QP" pintype="tri_state"/>
+      <node ref="U26" pin="29" pinfunction="DP" pintype="input"/>
+    </net>
+    <net code="143" name="Net-(U27-Pad26)">
+      <node ref="U27" pin="26" pinfunction="QP" pintype="tri_state"/>
+      <node ref="U27" pin="29" pinfunction="DP" pintype="input"/>
+    </net>
+    <net code="144" name="Net-(U28-Pad26)">
+      <node ref="U28" pin="26" pinfunction="QP" pintype="tri_state"/>
+      <node ref="U28" pin="29" pinfunction="DP" pintype="input"/>
+    </net>
+    <net code="145" name="Net-(U29-Pad26)">
+      <node ref="U29" pin="26" pinfunction="QP" pintype="tri_state"/>
+      <node ref="U29" pin="29" pinfunction="DP" pintype="input"/>
+    </net>
+    <net code="146" name="Net-(U30-Pad26)">
+      <node ref="U30" pin="26" pinfunction="QP" pintype="tri_state"/>
+      <node ref="U30" pin="29" pinfunction="DP" pintype="input"/>
+    </net>
+    <net code="147" name="PHI1">
+      <node ref="C15" pin="1" pintype="passive"/>
+      <node ref="U16" pin="11" pinfunction="PHI1" pintype="output"/>
+      <node ref="U17" pin="26" pinfunction="PHI1" pintype="input"/>
+      <node ref="U19" pin="26" pinfunction="PHI1" pintype="input"/>
+    </net>
+    <net code="148" name="PHI2">
+      <node ref="C16" pin="1" pintype="passive"/>
+      <node ref="U16" pin="10" pinfunction="PHI2" pintype="output"/>
+      <node ref="U17" pin="27" pinfunction="PHI2" pintype="input"/>
+      <node ref="U19" pin="27" pinfunction="PHI2" pintype="input"/>
+    </net>
+    <net code="149" name="Q0R">
+      <node ref="RES1" pin="3" pinfunction="R3.1" pintype="passive"/>
+      <node ref="U23" pin="4" pinfunction="A0" pintype="input"/>
+      <node ref="U24" pin="4" pinfunction="A0" pintype="input"/>
+      <node ref="U25" pin="4" pinfunction="A0" pintype="input"/>
+      <node ref="U26" pin="4" pinfunction="A0" pintype="input"/>
+      <node ref="U27" pin="4" pinfunction="A0" pintype="input"/>
+      <node ref="U28" pin="4" pinfunction="A0" pintype="input"/>
+      <node ref="U29" pin="4" pinfunction="A0" pintype="input"/>
+      <node ref="U30" pin="4" pinfunction="A0" pintype="input"/>
+    </net>
+    <net code="150" name="Q1R">
+      <node ref="RES1" pin="4" pinfunction="R4.1" pintype="passive"/>
+      <node ref="U23" pin="5" pinfunction="A1" pintype="input"/>
+      <node ref="U24" pin="5" pinfunction="A1" pintype="input"/>
+      <node ref="U25" pin="5" pinfunction="A1" pintype="input"/>
+      <node ref="U26" pin="5" pinfunction="A1" pintype="input"/>
+      <node ref="U27" pin="5" pinfunction="A1" pintype="input"/>
+      <node ref="U28" pin="5" pinfunction="A1" pintype="input"/>
+      <node ref="U29" pin="5" pinfunction="A1" pintype="input"/>
+      <node ref="U30" pin="5" pinfunction="A1" pintype="input"/>
+    </net>
+    <net code="151" name="Q2R">
+      <node ref="RES1" pin="5" pinfunction="R5.1" pintype="passive"/>
+      <node ref="U23" pin="7" pinfunction="A2" pintype="input"/>
+      <node ref="U24" pin="7" pinfunction="A2" pintype="input"/>
+      <node ref="U25" pin="7" pinfunction="A2" pintype="input"/>
+      <node ref="U26" pin="7" pinfunction="A2" pintype="input"/>
+      <node ref="U27" pin="7" pinfunction="A2" pintype="input"/>
+      <node ref="U28" pin="7" pinfunction="A2" pintype="input"/>
+      <node ref="U29" pin="7" pinfunction="A2" pintype="input"/>
+      <node ref="U30" pin="7" pinfunction="A2" pintype="input"/>
+    </net>
+    <net code="152" name="Q3R">
+      <node ref="RES1" pin="6" pinfunction="R6.1" pintype="passive"/>
+      <node ref="U23" pin="8" pinfunction="A3" pintype="input"/>
+      <node ref="U24" pin="8" pinfunction="A3" pintype="input"/>
+      <node ref="U25" pin="8" pinfunction="A3" pintype="input"/>
+      <node ref="U26" pin="8" pinfunction="A3" pintype="input"/>
+      <node ref="U27" pin="8" pinfunction="A3" pintype="input"/>
+      <node ref="U28" pin="8" pinfunction="A3" pintype="input"/>
+      <node ref="U29" pin="8" pinfunction="A3" pintype="input"/>
+      <node ref="U30" pin="8" pinfunction="A3" pintype="input"/>
+    </net>
+    <net code="153" name="Q4R">
+      <node ref="RES1" pin="7" pinfunction="R7.1" pintype="passive"/>
+      <node ref="U23" pin="11" pinfunction="A4" pintype="input"/>
+      <node ref="U24" pin="11" pinfunction="A4" pintype="input"/>
+      <node ref="U25" pin="11" pinfunction="A4" pintype="input"/>
+      <node ref="U26" pin="11" pinfunction="A4" pintype="input"/>
+      <node ref="U27" pin="11" pinfunction="A4" pintype="input"/>
+      <node ref="U28" pin="11" pinfunction="A4" pintype="input"/>
+      <node ref="U29" pin="11" pinfunction="A4" pintype="input"/>
+      <node ref="U30" pin="11" pinfunction="A4" pintype="input"/>
+    </net>
+    <net code="154" name="Q5R">
+      <node ref="RES1" pin="8" pinfunction="R8.1" pintype="passive"/>
+      <node ref="U23" pin="12" pinfunction="A5" pintype="input"/>
+      <node ref="U24" pin="12" pinfunction="A5" pintype="input"/>
+      <node ref="U25" pin="12" pinfunction="A5" pintype="input"/>
+      <node ref="U26" pin="12" pinfunction="A5" pintype="input"/>
+      <node ref="U27" pin="12" pinfunction="A5" pintype="input"/>
+      <node ref="U28" pin="12" pinfunction="A5" pintype="input"/>
+      <node ref="U29" pin="12" pinfunction="A5" pintype="input"/>
+      <node ref="U30" pin="12" pinfunction="A5" pintype="input"/>
+    </net>
+    <net code="155" name="Q6R">
+      <node ref="RES2" pin="2" pinfunction="R2.1" pintype="passive"/>
+      <node ref="U23" pin="14" pinfunction="A6" pintype="input"/>
+      <node ref="U24" pin="14" pinfunction="A6" pintype="input"/>
+      <node ref="U25" pin="14" pinfunction="A6" pintype="input"/>
+      <node ref="U26" pin="14" pinfunction="A6" pintype="input"/>
+      <node ref="U27" pin="14" pinfunction="A6" pintype="input"/>
+      <node ref="U28" pin="14" pinfunction="A6" pintype="input"/>
+      <node ref="U29" pin="14" pinfunction="A6" pintype="input"/>
+      <node ref="U30" pin="14" pinfunction="A6" pintype="input"/>
+    </net>
+    <net code="156" name="Q7R">
+      <node ref="RES2" pin="1" pinfunction="R1.1" pintype="passive"/>
+      <node ref="U23" pin="15" pinfunction="A7" pintype="input"/>
+      <node ref="U24" pin="15" pinfunction="A7" pintype="input"/>
+      <node ref="U25" pin="15" pinfunction="A7" pintype="input"/>
+      <node ref="U26" pin="15" pinfunction="A7" pintype="input"/>
+      <node ref="U27" pin="15" pinfunction="A7" pintype="input"/>
+      <node ref="U28" pin="15" pinfunction="A7" pintype="input"/>
+      <node ref="U29" pin="15" pinfunction="A7" pintype="input"/>
+      <node ref="U30" pin="15" pinfunction="A7" pintype="input"/>
+    </net>
+    <net code="157" name="Q8R">
+      <node ref="RES2" pin="3" pinfunction="R3.1" pintype="passive"/>
+      <node ref="U23" pin="17" pinfunction="A8" pintype="input"/>
+      <node ref="U24" pin="17" pinfunction="A8" pintype="input"/>
+      <node ref="U25" pin="17" pinfunction="A8" pintype="input"/>
+      <node ref="U26" pin="17" pinfunction="A8" pintype="input"/>
+      <node ref="U27" pin="17" pinfunction="A8" pintype="input"/>
+      <node ref="U28" pin="17" pinfunction="A8" pintype="input"/>
+      <node ref="U29" pin="17" pinfunction="A8" pintype="input"/>
+      <node ref="U30" pin="17" pinfunction="A8" pintype="input"/>
+    </net>
+    <net code="158" name="RDY">
+      <node ref="U16" pin="9" pinfunction="RDY" pintype="output"/>
+      <node ref="U17" pin="28" pinfunction="RDY" pintype="input"/>
+      <node ref="U19" pin="28" pinfunction="RDY" pintype="input"/>
+    </net>
+    <net code="159" name="RFCK">
+      <node ref="U20" pin="1" pinfunction="RFCK" pintype="input"/>
+      <node ref="U7" pin="7" pinfunction="Q1" pintype="output"/>
+    </net>
+    <net code="160" name="ST0">
+      <node ref="U13" pin="23" pinfunction="ST0" pintype="input"/>
+      <node ref="U17" pin="43" pinfunction="ST0" pintype="output"/>
+      <node ref="U19" pin="43" pinfunction="ST0" pintype="input"/>
+    </net>
+    <net code="161" name="ST1">
+      <node ref="U13" pin="22" pinfunction="ST1" pintype="input"/>
+      <node ref="U17" pin="42" pinfunction="ST1" pintype="output"/>
+      <node ref="U19" pin="42" pinfunction="ST1" pintype="input"/>
+      <node ref="U8" pin="3" pinfunction="ST1" pintype="input"/>
+    </net>
+    <net code="162" name="ST2">
+      <node ref="U17" pin="41" pinfunction="ST2" pintype="output"/>
+      <node ref="U19" pin="41" pinfunction="ST2" pintype="input"/>
+    </net>
+    <net code="163" name="ST3">
+      <node ref="U17" pin="40" pinfunction="ST3" pintype="output"/>
+      <node ref="U19" pin="40" pinfunction="ST3" pintype="input"/>
+    </net>
+    <net code="164" name="VCC">
+      <node ref="C1" pin="1" pintype="passive"/>
+      <node ref="C10" pin="1" pintype="passive"/>
+      <node ref="C11" pin="1" pintype="passive"/>
+      <node ref="C12" pin="1" pintype="passive"/>
+      <node ref="C13" pin="1" pintype="passive"/>
+      <node ref="C14" pin="1" pintype="passive"/>
+      <node ref="C17" pin="1" pintype="passive"/>
+      <node ref="C18" pin="1" pintype="passive"/>
+      <node ref="C19" pin="1" pintype="passive"/>
+      <node ref="C20" pin="1" pintype="passive"/>
+      <node ref="C3" pin="1" pintype="passive"/>
+      <node ref="C32" pin="1" pintype="passive"/>
+      <node ref="C33" pin="1" pintype="passive"/>
+      <node ref="C34" pin="1" pintype="passive"/>
+      <node ref="C35" pin="1" pintype="passive"/>
+      <node ref="C36" pin="1" pintype="passive"/>
+      <node ref="C38" pin="1" pintype="passive"/>
+      <node ref="C4" pin="1" pintype="passive"/>
+      <node ref="C40" pin="1" pintype="passive"/>
+      <node ref="C42" pin="1" pintype="passive"/>
+      <node ref="C44" pin="1" pintype="passive"/>
+      <node ref="C46" pin="1" pintype="passive"/>
+      <node ref="C5" pin="1" pintype="passive"/>
+      <node ref="C6" pin="1" pintype="passive"/>
+      <node ref="C7" pin="1" pintype="passive"/>
+      <node ref="C8" pin="1" pintype="passive"/>
+      <node ref="C9" pin="1" pintype="passive"/>
+      <node ref="CONN1" pin="29" pinfunction="VCC" pintype="power_in"/>
+      <node ref="CONN1" pin="3" pinfunction="VCC" pintype="power_in"/>
+      <node ref="J5" pin="1" pinfunction="Pin_1" pintype="passive"/>
+      <node ref="JP1" pin="1" pinfunction="A" pintype="passive"/>
+      <node ref="R1" pin="1" pintype="passive"/>
+      <node ref="R10" pin="2" pintype="passive"/>
+      <node ref="R2" pin="1" pintype="passive"/>
+      <node ref="R3" pin="1" pintype="passive"/>
+      <node ref="R4" pin="1" pintype="passive"/>
+      <node ref="R5" pin="1" pintype="passive"/>
+      <node ref="R6" pin="1" pintype="passive"/>
+      <node ref="R8" pin="1" pintype="passive"/>
+      <node ref="R9" pin="1" pintype="passive"/>
+      <node ref="U1" pin="24" pinfunction="VCC" pintype="passive"/>
+      <node ref="U10" pin="14" pinfunction="VCC" pintype="power_in"/>
+      <node ref="U11" pin="28" pinfunction="VCC" pintype="power_in"/>
+      <node ref="U12" pin="28" pinfunction="VCC" pintype="power_in"/>
+      <node ref="U13" pin="24" pinfunction="VCC" pintype="power_in"/>
+      <node ref="U14" pin="20" pinfunction="VCC" pintype="power_in"/>
+      <node ref="U15" pin="20" pinfunction="VCC" pintype="power_in"/>
+      <node ref="U16" pin="18" pinfunction="~{WAIT8}" pintype="input"/>
+      <node ref="U16" pin="19" pinfunction="~{WAIT4}" pintype="input"/>
+      <node ref="U16" pin="23" pinfunction="~{PER}" pintype="input"/>
+      <node ref="U16" pin="24" pinfunction="VCC" pintype="power_in"/>
+      <node ref="U17" pin="30" pinfunction="~{HOLD}" pintype="input"/>
+      <node ref="U17" pin="48" pinfunction="VCC" pintype="power_in"/>
+      <node ref="U18" pin="20" pinfunction="VCC" pintype="passive"/>
+      <node ref="U18" pin="8" pinfunction="I6" pintype="passive"/>
+      <node ref="U19" pin="30" pinfunction="~{HOLD}" pintype="input"/>
+      <node ref="U19" pin="31" pinfunction="~{HLDAI}" pintype="input"/>
+      <node ref="U19" pin="48" pinfunction="VCC" pintype="power_in"/>
+      <node ref="U2" pin="10" pinfunction="~{S}" pintype="input"/>
+      <node ref="U2" pin="12" pinfunction="D" pintype="input"/>
+      <node ref="U2" pin="14" pinfunction="VCC" pintype="power_in"/>
+      <node ref="U2" pin="4" pinfunction="~{S}" pintype="input"/>
+      <node ref="U20" pin="3" pinfunction="M0" pintype="input"/>
+      <node ref="U20" pin="36" pinfunction="VCC" pintype="input"/>
+      <node ref="U21" pin="14" pinfunction="VCC" pintype="power_in"/>
+      <node ref="U22" pin="14" pinfunction="VCC" pintype="power_in"/>
+      <node ref="U23" pin="1" pinfunction="VCC" pintype="power_in"/>
+      <node ref="U23" pin="30" pinfunction="VCC" pintype="power_in"/>
+      <node ref="U24" pin="1" pinfunction="VCC" pintype="power_in"/>
+      <node ref="U24" pin="30" pinfunction="VCC" pintype="power_in"/>
+      <node ref="U25" pin="1" pinfunction="VCC" pintype="power_in"/>
+      <node ref="U25" pin="30" pinfunction="VCC" pintype="power_in"/>
+      <node ref="U26" pin="1" pinfunction="VCC" pintype="power_in"/>
+      <node ref="U26" pin="30" pinfunction="VCC" pintype="power_in"/>
+      <node ref="U27" pin="1" pinfunction="VCC" pintype="power_in"/>
+      <node ref="U27" pin="30" pinfunction="VCC" pintype="power_in"/>
+      <node ref="U28" pin="1" pinfunction="VCC" pintype="power_in"/>
+      <node ref="U28" pin="30" pinfunction="VCC" pintype="power_in"/>
+      <node ref="U29" pin="1" pinfunction="VCC" pintype="power_in"/>
+      <node ref="U29" pin="30" pinfunction="VCC" pintype="power_in"/>
+      <node ref="U3" pin="24" pinfunction="VCC" pintype="passive"/>
+      <node ref="U30" pin="1" pinfunction="VCC" pintype="power_in"/>
+      <node ref="U30" pin="30" pinfunction="VCC" pintype="power_in"/>
+      <node ref="U4" pin="14" pinfunction="VCC" pintype="power_in"/>
+      <node ref="U5" pin="2" pinfunction="SAB" pintype="input"/>
+      <node ref="U5" pin="22" pinfunction="SBA" pintype="input"/>
+      <node ref="U5" pin="24" pinfunction="VCC" pintype="power_in"/>
+      <node ref="U6" pin="14" pinfunction="VCC" pintype="power_in"/>
+      <node ref="U7" pin="16" pinfunction="VCC" pintype="power_in"/>
+      <node ref="U8" pin="28" pinfunction="~{HBE}" pintype="input"/>
+      <node ref="U8" pin="40" pinfunction="VCC" pintype="power_in"/>
+      <node ref="U9" pin="14" pinfunction="VCC" pintype="power_in"/>
+    </net>
+    <net code="165" name="unconnected-(CONN1-Pad5)">
+      <node ref="CONN1" pin="5" pinfunction="-5V" pintype="power_in+no_connect"/>
+    </net>
+    <net code="166" name="unconnected-(CONN1-Pad6)">
+      <node ref="CONN1" pin="6" pinfunction="DRQ2" pintype="passive+no_connect"/>
+    </net>
+    <net code="167" name="unconnected-(CONN1-Pad7)">
+      <node ref="CONN1" pin="7" pinfunction="-12V" pintype="power_in+no_connect"/>
+    </net>
+    <net code="168" name="unconnected-(CONN1-Pad8)">
+      <node ref="CONN1" pin="8" pinfunction="UNUSED" pintype="passive+no_connect"/>
+    </net>
+    <net code="169" name="unconnected-(CONN1-Pad9)">
+      <node ref="CONN1" pin="9" pinfunction="+12V" pintype="power_in+no_connect"/>
+    </net>
+    <net code="170" name="unconnected-(CONN1-Pad11)">
+      <node ref="CONN1" pin="11" pinfunction="~{SMEMW}" pintype="output+no_connect"/>
+    </net>
+    <net code="171" name="unconnected-(CONN1-Pad12)">
+      <node ref="CONN1" pin="12" pinfunction="~{SMEMR}" pintype="output+no_connect"/>
+    </net>
+    <net code="172" name="unconnected-(CONN1-Pad15)">
+      <node ref="CONN1" pin="15" pinfunction="~{DACK3}" pintype="passive+no_connect"/>
+    </net>
+    <net code="173" name="unconnected-(CONN1-Pad16)">
+      <node ref="CONN1" pin="16" pinfunction="DRQ3" pintype="passive+no_connect"/>
+    </net>
+    <net code="174" name="unconnected-(CONN1-Pad17)">
+      <node ref="CONN1" pin="17" pinfunction="~{DACK1}" pintype="passive+no_connect"/>
+    </net>
+    <net code="175" name="unconnected-(CONN1-Pad18)">
+      <node ref="CONN1" pin="18" pinfunction="DRQ1" pintype="passive+no_connect"/>
+    </net>
+    <net code="176" name="unconnected-(CONN1-Pad19)">
+      <node ref="CONN1" pin="19" pinfunction="~{DACK0}" pintype="passive+no_connect"/>
+    </net>
+    <net code="177" name="unconnected-(CONN1-Pad20)">
+      <node ref="CONN1" pin="20" pinfunction="CLK" pintype="output+no_connect"/>
+    </net>
+    <net code="178" name="unconnected-(CONN1-Pad26)">
+      <node ref="CONN1" pin="26" pinfunction="~{DACK2}" pintype="passive+no_connect"/>
+    </net>
+    <net code="179" name="unconnected-(CONN1-Pad27)">
+      <node ref="CONN1" pin="27" pinfunction="TC" pintype="passive+no_connect"/>
+    </net>
+    <net code="180" name="unconnected-(CONN1-Pad28)">
+      <node ref="CONN1" pin="28" pinfunction="ALE" pintype="output+no_connect"/>
+    </net>
+    <net code="181" name="unconnected-(CONN1-Pad30)">
+      <node ref="CONN1" pin="30" pinfunction="OSC" pintype="output+no_connect"/>
+    </net>
+    <net code="182" name="unconnected-(CONN1-Pad32)">
+      <node ref="CONN1" pin="32" pinfunction="IO" pintype="passive+no_connect"/>
+    </net>
+    <net code="183" name="unconnected-(CONN1-Pad43)">
+      <node ref="CONN1" pin="43" pinfunction="BA19" pintype="tri_state+no_connect"/>
+    </net>
+    <net code="184" name="unconnected-(CONN1-Pad44)">
+      <node ref="CONN1" pin="44" pinfunction="BA18" pintype="tri_state+no_connect"/>
+    </net>
+    <net code="185" name="unconnected-(CONN1-Pad45)">
+      <node ref="CONN1" pin="45" pinfunction="BA17" pintype="tri_state+no_connect"/>
+    </net>
+    <net code="186" name="unconnected-(CONN1-Pad46)">
+      <node ref="CONN1" pin="46" pinfunction="BA16" pintype="tri_state+no_connect"/>
+    </net>
+    <net code="187" name="unconnected-(CONN1-Pad47)">
+      <node ref="CONN1" pin="47" pinfunction="BA15" pintype="tri_state+no_connect"/>
+    </net>
+    <net code="188" name="unconnected-(CONN1-Pad48)">
+      <node ref="CONN1" pin="48" pinfunction="BA14" pintype="tri_state+no_connect"/>
+    </net>
+    <net code="189" name="unconnected-(CONN1-Pad49)">
+      <node ref="CONN1" pin="49" pinfunction="BA13" pintype="tri_state+no_connect"/>
+    </net>
+    <net code="190" name="unconnected-(CONN1-Pad50)">
+      <node ref="CONN1" pin="50" pinfunction="BA12" pintype="tri_state+no_connect"/>
+    </net>
+    <net code="191" name="unconnected-(CONN1-Pad51)">
+      <node ref="CONN1" pin="51" pinfunction="BA11" pintype="tri_state+no_connect"/>
+    </net>
+    <net code="192" name="unconnected-(CONN1-Pad52)">
+      <node ref="CONN1" pin="52" pinfunction="BA10" pintype="tri_state+no_connect"/>
+    </net>
+    <net code="193" name="unconnected-(CONN1-Pad62)">
+      <node ref="CONN1" pin="62" pinfunction="BA00" pintype="tri_state+no_connect"/>
+    </net>
+    <net code="194" name="unconnected-(U1-Pad13)">
+      <node ref="U1" pin="13" pinfunction="CLK/OD" pintype="passive+no_connect"/>
+    </net>
+    <net code="195" name="unconnected-(U1-Pad14)">
+      <node ref="U1" pin="14" pinfunction="LR/O4" pintype="passive+no_connect"/>
+    </net>
+    <net code="196" name="unconnected-(U1-Pad21)">
+      <node ref="U1" pin="21" pinfunction="O2/A1" pintype="passive+no_connect"/>
+    </net>
+    <net code="197" name="unconnected-(U1-Pad23)">
+      <node ref="U1" pin="23" pinfunction="O0/LR" pintype="passive+no_connect"/>
+    </net>
+    <net code="198" name="unconnected-(U2-Pad8)">
+      <node ref="U2" pin="8" pinfunction="~{Q}" pintype="output+no_connect"/>
+    </net>
+    <net code="199" name="unconnected-(U4-Pad8)">
+      <node ref="U4" pin="8" pintype="output+no_connect"/>
+    </net>
+    <net code="200" name="unconnected-(U4-Pad9)">
+      <node ref="U4" pin="9" pintype="input+no_connect"/>
+    </net>
+    <net code="201" name="unconnected-(U4-Pad10)">
+      <node ref="U4" pin="10" pintype="input+no_connect"/>
+    </net>
+    <net code="202" name="unconnected-(U7-Pad2)">
+      <node ref="U7" pin="2" pinfunction="Q0" pintype="output+no_connect"/>
+    </net>
+    <net code="203" name="unconnected-(U7-Pad6)">
+      <node ref="U7" pin="6" pinfunction="~{Q1}" pintype="output+no_connect"/>
+    </net>
+    <net code="204" name="unconnected-(U7-Pad11)">
+      <node ref="U7" pin="11" pinfunction="~{Q2}" pintype="output+no_connect"/>
+    </net>
+    <net code="205" name="unconnected-(U7-Pad15)">
+      <node ref="U7" pin="15" pinfunction="Q3" pintype="output+no_connect"/>
+    </net>
+    <net code="206" name="unconnected-(U8-Pad4)">
+      <node ref="U8" pin="4" pinfunction="G7/IR14" pintype="bidirectional+no_connect"/>
+    </net>
+    <net code="207" name="unconnected-(U8-Pad5)">
+      <node ref="U8" pin="5" pinfunction="G6/IR12" pintype="bidirectional+no_connect"/>
+    </net>
+    <net code="208" name="unconnected-(U8-Pad6)">
+      <node ref="U8" pin="6" pinfunction="G5/IR10" pintype="bidirectional+no_connect"/>
+    </net>
+    <net code="209" name="unconnected-(U8-Pad7)">
+      <node ref="U8" pin="7" pinfunction="G4/IR8" pintype="bidirectional+no_connect"/>
+    </net>
+    <net code="210" name="unconnected-(U8-Pad8)">
+      <node ref="U8" pin="8" pinfunction="G3/IR6" pintype="bidirectional+no_connect"/>
+    </net>
+    <net code="211" name="unconnected-(U8-Pad11)">
+      <node ref="U8" pin="11" pinfunction="G0/IR0" pintype="bidirectional+no_connect"/>
+    </net>
+    <net code="212" name="unconnected-(U8-Pad33)">
+      <node ref="U8" pin="33" pinfunction="IR1" pintype="input+no_connect"/>
+    </net>
+    <net code="213" name="unconnected-(U8-Pad34)">
+      <node ref="U8" pin="34" pinfunction="IR3" pintype="input+no_connect"/>
+    </net>
+    <net code="214" name="unconnected-(U8-Pad35)">
+      <node ref="U8" pin="35" pinfunction="IR5" pintype="input+no_connect"/>
+    </net>
+    <net code="215" name="unconnected-(U8-Pad36)">
+      <node ref="U8" pin="36" pinfunction="IR7" pintype="input+no_connect"/>
+    </net>
+    <net code="216" name="unconnected-(U8-Pad37)">
+      <node ref="U8" pin="37" pinfunction="IR9" pintype="input+no_connect"/>
+    </net>
+    <net code="217" name="unconnected-(U8-Pad38)">
+      <node ref="U8" pin="38" pinfunction="IR11" pintype="bidirectional+no_connect"/>
+    </net>
+    <net code="218" name="unconnected-(U17-Pad31)">
+      <node ref="U17" pin="31" pinfunction="~{HLDA}" pintype="output+no_connect"/>
+    </net>
+    <net code="219" name="unconnected-(U17-Pad44)">
+      <node ref="U17" pin="44" pinfunction="~{ILO}" pintype="output+no_connect"/>
+    </net>
+    <net code="220" name="unconnected-(U18-Pad13)">
+      <node ref="U18" pin="13" pinfunction="A2/O2" pintype="passive+no_connect"/>
+    </net>
+    <net code="221" name="unconnected-(U18-Pad14)">
+      <node ref="U18" pin="14" pinfunction="A1/O1" pintype="passive+no_connect"/>
+    </net>
+    <net code="222" name="unconnected-(U18-Pad15)">
+      <node ref="U18" pin="15" pinfunction="A0/O0" pintype="passive+no_connect"/>
+    </net>
+    <net code="223" name="unconnected-(U18-Pad18)">
+      <node ref="U18" pin="18" pinfunction="O1/A0" pintype="passive+no_connect"/>
+    </net>
+    <net code="224" name="unconnected-(U18-Pad19)">
+      <node ref="U18" pin="19" pinfunction="O0/LR" pintype="passive+no_connect"/>
+    </net>
+    <net code="225" name="unconnected-(U19-Pad32)">
+      <node ref="U19" pin="32" pinfunction="~{HLDAO}" pintype="output+no_connect"/>
+    </net>
+    <net code="226" name="unconnected-(U21-Pad11)">
+      <node ref="U21" pin="11" pintype="output+no_connect"/>
+    </net>
+    <net code="227" name="unconnected-(U21-Pad12)">
+      <node ref="U21" pin="12" pintype="input+no_connect"/>
+    </net>
+    <net code="228" name="unconnected-(U21-Pad13)">
+      <node ref="U21" pin="13" pintype="input+no_connect"/>
+    </net>
+    <net code="229" name="unconnected-(U22-Pad4)">
+      <node ref="U22" pin="4" pintype="input+no_connect"/>
+    </net>
+    <net code="230" name="unconnected-(U22-Pad5)">
+      <node ref="U22" pin="5" pintype="input+no_connect"/>
+    </net>
+    <net code="231" name="unconnected-(U22-Pad6)">
+      <node ref="U22" pin="6" pintype="output+no_connect"/>
+    </net>
+    <net code="232" name="unconnected-(U22-Pad8)">
+      <node ref="U22" pin="8" pintype="output+no_connect"/>
+    </net>
+    <net code="233" name="unconnected-(U22-Pad9)">
+      <node ref="U22" pin="9" pintype="input+no_connect"/>
+    </net>
+    <net code="234" name="unconnected-(U22-Pad10)">
+      <node ref="U22" pin="10" pintype="input+no_connect"/>
+    </net>
+    <net code="235" name="unconnected-(U22-Pad11)">
+      <node ref="U22" pin="11" pintype="output+no_connect"/>
+    </net>
+    <net code="236" name="unconnected-(U22-Pad12)">
+      <node ref="U22" pin="12" pintype="input+no_connect"/>
+    </net>
+    <net code="237" name="unconnected-(U22-Pad13)">
+      <node ref="U22" pin="13" pintype="input+no_connect"/>
+    </net>
+    <net code="238" name="unconnected-(U23-Pad24)">
+      <node ref="U23" pin="24" pinfunction="NC" pintype="no_connect"/>
+    </net>
+    <net code="239" name="unconnected-(U23-Pad31)">
+      <node ref="U23" pin="31" pinfunction="NC" pintype="no_connect"/>
+    </net>
+    <net code="240" name="unconnected-(U23-Pad32)">
+      <node ref="U23" pin="32" pinfunction="NC" pintype="no_connect"/>
+    </net>
+    <net code="241" name="unconnected-(U24-Pad24)">
+      <node ref="U24" pin="24" pinfunction="NC" pintype="no_connect"/>
+    </net>
+    <net code="242" name="unconnected-(U24-Pad31)">
+      <node ref="U24" pin="31" pinfunction="NC" pintype="no_connect"/>
+    </net>
+    <net code="243" name="unconnected-(U24-Pad32)">
+      <node ref="U24" pin="32" pinfunction="NC" pintype="no_connect"/>
+    </net>
+    <net code="244" name="unconnected-(U25-Pad24)">
+      <node ref="U25" pin="24" pinfunction="NC" pintype="no_connect"/>
+    </net>
+    <net code="245" name="unconnected-(U25-Pad31)">
+      <node ref="U25" pin="31" pinfunction="NC" pintype="no_connect"/>
+    </net>
+    <net code="246" name="unconnected-(U25-Pad32)">
+      <node ref="U25" pin="32" pinfunction="NC" pintype="no_connect"/>
+    </net>
+    <net code="247" name="unconnected-(U26-Pad24)">
+      <node ref="U26" pin="24" pinfunction="NC" pintype="no_connect"/>
+    </net>
+    <net code="248" name="unconnected-(U26-Pad31)">
+      <node ref="U26" pin="31" pinfunction="NC" pintype="no_connect"/>
+    </net>
+    <net code="249" name="unconnected-(U26-Pad32)">
+      <node ref="U26" pin="32" pinfunction="NC" pintype="no_connect"/>
+    </net>
+    <net code="250" name="unconnected-(U27-Pad24)">
+      <node ref="U27" pin="24" pinfunction="NC" pintype="no_connect"/>
+    </net>
+    <net code="251" name="unconnected-(U27-Pad31)">
+      <node ref="U27" pin="31" pinfunction="NC" pintype="no_connect"/>
+    </net>
+    <net code="252" name="unconnected-(U27-Pad32)">
+      <node ref="U27" pin="32" pinfunction="NC" pintype="no_connect"/>
+    </net>
+    <net code="253" name="unconnected-(U28-Pad24)">
+      <node ref="U28" pin="24" pinfunction="NC" pintype="no_connect"/>
+    </net>
+    <net code="254" name="unconnected-(U28-Pad31)">
+      <node ref="U28" pin="31" pinfunction="NC" pintype="no_connect"/>
+    </net>
+    <net code="255" name="unconnected-(U28-Pad32)">
+      <node ref="U28" pin="32" pinfunction="NC" pintype="no_connect"/>
+    </net>
+    <net code="256" name="unconnected-(U29-Pad24)">
+      <node ref="U29" pin="24" pinfunction="NC" pintype="no_connect"/>
+    </net>
+    <net code="257" name="unconnected-(U29-Pad31)">
+      <node ref="U29" pin="31" pinfunction="NC" pintype="no_connect"/>
+    </net>
+    <net code="258" name="unconnected-(U29-Pad32)">
+      <node ref="U29" pin="32" pinfunction="NC" pintype="no_connect"/>
+    </net>
+    <net code="259" name="unconnected-(U30-Pad24)">
+      <node ref="U30" pin="24" pinfunction="NC" pintype="no_connect"/>
+    </net>
+    <net code="260" name="unconnected-(U30-Pad31)">
+      <node ref="U30" pin="31" pinfunction="NC" pintype="no_connect"/>
+    </net>
+    <net code="261" name="unconnected-(U30-Pad32)">
+      <node ref="U30" pin="32" pinfunction="NC" pintype="no_connect"/>
+    </net>
+    <net code="262" name="{slash}ADS">
+      <node ref="U16" pin="6" pinfunction="~{ADS}" pintype="input"/>
+      <node ref="U18" pin="4" pinfunction="I2" pintype="passive"/>
+      <node ref="U19" pin="44" pinfunction="~{PAV}" pintype="output"/>
+      <node ref="U6" pin="4" pintype="input"/>
+      <node ref="U6" pin="5" pintype="input"/>
+    </net>
+    <net code="263" name="{slash}CASH">
+      <node ref="RES1" pin="1" pinfunction="R1.1" pintype="passive"/>
+      <node ref="U24" pin="2" pinfunction="CAS" pintype="input"/>
+      <node ref="U24" pin="28" pinfunction="CASP" pintype="input"/>
+      <node ref="U26" pin="2" pinfunction="CAS" pintype="input"/>
+      <node ref="U26" pin="28" pinfunction="CASP" pintype="input"/>
+      <node ref="U28" pin="2" pinfunction="CAS" pintype="input"/>
+      <node ref="U28" pin="28" pinfunction="CASP" pintype="input"/>
+      <node ref="U30" pin="2" pinfunction="CAS" pintype="input"/>
+      <node ref="U30" pin="28" pinfunction="CASP" pintype="input"/>
+    </net>
+    <net code="264" name="{slash}CASL">
+      <node ref="RES1" pin="2" pinfunction="R2.1" pintype="passive"/>
+      <node ref="U23" pin="2" pinfunction="CAS" pintype="input"/>
+      <node ref="U23" pin="28" pinfunction="CASP" pintype="input"/>
+      <node ref="U25" pin="2" pinfunction="CAS" pintype="input"/>
+      <node ref="U25" pin="28" pinfunction="CASP" pintype="input"/>
+      <node ref="U27" pin="2" pinfunction="CAS" pintype="input"/>
+      <node ref="U27" pin="28" pinfunction="CASP" pintype="input"/>
+      <node ref="U29" pin="2" pinfunction="CAS" pintype="input"/>
+      <node ref="U29" pin="28" pinfunction="CASP" pintype="input"/>
+    </net>
+    <net code="265" name="{slash}CWAIT">
+      <node ref="R6" pin="2" pintype="passive"/>
+      <node ref="U1" pin="19" pinfunction="O4/NC" pintype="passive"/>
+      <node ref="U16" pin="22" pinfunction="~{CWAIT}" pintype="input"/>
+      <node ref="U18" pin="12" pinfunction="LR/O3" pintype="passive"/>
+    </net>
+    <net code="266" name="{slash}DBE">
+      <node ref="U1" pin="5" pinfunction="I3" pintype="passive"/>
+      <node ref="U16" pin="1" pinfunction="~{DBE}" pintype="output"/>
+    </net>
+    <net code="267" name="{slash}DDIN">
+      <node ref="U1" pin="2" pinfunction="I0" pintype="passive"/>
+      <node ref="U16" pin="5" pinfunction="~{DDIN}" pintype="input"/>
+      <node ref="U17" pin="38" pinfunction="~{DDIN}" pintype="output"/>
+      <node ref="U18" pin="5" pinfunction="I3" pintype="passive"/>
+      <node ref="U19" pin="38" pinfunction="~{DDIN}" pintype="bidirectional"/>
+    </net>
+    <net code="268" name="{slash}EPROM">
+      <node ref="J6" pin="2" pinfunction="B" pintype="passive"/>
+      <node ref="U11" pin="20" pinfunction="~{CE}" pintype="input"/>
+      <node ref="U12" pin="20" pinfunction="~{CE}" pintype="input"/>
+      <node ref="U3" pin="17" pinfunction="A2/O1" pintype="passive"/>
+    </net>
+    <net code="269" name="{slash}FLT">
+      <node ref="U17" pin="33" pinfunction="~{DS}/~{FLT}" pintype="bidirectional"/>
+      <node ref="U19" pin="33" pinfunction="~{FLT}" pintype="output"/>
+      <node ref="U22" pin="2" pintype="input"/>
+    </net>
+    <net code="270" name="{slash}HBE">
+      <node ref="U17" pin="32" pinfunction="~{HBE}" pintype="output"/>
+      <node ref="U22" pin="1" pintype="input"/>
+    </net>
+    <net code="271" name="{slash}ICU">
+      <node ref="U16" pin="21" pinfunction="~{WAIT1}" pintype="input"/>
+      <node ref="U3" pin="15" pinfunction="A0/O3" pintype="passive"/>
+      <node ref="U8" pin="21" pinfunction="~{CS}" pintype="input"/>
+    </net>
+    <net code="272" name="{slash}INT">
+      <node ref="U17" pin="46" pinfunction="~{INT}" pintype="input"/>
+      <node ref="U7" pin="10" pinfunction="Q2" pintype="output"/>
+    </net>
+    <net code="273" name="{slash}INT32">
+      <node ref="U3" pin="21" pinfunction="O2/A1" pintype="passive"/>
+      <node ref="U8" pin="39" pinfunction="IR13" pintype="input"/>
+    </net>
+    <net code="274" name="{slash}INT86">
+      <node ref="J2" pin="1" pinfunction="Pin_1" pintype="passive"/>
+      <node ref="J2" pin="11" pinfunction="Pin_11" pintype="passive"/>
+      <node ref="J2" pin="3" pinfunction="Pin_3" pintype="passive"/>
+      <node ref="J2" pin="5" pinfunction="Pin_5" pintype="passive"/>
+      <node ref="J2" pin="7" pinfunction="Pin_7" pintype="passive"/>
+      <node ref="J2" pin="9" pinfunction="Pin_9" pintype="passive"/>
+      <node ref="U2" pin="11" pinfunction="C" pintype="input"/>
+      <node ref="U3" pin="19" pinfunction="O4/NC" pintype="passive"/>
+    </net>
+    <net code="275" name="{slash}IOR">
+      <node ref="CONN1" pin="14" pinfunction="~{IOR}" pintype="output"/>
+      <node ref="CONN2" pin="22" pinfunction="Pin_22" pintype="passive"/>
+      <node ref="U1" pin="10" pinfunction="I8" pintype="passive"/>
+      <node ref="U3" pin="10" pinfunction="I8" pintype="passive"/>
+    </net>
+    <net code="276" name="{slash}IOW">
+      <node ref="CONN1" pin="13" pinfunction="~{IOW}" pintype="output"/>
+      <node ref="CONN2" pin="20" pinfunction="Pin_20" pintype="passive"/>
+      <node ref="U1" pin="11" pinfunction="I9" pintype="passive"/>
+      <node ref="U3" pin="11" pinfunction="I9" pintype="passive"/>
+    </net>
+    <net code="277" name="{slash}ISEL">
+      <node ref="J1" pin="2" pinfunction="Pin_2" pintype="passive"/>
+      <node ref="J1" pin="4" pinfunction="Pin_4" pintype="passive"/>
+      <node ref="U1" pin="7" pinfunction="I5" pintype="passive"/>
+      <node ref="U3" pin="7" pinfunction="I5" pintype="passive"/>
+    </net>
+    <net code="278" name="{slash}ISEL1">
+      <node ref="CONN2" pin="25" pinfunction="Pin_25" pintype="passive"/>
+      <node ref="J1" pin="3" pinfunction="Pin_3" pintype="passive"/>
+    </net>
+    <net code="279" name="{slash}IWAIT">
+      <node ref="CONN1" pin="41" pinfunction="IO_READY" pintype="passive"/>
+      <node ref="CONN2" pin="2" pinfunction="Pin_2" pintype="passive"/>
+      <node ref="U1" pin="22" pinfunction="O1/A0" pintype="passive"/>
+    </net>
+    <net code="280" name="{slash}NMI">
+      <node ref="U17" pin="45" pinfunction="~{NMI}" pintype="input"/>
+      <node ref="U19" pin="45" pinfunction="~{INT}" pintype="output"/>
+    </net>
+    <net code="281" name="{slash}PPORT">
+      <node ref="U1" pin="1" pinfunction="OD/CLK" pintype="passive"/>
+      <node ref="U3" pin="22" pinfunction="O1/A0" pintype="passive"/>
+      <node ref="U4" pin="12" pintype="input"/>
+    </net>
+    <net code="282" name="{slash}RAMS">
+      <node ref="U18" pin="6" pinfunction="I4" pintype="passive"/>
+      <node ref="U21" pin="10" pintype="input"/>
+      <node ref="U3" pin="16" pinfunction="A1/O2" pintype="passive"/>
+    </net>
+    <net code="283" name="{slash}RAS0R">
+      <node ref="RES2" pin="8" pinfunction="R8.1" pintype="passive"/>
+      <node ref="U23" pin="27" pinfunction="RAS" pintype="input"/>
+      <node ref="U24" pin="27" pinfunction="RAS" pintype="input"/>
+    </net>
+    <net code="284" name="{slash}RAS1R">
+      <node ref="RES2" pin="7" pinfunction="R7.1" pintype="passive"/>
+      <node ref="U25" pin="27" pinfunction="RAS" pintype="input"/>
+      <node ref="U26" pin="27" pinfunction="RAS" pintype="input"/>
+    </net>
+    <net code="285" name="{slash}RAS2R">
+      <node ref="RES2" pin="6" pinfunction="R6.1" pintype="passive"/>
+      <node ref="U27" pin="27" pinfunction="RAS" pintype="input"/>
+      <node ref="U28" pin="27" pinfunction="RAS" pintype="input"/>
+    </net>
+    <net code="286" name="{slash}RAS3R">
+      <node ref="RES2" pin="5" pinfunction="R5.1" pintype="passive"/>
+      <node ref="U29" pin="27" pinfunction="RAS" pintype="input"/>
+      <node ref="U30" pin="27" pinfunction="RAS" pintype="input"/>
+    </net>
+    <net code="287" name="{slash}RD">
+      <node ref="U11" pin="22" pinfunction="~{OE}" pintype="input"/>
+      <node ref="U12" pin="22" pinfunction="~{OE}" pintype="input"/>
+      <node ref="U16" pin="3" pinfunction="~{RD}" pintype="output"/>
+      <node ref="U3" pin="14" pinfunction="LR/O4" pintype="passive"/>
+      <node ref="U4" pin="13" pintype="input"/>
+      <node ref="U8" pin="30" pinfunction="~{RD}" pintype="input"/>
+    </net>
+    <net code="288" name="{slash}RSTI">
+      <node ref="U16" pin="7" pinfunction="~{RSTI}" pintype="input"/>
+      <node ref="U6" pin="8" pintype="output"/>
+    </net>
+    <net code="289" name="{slash}RSTO">
+      <node ref="U13" pin="15" pinfunction="~{RST}" pintype="input"/>
+      <node ref="U16" pin="8" pinfunction="~{RSTO}" pintype="output"/>
+      <node ref="U19" pin="29" pinfunction="~{RSTI}" pintype="input"/>
+      <node ref="U2" pin="1" pinfunction="~{R}" pintype="input"/>
+      <node ref="U3" pin="6" pinfunction="I4" pintype="passive"/>
+      <node ref="U7" pin="1" pinfunction="~{Mr}" pintype="input"/>
+      <node ref="U8" pin="27" pinfunction="~{RST}" pintype="input"/>
+    </net>
+    <net code="290" name="{slash}TSO">
+      <node ref="U1" pin="3" pinfunction="I1" pintype="passive"/>
+      <node ref="U16" pin="17" pinfunction="~{TSO}" pintype="output"/>
+      <node ref="U18" pin="2" pinfunction="I0" pintype="passive"/>
+    </net>
+    <net code="291" name="{slash}WER">
+      <node ref="RES2" pin="4" pinfunction="R4.1" pintype="passive"/>
+      <node ref="U23" pin="21" pinfunction="WR" pintype="input"/>
+      <node ref="U24" pin="21" pinfunction="WR" pintype="input"/>
+      <node ref="U25" pin="21" pinfunction="WR" pintype="input"/>
+      <node ref="U26" pin="21" pinfunction="WR" pintype="input"/>
+      <node ref="U27" pin="21" pinfunction="WR" pintype="input"/>
+      <node ref="U28" pin="21" pinfunction="WR" pintype="input"/>
+      <node ref="U29" pin="21" pinfunction="WR" pintype="input"/>
+      <node ref="U30" pin="21" pinfunction="WR" pintype="input"/>
+    </net>
+    <net code="292" name="{slash}WR">
+      <node ref="U16" pin="4" pinfunction="~{WR}" pintype="output"/>
+      <node ref="U20" pin="45" pinfunction="WIN#" pintype="input"/>
+      <node ref="U8" pin="31" pinfunction="~{WR}" pintype="input"/>
+    </net>
+  </nets>
+</export>

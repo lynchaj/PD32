@@ -1,0 +1,5 @@
+(sym_lib_table
+  (lib (name "74ls646")(type "KiCad")(uri "${KIPRJMOD}/74ls646.kicad_sym")(options "")(descr ""))
+  (lib (name "dp8419")(type "KiCad")(uri "${KIPRJMOD}/dp8419.kicad_sym")(options "")(descr ""))
+  (lib (name "NS_32k")(type "KiCad")(uri "${KIPRJMOD}/NS_32k.kicad_sym")(options "")(descr ""))
+)
