@@ -1,0 +1,737 @@
+	title	'Unix I/O system Version 1.3  Tue Jul  8 04:02:26 1986'
+; Dave Rand
+; 72 Longfellow St.
+; Thousand Oaks, CA 91360
+; 805-493-1987
+;
+; Version 1.3  Tue Jul  8 04:02:26 1986
+;
+; This is the 32000 side I/O processor for Unix. It provides low-level
+; linkage back to the 8086.
+;
+;
+stdin:	equ	0
+stdout:	equ	1
+stderr:	equ	2
+ReadTY:	equ	'R'		;Read type RPB
+WritTY:	equ	'W'		;Write type RPB
+InitTY:	equ	'I'		;Init type RPB
+ProcTY:	equ	'P'		;Procedure type RPB
+CompTY:	equ	'C'		;Completion RPB (CPB)
+MEMDEV:	equ	0		;Memory device
+CONDEV:	equ	20		;console device
+DSIDEV:	equ	129		;DSI Compatible device
+umod:	equ	h'20
+
+ICU:	equ	h'fffe00
+HIGHRAM:equ	h'fbffff
+icu0:	equ	0
+icu1:	equ	4
+icu2:	equ	8
+icu3:	equ	12
+icu4:	equ	16
+icu5:	equ	20
+icu6:	equ	24
+icu7:	equ	28
+icu8:	equ	32
+icu9:	equ	36
+icu10:	equ	40
+icu11:	equ	44
+icu12:	equ	48
+icu13:	equ	52
+icu14:	equ	56
+icu15:	equ	60
+icu16:	equ	64
+icu17:	equ	68
+icu18:	equ	72
+icu19:	equ	76
+icu20:	equ	80
+icu21:	equ	84
+icu22:	equ	88
+icu23:	equ	92
+icu24:	equ	96
+icu25:	equ	100
+icu26:	equ	104
+icu27:	equ	108
+icu28:	equ	112
+icu29:	equ	116
+icu30:	equ	120
+icu31:	equ	124
+refreshc: equ	9
+PARIO:	equ	h'fc0000
+INT86:	equ	h'fc0100
+
+	eject
+	static
+
+RPBL:	equ	20
+RPB:	blkb	20		;Request Parameter Block
+RPBrt:	equ	0		;Request type
+RPBid:	equ	1		;Device ID
+RPBsrc:	equ	2		;Source address
+RPBdst:	equ	6		;Destination address
+RPBcnt:	equ	10		;Block count
+RPBdt1:	equ	14		;Data 1
+RPBdt2:	equ	18		;Data 2
+
+CPB:	blkb	20		;Completion Parameter Block
+CPBrt:	equ	20		;Completion type
+CPBid:	equ	21		;Device ID
+CPBsrc:	equ	22		;Source address
+CPBdst:	equ	26		;Destination address
+CPBcnt:	equ	30		;Block count
+CPBdt1:	equ	34		;Data 1
+CPBcst:	equ	38		;completion status
+
+KeyHD:	double	0
+KeyTL:	double	0
+KeyMax:	double	0
+KeyLen:	equ	200
+KeyBuf:	blkb	KeyLen		;200 bytes of keyboard buffer
+	
+SUPSTK:	double	0		;supervisor stack pointer
+LOCSTK:	double	0		;local stack pointer
+SAVSTK:	double	0		;input stack pointer
+	blkd	30		;30 level stack for
+supstk:	equ	$		;supervisor
+	blkd	20		;20 level stack for
+locstk:	equ	$		;local stack
+
+unixmes:	byte	10,'UNIXIO: ',0
+svcerrm:	byte	'Fatal error. SVC #',0
+	
+
+nvimes: byte	"Non-vectored interrupt",0
+nmimes: byte	"Non-maskable interrupt",0
+abtmes: byte	"Abort interrupt",0
+fpumes: byte	"FPU interrupt",0
+illmes: byte	"Illegal operation interrupt",0
+dvzmes: byte	"Integer divide by zero interrupt",0
+flgmes: byte	"Flag trap",0
+bptmes: byte	"Breakpoint trap",0
+trcmes: byte	"Trace trap",0
+undmes: byte	"Undefined instruction trap",0
+uvimes:	byte	"Unvectored interrupt trap",0
+last:	byte	0
+	endseg
+
+	eject
+main:	br	start:w		;3 bytes
+	.align	4		;should be at 2004
+	blkb	28		;should be at 2020
+lheap:	blkd	1		;low heap address
+hheap:	blkd	1		;high heap address
+lstk:	blkd	1		;low stack
+hstk:	blkd	1		;high stack
+derr:	blkd	1		;disk error return
+	blkd	7		;data
+buf:	blkd	1		;high memory buffer pointer
+tom:	blkd	1		;high memory pointer
+uart:	blkd	1		;uart pointer
+unk:	blkd	1		;unknown
+
+	.align	16
+start:	setcfg	[i,f,m]		;we have an ICU, FPU and MMU
+	lprd	sb,@h'20	;load up the static base
+	lprw	mod,h'20	;and the mod register
+	addr	inttbl,r0	;point to interrupt table
+	addr	supstk,SUPSTK	;address the stacks
+	addr	locstk,LOCSTK
+	lprd	intbase,r0	;load it up
+	addrd	@h'300000,r0	;4 meg of memory
+;sprd	sp,r0		;get current sp (top of memory)
+;addqd	4,r0		;point to 'real top'
+	addr	-32768(r0),r0	;subtract some for 'buffer'
+	movd	r0,buf		;store in buffer address
+	movd	r0,tom		;and top of memory
+	movd	r0,hheap	;and high heap address
+	addr	last,uart	;point uart to 'harmless' area
+	lprd	sp,SUPSTK	;load up the supervisor stack
+	bispsrw	h'200		;switch to user stack
+	lprd	sp,buf		;load up the user stack
+	addr	KeyBuf,r0	;get our keybuf pointer
+	movd	r0,KeyHD	;stuff it in head
+	movd	r0,KeyTL	;and tail
+	addr	KeyLen(r0),KeyMax ;and max pointer
+
+	cmpqd	0,@h'1f8c	;is there an entry point here?
+	beq	lab1		;no, regular entry please
+	lprd	sb,@h'1f80	;get sb register
+	lprw	mod,h'1f80	;and mod register
+	movd	@h'1f8c,r0	;point to entry
+	movqd	0,r7		;zap psr
+	jump	r0		;do it
+    
+lab1:	lprd	sb,@h'50	;load up the static base
+	lprw	mod,h'50	;point to the mod table
+	movd	@h'5c,r0	;get the entry point
+	jump	r0		;and go to it!
+	.align	16
+id:	byte	'Unix I/O System Version 1.3  Tue Jul  8 04:02:27 1986 '
+	byte	'Copr. 1986, Dave Rand',0
+
+	.align	16
+
+svc:	addqd	1,0(sp)		;bump the return past the SVC
+;	sprd	sp,SAVSTK	;save the old stack pointer
+;	lprd	sp,LOCSTK	;point to our local stack
+	movd	r5,tos		;save register we will alter
+	addr	svcret:w,tos	;put the svc return address on the stack
+	addr	RPB,r5		;point to rpb
+	bsr	dopoll:w	;check to see if we need to get ready
+	movzbd	r0,r0		;make request a double
+	cmpb	maxsvc,r0	;is request in range?
+	blt	svcerr:w	;request is out of range!
+cs:	casew	svctab:b[r0:w]	;do the request
+	.align	4
+svctab:	word	svc0 - cs	;null request
+	word	svc1 - cs	;BDOS
+	word	svc2 - cs	;null request
+	word	svc3 - cs	;null request
+	word	svc4 - cs	;null request
+	word	svc5 - cs	;open a device
+	word	svc6 - cs	;close a device
+	word	svc7 - cs	;create a device (file)
+	word	svc8 - cs	;read from a device
+	word	svc9 - cs	;write to a device
+	word	svc10 - cs	;erase (unlink) a disk file
+	word	svc11 - cs	;rename a file
+	word	svc12 - cs	;seek to byte	in file
+	word	svc13 - cs	;determin position in file
+	word	svc14 - cs	;get command line arguments
+	word	svc15 - cs	;terminate execution
+	word	svc16 - cs	;move memory from 32000 to ibm
+	word	svc17 - cs	;move memory from ibm to 32000
+	word	svc18 - cs	;move memory from 32000 to ibm (background)
+	word	svc19 - cs	;move memory from ibm to 32000 (background)
+	word	svc20 - cs	;input from port on ibm
+	word	svc21 - cs	;output to port on ibm
+	word	svc22 - cs	;read config register
+	word	svc23 - cs	;allocate 8086 memory
+	word	svc24 - cs	;free 8086 memory
+	word	svc25 - cs	;do 8086 interrupt
+	word	svc26 - cs	;modify interrupt table
+	word	svc27 - cs	;get 8086 time
+	word	svc28 - cs	;get 8086 environment
+	word	svc29 - cs	;do system call
+	word	svc30 - cs	;do exec call
+	word	svc31 - cs	;disable control C termination
+	word	svc32 - cs	;path system call
+maxsvc:	equ	($ - svctab) / 2
+
+svcret:	movd	tos,r5		;restore register
+;	lprd	sp,SAVSTK	;get back our stack
+	rett	0		;and return from trap
+
+svc0:
+svc2:
+svc3:
+svc4:
+svcerr:	addr	svcerrm,r2	;point to error message
+	bsr	pstr:w		;print it out
+	addrd	@15,r0
+	movqd	-1,r1
+	bsr	svc15:b		;and exit
+
+	;
+	;Do BDOS interrupt.
+	;
+	;r1 = bdos function number
+	;r2 = dx paramter
+svc1:	cmpqb	6,r1		;is this a keyboard scan?
+	bne	svc1a:b		;no, skip it
+	cmpqb	-1,r2		;is it really a keyboard scan?
+	bne	svc1a:b		;no, skip it
+	cmpd	KeyHD,KeyTL	;are the head and the tail the same?
+	movqd	0,r0		;assume so
+	beq	svc1x:b		;it is, so exit now
+	movd	KeyHD,r1	;get pointer
+	movd	0(r1),r0	;get the byte
+	addqd	1,r1		;add one to the pointer
+	movd	r1,KeyHD	;store it back
+	cmpd	r1,KeyMax	;is it over the max?
+	bls	svc1x:b		;no, just exit
+	addr	KeyBuf,KeyHD	;exit restore the head pointer
+svc1x:	ret	0		;and return
+
+
+	;
+	;open a device
+	;
+	;r1 = pointer to null delimited name
+	;r2 = open mode
+
+svc5:
+;	br	svc1a		;and go to generic handler
+
+	;
+	;close a device
+	;
+	;r1 device id to close
+
+svc6:
+;	br	svc1a		;and go to generic handler
+	
+	;
+	;create a file
+	;
+	;r1 = pointer to null delimited name
+	;r2 = create mode (0 = ascii, 4 = binary)
+svc7:
+;	br	svc1a
+
+	;
+	;read from a device
+	;
+	;r1 = device id to read from
+	;r2 = destination for the read data
+	;r3 = length of data to read
+svc8:
+;	br	svc1a
+
+	;
+	;write to a device
+	;
+	;r1 = device id to write to
+	;r2 = source address for the read data
+	;r3 = length of data to read
+svc9:
+;	br	svc1a
+
+	;
+	;erase a disk file
+	;
+	;r1 = pointer to null delimited name
+	
+svc10:
+;	br	svc1a
+
+	;
+	;rename a file
+	;
+	;r1 = pointer to old null delimited name
+	;r2 = pointer to new null delimited name
+
+svc11:
+;	br	svc1a
+
+	;
+	;seek to byte	in file
+	;
+	;r1 = device id
+	;r2 = byte offset to seek to
+	;r3 = seek base (0=begin, 1=cur, 2=end)
+
+svc12:
+;	br	svc1a
+
+	;
+	;determine position in file
+	;
+	;r1 = device id
+
+svc13:
+;	br	svc1a
+
+	;
+	;get command line arguments
+	;
+	;r1 = length of command buffer
+	;r2 = location to store the data
+
+svc14:
+;	br	svc1a
+
+	;
+	;terminate execution
+	;
+	;r1 = return code
+
+svc15:
+;	br	svc1a
+
+	;
+	;move memory from 32000 to ibm
+	;
+	;r1 = pointer to source in 32000 memory
+	;r2 = pointer to destination in ibm memory
+	;r3 = length in bytes to move (max 64K)
+
+svc16:
+;	br	svc1a
+
+	;
+	;move memory from ibm to 32000
+	;
+	;r1 = pointer to source in ibm memory
+	;r2 = pointer to destination in 32000 memory
+	;r3 = length in bytes to move
+	
+svc17:
+;	br	svc1a
+
+	;
+	;move memory from 32000 to ibm
+	;
+	;r1 = pointer to source in 32000 memory
+	;r2 = pointer to destination in ibm memory
+	;r3 = length in bytes to move (max 64K)
+
+svc18:
+;	br	svc1a
+
+	;
+	;move memory from ibm to 32000
+	;
+	;r1 = pointer to source in ibm memory
+	;r2 = pointer to destination in 32000 memory
+	;r3 = length in bytes to move
+	
+svc19:
+;	br	svc1a
+
+	;
+	;input from port on ibm
+	;
+	;r1 = port address to read from
+
+svc20:
+;	br	svc1a
+
+	;
+	;output to port on ibm
+	;
+	;r1 = port address to write to
+	;r2 = byte to output
+
+svc21:
+;	br	svc1a
+
+	;
+	;allocate 8086 memory
+	;
+	;r1 = number of bytes to get
+
+svc23:
+;	br	svc1a
+
+	;
+	;free 8086 memory
+	;
+	;r1 = pointer to 8086 memory to be freed
+
+svc24:
+;	br	svc1a
+
+	;
+	;do 8086 interrupt
+	;
+	;r1 = 8086 interrupt number (0-255)
+	;r2 = pointer to register data (ax,flags,bx,cx,dx,si,di,ds,es)
+
+svc25:
+;	br	svc1a
+	
+	;
+	;get 8086 time	
+	;
+	;r1 = pointer to time structure
+	;
+svc27:
+;	br	svc1a
+
+	;
+	;get 8086 environment
+	;
+	;r1 = pointer to 32k of memory
+	
+svc28:	
+;	br	svc1a
+
+	;
+	;do SYSTEM call
+	;
+	;r1 = pointer to command line
+
+svc29:
+;	br	svc1a
+
+	;
+	;do an EXEC call
+	;
+	;r1 = pointer to name of file
+	;r2 = pointer to pointer to command line args
+svc30:
+;	br	svc1a
+
+	;
+	;disable control C termination/raw mode on console output
+	;
+	;
+svc31:
+;	br	svc1a
+
+	;
+	;path system call
+	;
+	;r1 = pointer to string
+	;r2 = 1 for mkdir, 2 = rmdir, 3=chdir, 4 = getcwd
+
+svc32:
+;	br	svc1a
+
+
+svc1a:	movd	r0,RPBsrc(r5)	;tell what we want to do
+	movd	r1,RPBdst(r5)	;and how we want to do it
+	movd	r2,RPBcnt(r5)	;what we want to do with it
+	movd	r3,RPBdt1(r5)	;and why
+	movb	ProcTY,RPBrt(r5) ;init RPB type
+	movb	DSIDEV,RPBid(r5) ;device ID
+	bsr	doio:w		;do the I/O, wait for completion
+	movd	CPBsrc(r5),r0	;get completion status
+	ret	0		;and return
+
+	;
+	;read config register
+
+svc22:	extsd	start+1,r0,7,4	;extract that information!
+	ret	0		;and return
+
+	;
+	;modify interrupt table
+	;
+	;r1 = interrupt number (from 0, by 1's)
+	;r2 = mod/offset destination
+
+svc26:	movd	r2,inttbl[r1:d]		;modify the table
+	cmpqd	0,r1			;was it a nvi modification?
+	beq	svc26b:b		;it was, enable them
+	cmpb	15,r1			;if it was below 15
+	ble	svc26a:b		;then don't enable
+svc26b:	orw	h'800,10(sp)		;fix up the returned PSR
+svc26a:	ret	0			;and return to caller
+
+pstr:	movqd	0,r3			;prepare to calculate strlen
+pstr1:	cmpqb	0,r2[r3:b]		;is it zero?
+	beq	pstr2:b			;if so, exit now
+	addqd	1,r3			;else one more...
+	br	pstr1			;and back for more
+pstr2:	movqd	stderr,r1		;we want to write to stderr
+	addr	@9,r0			;make sure we have the right function
+	bsr	svc9			;write it out
+	ret	0
+
+perr:	movd	r2,tos			;save the pointer
+	addr	unixmes,r2		;put out header first
+	bsr	pstr			;with pstr
+	movd	tos,r2			;then
+	bsr	pstr			;print the string
+	movqd	-1,r1			;and then terminate
+	addr	@15,r0			;completely
+	bsr	svc15
+hard:	br	hard			;we should not get here.
+
+nvi:	addr	nvimes,r2		;point to message
+	br	perr			;and handle it
+nmi:	addr	nmimes,r2		;point to message
+	br	perr
+abt:	addr	abtmes,r2		;etc
+	br	perr
+fpu:	addr	fpumes,r2
+	br	perr
+ill:	addr	illmes,r2
+	br	perr
+dvz:	addr	dvzmes,r2
+	br	perr
+flg:	addr	flgmes,r2
+	br	perr
+bpt:	addr	bptmes,r2
+	br	perr
+trc:	addr	trcmes,r2
+	br	perr
+und:	addr	undmes,r2
+	br	perr
+uvi:	addr	uvimes,r2
+	br	perr
+
+	eject
+	subtitle	"Low-Level I/O routines"
+
+dopoll:	tbitb	5,@(ICU+icu7)	;is anything ready?
+	bfc	dopend:b	;no, go home
+	save	[r0,r1,r2]	;save some registers
+	addr	CPBrt(r5),r2	;prepare to read the cpb
+	addr	@RPBL,r0	;20 bytes of it
+	bsr	recv:w		;read it
+	cmpqb	MEMDEV,CPBid(r5);is it a memory device
+	beq	domem:b		;yes, do it
+	cmpb	CONDEV,CPBid(r5);is it a console device?
+	beq	docon:b		;yes, do it
+dopx:	restore	[r0,r1,r2]	;restore the registers
+dopend:	ret	0
+
+domem:	cmpb	ReadTY,CPBrt(r5);is it a read request?
+	movd	CPBcnt(r5),r0	;get the count
+	beq	domrd:b		;it is, do it
+	movd	CPBsrc(r5),r1	;it is a write
+	bsr	send:w		;send the data out
+	br	dopx		;and restore
+domrd:	movd	CPBdst(r5),r2	;get the destination
+	bsr	recv:w		;read the data in
+	br	dopx		;and back for more
+
+docon:	movd	KeyTL,r0	;get current tail pointer
+	movd	r0,r1		;save pointer
+	addqd	1,r0		;point to next location
+	cmpd	r0,KeyMax	;is it over max?
+	ble	docon1:b	;no, it is ok
+	addr	KeyBuf,r0	;else point to begin again
+docon1:	cmpd	r0,KeyHD	;is tail == head?
+	beq	dopx		;it is, buffer full
+	movd	r0,KeyTL	;store tail away
+	movb	CPBdt1(r5),0(r1);store byte away
+	br	dopx		;and back for more
+	
+
+doio:	bsr	dopoll		;check to see if we need to do anything
+	save	[r0,r1,r2]	;save registers we will trash
+	movd	r5,r1		;prepare to send the RPB
+	addrd	@RPBL,r0	;it is 20 bytes long
+	bsr	send:w		;send it out
+	movqd	0,CPBid(r5)	;make sure we have a 'null' cpb
+doio1:	bsr	dopoll		;poll the stuff
+	cmpb	DSIDEV,CPBid(r5);are we done yet?
+	bne	doio1		;no, loop some more
+	restore	[r0,r1,r2]	;unget the registers
+	ret	0		;and return
+
+
+recv:	save	[r3,r4]		;get a spare register or two
+	movd	ICU,r1		;point to icu
+read1:	tbitb	5,icu7(r1)	;is an interrupt pending?
+	bfc	read1		;no, wait for a bit
+	movb	h'ff,icu3(r1)	;clear pending interrupt by changing to level
+	movqb	0,icu3(r1)	;then back to edge
+	bicpsrw	h'800		;interrupts off
+	cmpqd	0,r0		;are we transferring nothing?
+	beq	rdlx:w		;if so - exit now
+	addrd	@PARIO,r1
+rdodd:	movd	r0,r4		;save original count
+	ashd	-1,r0		;divide by two
+	movqd	3,r3		;get mask
+	andd	r0,r3		;and it off
+cs3:	caseb	dotab2:b[r3:b]	;what now?
+	.align	4
+dotab2:	byte	rdw0 - cs3	;exact multiple of 8
+	byte	rdw1 - cs3	;one over
+	byte	rdw2 - cs3	;two over
+	byte	rdw3 - cs3	;three over
+
+rdw0:	cmpqd	0,r0
+	beq	rd4:w
+	br	rdl1:b		;and branch into working loop
+
+rdw1:	addqd	-6,r2		;back off address
+	addqd	3,r0		;increment count
+	br	rd1:b		;into loop
+
+rdw2:	addqd	-4,r2		;back off address
+	addqd	2,r0		;increment count
+	br	rd2:b		;into loop
+
+rdw3:	addqd	-2,r2		;back off address
+	addqd	1,r0		;increment count
+	br	rd3:b		;into loop
+
+	.align	4
+
+rdl1:	movw	0(r1),0(r2)	;move the data 
+rd3:	movw	0(r1),2(r2)
+rd2:	movw	0(r1),4(r2)	;move the data
+rd1:	movw	0(r1),6(r2)
+	addrd	8(r2),r2	;increment address
+	acbd	-4,r0,rdl1	;back for more
+	tbitb	0,r4		;was it an odd transfer?
+	bfc	rdlx:b		;no, exit now
+
+rd4:	movw	0(r1),r0	;else get the last word
+	movb	r0,0(r2)	;stuff the last byte
+
+rdlx:
+	bispsrw	h'800		;interrupts on
+	restore	[r3,r4]
+	ret	0		;and we are done
+
+
+send:	movd	r3,tos		;we need a register
+	addrd	@PARIO,r2	;point again to port A
+	tbitb	0,@INT86	;interrupt 8086
+	bicpsrw	h'800		;interrupts off
+	tbitb	0,r0		;is this an even transfer
+	bfc	wrla:b		;yes, it is ok
+	addqd	1,r0		;else increment number of bytes
+wrla:	ashd	-1,r0		;get number of words
+	movqd	3,r3		;get our mask
+	andd	r0,r3		;mask off count
+cs2:	caseb	dotb1:b[r3:b]	;figure out what we have left
+	.align	4
+dotb1:	byte	wrl1 - cs2	;case zero, we are done
+	byte	wrw1 - cs2	;case 1 - one word to write
+	byte	wrw2 - cs2	;case 2 - two words to ...
+	byte	wrw3 - cs2	;case 3 - three words to 
+	byte	wrl1 - cs2	;case 4 - we should not be here
+
+wrw1:	addqd	-6,r1		;fix address for one byte
+	addqd	3,r0		;and the count
+	br	w1:b
+
+wrw2:	addqd	-4,r1		;fix address for two bytes
+	addqd	2,r0		;and the count
+	br	w2:b
+
+wrw3:	addqd	-2,r1		;fix the address for three bytes
+	addqd	1,r0		;and the count
+	br	w3:b
+
+	.align 4
+wrl1:	movw	0(r1),0(r2)	;move the data
+w3:	movw	2(r1),0(r2)	;keep going
+w2:	movw	4(r1),0(r2)	;and so on...
+w1:	movw	6(r1),0(r2)	;and like that
+	addrd	8(r1),r1	;increment address
+	acbd	-4,r0,wrl1	;back for more
+wrlx:	movd	ICU,r2		;point to the ICU
+	tbitb	5,icu7(r2)	;is an interrupt pending?
+	bfc	wrlx1:b		;no, it is ok
+				;If we get here, collision occured. clear down
+				;'pending' interrupt
+	movb	h'ff,icu3(r2)	;clear pending interrupt by changing to level
+	movqb	0,icu3(r2)	;then back to edge
+wrlx1:
+	bispsrw	h'800		;interrupts on
+	movd	tos,r3
+	ret	0
+
+	static
+
+	.align	16
+inttbl:	word	umod,nvi-main	;non-vectored interrupt
+	word	umod,nmi-main	;non-maskable interrupt
+	word	umod,abt-main	;abort
+	word	umod,fpu-main	;fpu trap
+	word	umod,ill-main	;illegal operation trap
+	word	umod,svc-main	;supervisor call trap
+	word	umod,dvz-main	;divide by zero trap
+	word	umod,flg-main	;flag trap
+	word	umod,bpt-main	;breakpoint trap
+	word	umod,trc-main	;trace trap
+	word	umod,und-main	;undefined instruction trap
+	word	umod,uvi-main	;unvectored trap
+	word	umod,uvi-main	;unvectored trap
+	word	umod,uvi-main	;unvectored trap
+	word	umod,uvi-main	;unvectored trap
+	word	umod,uvi-main	;unvectored trap
+	blkd	16		;and room for 16 icu interrupts.	
+
+	endseg
+

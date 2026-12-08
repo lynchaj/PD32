@@ -1,0 +1,6 @@
+codeseg segment para public 'code'
+dataseg segment para public 'data'
+dataseg ends
+	assume cs:codeseg,ds:dataseg,es:dataseg,ss:dataseg
+	extrn $cswt:near
+	extrn $begin:near

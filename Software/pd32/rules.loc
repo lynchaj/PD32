@@ -1,0 +1,10 @@
+;
+;   Snake Aztec C compiler rules
+;   
+;   By correctly defining the macro 'model' in the dependancy file, this
+;   rules file will work for both big and small memory models.
+;
+;
+.c      .o      cc $(CFLAGS) %s.c -o %s.o 
+.asm	.o	as $(AFLAGS) %s.asm -o %s.o
+

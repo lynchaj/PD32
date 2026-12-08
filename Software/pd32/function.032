@@ -1,0 +1,504 @@
+Supervisor_request_1          Do BDOS call
+
+Pass:          R0 = 1
+               R1 = BDOS function number
+               R2 = DX parameter
+
+Returns:       R0 = AL register of 8086
+
+
+Description:
+
+This  supervisor  request allows you to do 8086 BDOS  calls  under 
+either Concurrent DOS or MS DOS.  Some functions will require 8086 
+memory locations, and you may wish to review SVC 23.
+
+
+Supervisor_request_5          OPEN A DEVICE
+
+Pass:          R0 = 5
+               R1 = Pointer to null delimited device name string
+               R2 = Open mode,  0 = read,  1 = write, 2 = create. 
+                    To  open a binary file set bit 2 of the  open 
+                    mode. This is the preferred (fastest) mode.
+
+Returns:       R0 = Device id, (-1 = error)
+
+
+Description:
+
+This supervisor request causes a device that already exists to  be  
+opened   for access  as specified via the mode parameter.   If the 
+device does not exist,  an error code will be returned,  otherwise 
+the  device  id (handle)  via  which  all further  access  to  the 
+device will be directed is returned.  
+
+Supervisor_request_6          CLOSE A DEVICE
+
+Pass:          R0 = 6
+               R1 = Device id to close
+
+Returns:       R0 = Close status (0 if successful, -1 if error)
+
+Description:
+
+This   supervisor  request closes the device which is attached  to 
+the device id.  The return status reports any errors that may have 
+occurred, if any.  
+
+
+
+Supervisor_request_7          CREATE A DEVICE (FILE)
+
+Pass:          R0 = 7
+               R1 = Pointer to null terminated device name string
+               R2 = Create mode, 0 = ASCII, 4 = binary
+
+Returns:       R0 = File id, (-1 = error)
+
+Description:
+
+This supervisor request will create a file.   If the file  already  
+exists  then the  file  is truncated to zero length.   If an error 
+occurs then -1 is returned in R0,  otherwise the file id via which 
+all  further  access to the file will  be directed is returned  in 
+R0.  
+
+
+
+Supervisor_request_8          READ FROM A DEVICE
+
+Pass:          R0 = 8
+               R1 = Device id to read from
+               R2 = Destination for the read data
+               R3 = Length of data to read
+
+Returns:       R0 = Length of data actually read (0 = error)
+
+Description:
+
+This  supervisor  request will read data from the device  attached 
+to  the device id.   If any errors occur during the read then  the 
+return status will  be  zero, otherwise the actual number of bytes 
+read  will be returned in R0.   The returned length will generally 
+be the same as the requested length unless end of file is reached.  
+.pa
+Supervisor_request_9          WRITE TO A DEVICE
+
+Pass:          R0 = 9
+               R1 = Device id to write to
+               R2 = Write data source
+               R3 = Length of data to write
+
+Returns:       R0 = Length of data actually written (0 = error)
+
+Description:
+
+This  supervisor  request  will write data to the device  attached 
+to  the device id.   If any errors occur during the write then the 
+return  status will be  zero,  otherwise  the  actual   number  of 
+bytes  written  will  be  returned.    The  returned  length  will 
+generally  be  the  same  as the requested   length   unless   the  
+device becomes full.  
+
+
+Supervisor_request_10         ERASE (UNLINK) A DISK FILE 
+
+Pass:          R0 = 10
+               R1 = Pointer to null terminated filename string
+
+Returns:       R0 = Erase status (0 = successful, -1 = error)
+
+Description:
+
+This  supervisor request will erase the specified file.
+
+
+Supervisor_request_11         RENAME A FILE
+
+Pass:          R0 = 11
+               R1 = Pointer to old null terminated name string
+               R2 = Pointer to new null terminated name string
+
+Returns:       R0 = Rename status (0 = successful, -1 = error)
+
+Description:
+
+This  supervisor request will rename the old filename to  the  new 
+filename.  
+
+.pa
+Supervisor_request_12         SEEK TO BYTE IN FILE
+
+Pass:          R0 = 12
+               R1 = Device id
+               R2 = Byte offset to seek to
+               R3 = Seek base, 0 = from the beginning of the file
+                               1 = from the current position
+                               2 = from the end of the file
+
+Returns:       R0 = New byte position relative to the  beginning 
+                    of file or -1 if error. 
+
+Description:
+
+This   supervisor  request  causes the file pointer to be moved to 
+the specified position.   Three bases from which the seek is to be 
+offset are  available.   The new  seek  position  is  returned  by 
+the  function unless and error occurs.   The returned file pointer 
+is a 32 bit variable.  
+
+
+Supervisor_request_13         DETERMINE POSITION IN FILE
+
+Pass:          R0 = 13
+               R1 = Device id
+
+Returns:       R0 = Current position or -1 if error
+
+Description:
+
+This  supervisor  request  returns  the   current   file   pointer  
+unless  and  error occurs.  The returned file pointer is a 32  bit 
+variable.  
+
+
+Supervisor_request_14         GET COMMAND LINE ARGUMENTS
+
+Pass:          R0 = 14
+               R1 = Length of command buffer
+               R2 = Location to store the data
+
+Returns:       R0 = Number of arguments returned
+
+Description:
+
+This   supervisor  request allows the command line arguments  that 
+were entered on the IBM to be transferred to the DSI-020.  The user 
+supplies the address to store the arguments and the length of  the 
+buffer.  The  returned  data  is  described below: 
+
+
+              ---------------------------------------------------
+   R2 -       : Number of commands                 4 byte value :
+              :-------------------------------------------------:
+              : Pointer to first argument          4 byte value :
+              :-------------------------------------------------:
+              : Pointer to second argument         4 byte value :
+              :-------------------------------------------------:
+              :           ..                            ..      :
+              :-------------------------------------------------:
+              : Pointer to nth argument            4 byte value :
+              :-------------------------------------------------:
+              : First null terminated argument          *       :
+              :-------------------------------------------------:
+              : Second null terminated argument         *       :
+              :-------------------------------------------------:
+              :           ..                                    :
+              :-------------------------------------------------:
+              : Nth null terminated argument            *       :
+              ---------------------------------------------------
+
+* - data length is determined by location of null terminator ( 0 byte value).  
+
+
+Supervisor_request_15         TERMINATE 68020 EXECUTION
+
+Pass:          R0 = 15
+
+Returns:       (doesn't)
+
+Description:
+
+This  supervisor request causes the IBM to terminate execution  of  
+the  resident portion of the code which interfaces to 20IO.   This 
+request  should  be performed at  the  end  of every program  that 
+executes on the DSI-020 board.  It ensures a clean termination of a 
+program.  
+
+Supervisor_request_16         MOVE MEMORY FROM 68020 TO IBM 
+
+Pass:          R0 = 16
+               R1 = Pointer to source in 68020 memory
+               R2 = Pointer to destination in IBM memory
+               R3 = Length in bytes to move (maximum 65535 bytes)
+
+Returns:       (nothing)
+
+Description:
+
+This   supervisor  request moves memory from the IBM memory  space 
+into the 68020 memory space.  The maximum length is limited to the 
+size of an integer  on  the IBM which is 16 bits.  
+
+
+Supervisor_request_17         MOVE MEMORY FROM IBM TO 68020
+
+Pass:          R0 = 17
+               R1 = Pointer to source in IBM memory space
+               R2 = Pointer to destination in 68020 memory
+               R3 = Length in bytes to move (maximum 65535 bytes)
+
+Returns:       (nothing)
+
+Description:
+
+This  supervisor  request moves memory from the 68020 memory space 
+into the IBM memory space.   The maximum length is limited to  the 
+size of an integer  on  the IBM which is 16 bits.  
+
+
+Supervisor_request_18         MOVE MEMORY FROM 68020 TO IBM
+
+Pass:          R0 = 18
+               R1 = Pointer to source in 68020 memory
+               R2 = Pointer to destination in IBM memory
+               R3 = Length in bytes to move (maximum 65535 bytes)
+
+Returns:       (nothing)
+
+Description:
+
+This   supervisor  request moves memory from the IBM memory  space 
+into the 68020 memory space.  The maximum length is limited to the 
+size of an integer  on  the IBM which is 16 bits.  
+
+This   function   differs  from  #16  in that control is  returned 
+before the move operation is complete.   This permits programs  to 
+overlap  screen  updates  with processing, among other uses.  
+
+.pa
+Supervisor_request_19         MOVE MEMORY FROM IBM TO 68020
+
+Pass:          R0 = 19
+               R1 = Pointer to source in IBM memory space
+               R2 = Pointer to destination in 68020 memory
+               R3 = Length in bytes to move (maximum 65535 bytes)
+
+Returns:       (nothing)
+
+Description:
+
+This  supervisor  request moves memory from the 68020 memory space 
+into  the IBM memory space.   The maximum length is limited to the 
+size of an integer  on  the IBM which is 16 bits.  
+
+This  function  differs  from  #17  in that control is returned before the move 
+operation is complete.  This permits programs to overlap  screen  updates  with 
+processing, among other uses.  
+
+
+Supervisor_request_20         INPUT FROM PORT ON IBM
+
+Pass:          R0 = 20
+               R1 = Port address to input a byte from
+
+Returns:       R0 = Byte read from the input port
+
+Description:
+
+This supervisor request causes the IBM to read a single byte  from 
+an  input port and return it to the 68020.   The port address is a 
+16 bit value.  
+
+
+
+Supervisor_request_21         OUTPUT TO A PORT ON THE IBM
+
+Pass:          R0 = 21
+               R1 = Port address to output a byte to
+               R2 = Byte to output to the port
+
+Returns:       (nothing)
+
+Description:
+
+This   supervisor   request   causes   the   IBM   to   output   a 
+specified byte to the specified output port. The port address is a 
+16 bit value.  
+
+
+
+Supervisor_request_22         Read config register
+
+Pass:          R0 = 22
+
+Returns:       R0 = config register
+
+Description:
+
+This  supervisor request causes the contents of the current config  
+register  in the 68020 to be read into R0.   This permits programs 
+to determine, for example, if  an  MMU  is  currently  in  use  on 
+the system.  Following is a short table describing the contents of 
+the config register.  
+
+     Bit  Use
+
+       0  Interrupt Control Unit
+       1  Floating Point Unit
+       2  Memory Management Unit
+       3  Custom Slave processor
+
+A normal return for the DSI-020 card would be 0x02,   meaning  that  
+an  FPU  was installed in the card.  
+
+
+Supervisor_request_23         Allocate 8086 memory
+
+Pass:          R0 = 23
+               R1 = number of bytes
+
+Returns:       R0 = pointer to 8086 memory, in SEG:OFF 
+                    form. High 16 bits are segment, low
+                    16 bits are offset. zero is returned
+                    if insufficient memory is available.
+
+Description:
+
+This  function allocates 8086 memory.  You can use this  to  store 
+temporary  data,  or to use in conjunction with the BDOS or  INT86 
+function calls.
+
+.pa
+Supervisor_request_24         Free 8086 memory
+
+Pass:          R0 = 24
+               R1 = pointer to 8086 memory to be freed
+
+Returns:       R0 = free return code
+
+Description:
+
+This function releases memory obtained through SVC 23.
+
+
+Supervisor_request_25         Do 8086 interrupt
+
+Pass:          R0 = 25
+               R1 = 8086 interrupt number (0-255)
+               R2 = pointer to register data
+
+Returns:       pointers filled in with return 8086 registers
+
+Description:
+
+This  function allows you to do any 8086 interrupt.  The registers 
+must be set to reasonable values for the required  interrupt.  The 
+register structure is:
+
+     WORD ax,flags,bx,cx,dx,si,di,ds,es
+
+
+Supervisor_request_26         Modify interruput table
+
+Pass:          R0 = 26
+               R1 = interrupt number (from 0, by 1's)
+               R2 = mod/offset destination 
+
+Returns:       nothing
+
+Description:
+
+This function allows you to re-vector the 68020 interrupts. If the 
+interrupt  number  is  zero,  or  above 16  (indicating  an  ICU), 
+interrupts are enabled in the calling process.
+
+.pa
+Supervisor_request_27         Get 8086 time
+
+Pass:          R0 = 27
+               R1 = pointer to struct tm
+
+Returns:       structure filled in
+
+Description:
+
+This function gets the current 8086 time, in the following format:
+
+struct tm {
+        short tm_sec;
+        short tm_min;
+        short tm_hour;
+        short tm_mday;
+        short tm_mon;
+        short tm_year;
+        short tm_wday;
+        short tm_yday;
+        short tm_isdst;
+        short tm_hsec;
+};
+
+
+
+Supervisor_request_28         Get 8086 environment
+
+Pass:          R0 = 28
+               R1 = pointer to 32K of memory
+
+Returns:       R0 = actual number of bytes used
+               pointer filled in
+
+Description:
+
+The 8086 environment is copied to the 68020, and set up in char ** 
+format.  You may deallocate memory after the SVC is  complete,  by 
+examining the actual number of bytes used in R0.
+
+.pa
+Supervisor_request_29         Do SYSTEM call
+
+Pass:          R0 = 29
+               R1 = pointer to command line
+
+Returns:       R0 = return code from system
+
+Description:
+
+This  function allows you to execute any 8086 command from  inside 
+your  68020  program.   Pass  a  null  terminated  string  as  the 
+parameter.
+
+
+Supervisor_request_30         Do an EXEC call
+
+Pass:          R0 = 30
+               R1 = pointer to name of file
+               R2 = pointer to pointer to command line args 
+
+Returns:       R0 = error return.
+
+Description:
+
+This  allows you to chain to another 68020 program.  If control is 
+returned, the exec did not complete.
+
+
+Supervisor_request_31         Disable control C termination
+
+Pass:          R0 = 31
+
+Returns:       nothing
+
+Description:
+
+This function disables control C termination of 68020 programs.
+
+.pa
+Supervisor_request_32         Path system call
+
+Pass:          R0 = 32
+               R1 = pointer to string
+               R2 = 1 for mkdir
+                    2 for rmdir
+                    3 for chdir
+                    4 for getcwd
+
+Returns:       R0 = return code
+
+Description:
+
+This function allows you to change, delete and create directories, 
+and  to  obtain the current directory.  The pointer must  be  long 
+enough to contain the full path (64 characters).
+ 

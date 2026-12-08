@@ -1,0 +1,48 @@
+	cseg
+begin:	mov	ax,word ptr .6
+	push	ax
+	call	pdec
+	pop	bx
+	sub	bx,200h
+	shr	bx,1
+	push	es
+	pop	es
+	mov	dx,140h
+
+	mov	cx,1000
+again:	push	cx
+	mov	cx,bx
+	mov	di,offset start
+	
+	
+	db	0f3h
+	db	6dh			;ins(w)
+	pop	cx
+	loop	again
+	xor	cx,cx
+	xor	dx,dx
+	int	224
+
+
+pdec:	push	dx	;standard, recursive, dec. print routine
+	xor	dx,dx
+	mov	cx,10
+	div	cx
+	or	ax,ax
+	jz	pdec1
+	call	pdec
+pdec1:	add	dl,'0'
+	mov	cl,2
+	int	224
+	pop	dx
+	ret
+
+	dseg
+
+start	db	0
+
+	end
+
+
+
+	
